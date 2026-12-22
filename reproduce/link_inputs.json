@@ -1,0 +1,91 @@
+{
+ "revision": "a68cc10ed16de314f620eab1cf3cad7e4a14ea83",
+ "files": [
+  {
+   "group": "s1_00997_02497_02997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/imagesTr/s1_00997_02497_02997_256_0000.tif",
+   "kind": "ct",
+   "crc": 3971779240,
+   "sha": "689b2c27e6f4b51817633e2f2062c3e4379eb1b6adbad835ee44b00c7e1bf0a7"
+  },
+  {
+   "group": "s1_00997_02497_02997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/nml/fibers_s1a_00997z_02497y_02997x_256_v00.nml",
+   "kind": "nml",
+   "crc": 1900704,
+   "sha": "a807dbd69fcc765afbb3c5c66c492ff87ff85b57bbca5c2d957b453e1e13b46f"
+  },
+  {
+   "group": "s1_00497_01497_03997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/imagesTr/s1_00497_01497_03997_256_0000.tif",
+   "kind": "ct",
+   "crc": 1515018795,
+   "sha": "0d38453cc37157f46b180e3711172e99f56eb216948eb6755eca0019ad0dbf60"
+  },
+  {
+   "group": "s1_00497_01497_03997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/nml/fibers_s1a_00497z_01497y_03997x_256_v00.nml",
+   "kind": "nml",
+   "crc": 2411898614,
+   "sha": "76e5bf3927dd9a7e715257a00bf7a64d2d4a226ee834d3afa7666d0cd1d2bca7"
+  },
+  {
+   "group": "s5_03997_01497_03997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/imagesTr/s5_03997_01497_03997_256_0000.tif",
+   "kind": "ct",
+   "crc": 3508882573,
+   "sha": "42f1331651b570ab73037da419de0cce3347050db35796c24f31d9da9542ee39"
+  },
+  {
+   "group": "s5_03997_01497_03997_256",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/nml/fibers_s5_03997z_01497y_03997x_256_v00.nml",
+   "kind": "nml",
+   "crc": 1220613120,
+   "sha": "cb3651696fb92fc947da933584320db55a502eead6dbd3a88862412a2344c426"
+  },
+  {
+   "group": "s5_07994_01994_05494_512",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/imagesTr/s5_07994_01994_05494_512_0000.tif",
+   "kind": "ct",
+   "crc": 54502186,
+   "sha": "910ef33f4a21dc9d0ab58a5a7aaeaf5f55fe2b6afe26a0ea3e254a1f14d99983"
+  },
+  {
+   "group": "s5_07994_01994_05494_512",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/nml/fibers_s5_07994z_01994y_05494x_512_v01.nml",
+   "kind": "nml",
+   "crc": 1279488944,
+   "sha": "13718844c196c496e389a2eaa3a87caaae409b28ddc85c4702bacbeb2cdf02b2"
+  },
+  {
+   "group": "s5_06494_01994_03994_512",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/imagesTr/s5_06494_01994_03994_512_0000.tif",
+   "kind": "ct",
+   "crc": 718559305,
+   "sha": "87e4a11b691d6bf482f4f8c1ca417b741ed2f8b1813f561ad86cf259c0f21468"
+  },
+  {
+   "group": "s5_06494_01994_03994_512",
+   "name": "fiber-skeletons/Dataset001_sk-fibers-20250124/nml/fibers_s5_06494z_01994y_03994x_512_v03.nml",
+   "kind": "nml",
+   "crc": 385236827,
+   "sha": "4dd76f7110e6fbea053ef18e7b38b87f16363a67250875666d1a15424c87f7d0"
+  }
+ ],
+ "package": {
+  "__init__.py": "a70f5cc0c10c00e8914778b533852920b69ca70436ff379cf89bc2836abac35d",
+  "api.py": "27ca723777032e15b6a434a32e0e0247543b5534433334713bb42d6d31710927",
+  "bridge.npz": "1329408e0dc30614602cd78ce4bd6c32b1c3ebffd7879eecb79abc3fa76f21d4",
+  "choose.py": "2e1823dabce6798b40871df6f1315b8010c17c9cbef3430bc15a0bf6decc0dd5",
+  "dataset.py": "d2acd5bb221162ab62fb1c1511289b76c9d6ffaf4761f34bba237f10fd7e9b80",
+  "frames.py": "f09c3b9eacdbe69953fc71d7cd3d08d54c655d8e8302b794f58748d51e86fdf3",
+  "geometry.py": "50514d6510bf02aef12266f62dfba6f56a62b453d4b71935e0a787d3d29d5028",
+  "io.py": "f1afdcae21adb91cc397791dbff3f0264cdd1d25ce65d0c92e6b031a5d7e7ce9",
+  "learned.py": "3dba1eeec285755efbd5b4a973ec2ae978006237d3f924300c889ad81d93bbca",
+  "metrics.py": "36d5bf37800e9c9cddabd8763cca2a93ec130f2cbf61603e333d321ad5e787d7",
+  "portable.py": "8c9d46fdbd12a7082f9eeebf5d2d83e833fb7fff7078b290fd5e7a1f99177a03",
+  "registration.py": "edd7df431486d9d2bd0697eb63480216c41c7768d5f58a69f678a8e31186a7ca",
+  "screen.py": "a995b46b57ad3f8703b7bbc9edae3b56baf52d44d8c84ced8765f2d7910a4be2"
+ },
+ "alternate": "de019afb2a447575b73e59e49a33fee4c2cac8aabf4d6e2222c9a4c26f4a1978"
+}

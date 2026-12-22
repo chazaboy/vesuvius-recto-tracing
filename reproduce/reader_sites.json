@@ -1,0 +1,2916 @@
+{
+ "groups": {
+  "paris-00": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/gp_Paris4_20230813__1520_0/gp_Paris4_20230813__1520_0",
+   "group": "paris-manual",
+   "kind": "traced",
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7074,
+     "71f68961cca5d44757f70e1344f905ce07bf4a6b3474412e80b82fda2f92d08a"
+    ],
+    "0.0.1": [
+     205963,
+     "4dc2b37c7729a491b3fe0f37bee5306fbdca9e3ead17f91164382289d5c9a9ea"
+    ],
+    "0.0.2": [
+     1110027,
+     "09760df990009f92402167b774276817e340fae0ba0d3c3d265be71968c26873"
+    ],
+    "0.1.2": [
+     433231,
+     "b4a1740982bd613d4043e97724aa784e99493c1c9dd8c135328ec324ddf139c2"
+    ],
+    "0.0.3": [
+     1109414,
+     "f8272c812aa9c03a1c4fe12f959c5c0921fb955b1e765ad5d897206811782920"
+    ],
+    "0.0.4": [
+     1145078,
+     "8cb8ddde6bc9a277d28fad2b5140a98d8c09db9266727921ea678448d8427ae0"
+    ],
+    "0.1.3": [
+     1066403,
+     "2b1eba8e4dcc41e432ad5f27f6f21ed4f38d310298d1a3d42385a6b3e96b82d0"
+    ],
+    "0.1.4": [
+     1144687,
+     "8640016159e7618cd03ed237c631286f8c162e12cdbb8333709b1cafa3e182ff"
+    ],
+    "0.2.3": [
+     496087,
+     "e654a633c96951e14ca3cf815e461becaef889df9f201be2569e6a3097b12612"
+    ],
+    "0.2.4": [
+     1019796,
+     "79219f9fdaba01877c89a0b5d77316168753b5dfd12b4c062dd9264cdba94be9"
+    ],
+    "0.3.4": [
+     196755,
+     "a8f4f4cdea33ceac0eb94876ea53f4fbb9ca2a765c864ab8f5c0ca12550df2b7"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-00-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.1.2"
+     ],
+     "measured": 3165,
+     "digest": "5c5332562e06df7a0bb780ce607c8c525b34bf69f8f43382157aea7cfd8a9319",
+     "context": "43d2762bb74e24cef73cf74333414d7a704ff73607788f70925a125092f49dba",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-00-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 124517,
+     "digest": "031329ea9d66d94df82e8d7c39b94f96c1ab6189ea5016857924ddee5096a45a",
+     "context": "7c91750fd9d0fe4edfa4a9ab14bdba741adc12a8caeb963795ab460904de6b4f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-00-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-00-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.3",
+      "0.2.4",
+      "0.3.4"
+     ],
+     "measured": 4804,
+     "digest": "e91545337cceef40c6543b0b535d138d7d82f6ba921ab3299b39d3502eec4cd1",
+     "context": "5ec40bc3fb7466bb2a1db59356ddcdaa333d0051c5a9ec264dfa3904b4808143",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-01": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/gp_Paris4_20230813__0_0/gp_Paris4_20230813__0_0",
+   "group": "paris-manual",
+   "kind": "traced",
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     8316,
+     "7b8ff970d7b9be811c5cbc036356bb2f1fbc6de03aa3a610e89f2d1969800bff"
+    ],
+    "0.1.2": [
+     155676,
+     "445c5febd3f0c82e298459e4db111f251cb3ba9f82248619a68f513fdd4fb491"
+    ],
+    "0.2.2": [
+     856979,
+     "f5827495b13aaf3473d430efc9d7c722a145561d384c272f425b6ab0c7850ab4"
+    ],
+    "0.1.3": [
+     571344,
+     "db6fe5381c7f930bb775948879066b66a497d8f2fb26f4b86e583d7ccf049e24"
+    ],
+    "0.1.4": [
+     91448,
+     "3c17cf43879f574134edb48f1d75a7f88ed3836e258644badd559f7f9b3244a7"
+    ],
+    "0.2.3": [
+     1151676,
+     "1812f4ab5b9307dd6bd7950ec361a92e44286cf25c8e0ef588e45c9c2d4ed6b1"
+    ],
+    "0.2.4": [
+     776638,
+     "ecf85895cd8544c07155ebfb95f401dc3ab44fc3489bb0b8d9ab61af4860db68"
+    ],
+    "0.3.1": [
+     48919,
+     "c34e952d40768a26a9bd7e25517b38027e44fe25aadc8aeb1898deb54f0d28a3"
+    ],
+    "0.3.2": [
+     856515,
+     "b5a688a09abdbf555955e5433deb03fa57010bc27cfea06b9447834d35a7d2b7"
+    ],
+    "0.4.1": [
+     598927,
+     "fcf980539c58f8537b416c2eb0da680dd6de47040bee4ccbb0705820bfa2a436"
+    ],
+    "0.4.2": [
+     1125028,
+     "879a6fa34e7fbc31cbbd769fdb2e02a4f676ff1d2d1bc1ced337a157565baaab"
+    ],
+    "0.3.3": [
+     1157941,
+     "4e4cfa6ca0398fff58d127384ae227b070e589ce497d3e396a86943677abf446"
+    ],
+    "0.3.4": [
+     1146809,
+     "4cc610431c32f286e668c3e9b7d9c512563d4bdefa4927a05a386a75cb862d8c"
+    ],
+    "0.4.3": [
+     1134220,
+     "2dca6d89e8e55347881ac4c3f02ef09854633f0e677475f8be3c11915f9af25c"
+    ],
+    "0.4.4": [
+     1145603,
+     "88c48916cac53d42e4165c745719b71dd173beb5522572a50dddbdc7a7201872"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-01-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.2.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "d0c6858153e5e1b5405632ccc4b0c46e1b77859ed9d32c924bf6d2c1269184bc",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-01-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 66237,
+     "digest": "c5024b78d2527a98f98a57a646059192cd154ba94e0f79da3b6ed146d893ecfb",
+     "context": "778ede14290416b59fc2f09adbffc3de620f7ffc5dea05164e060306016ee922",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-01-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.3.1",
+      "0.3.2",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 21005,
+     "digest": "655c344819f6477f5e705500584a3ed016e41dc0af2e8717facee015cb6eec8e",
+     "context": "7d30013fa07ae460ad5ddd292209051e15821767f96bf06122fcfc371ca9c5b6",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-01-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "a6eea773b89383c109d7f7c3a8d413bea10389ea915b7d07b6b40b3fa8bd4965",
+     "context": "701436e6bda28278e23535cd5cfb716dcbfc483be70bb6c1757e4db78a673f03",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-02": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/u1_Paris4_20260623165742_6144_9216/u1_Paris4_20260623165742_6144_9216",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     13793,
+     "94a3e1654b6ed07e62441e66d0f66feb2d1acceeecbef6657f16d2adf6c3f291"
+    ],
+    "0.0.0": [
+     1188707,
+     "b3cec6d40461c2f311237614b24f5608a33ecc91a0259f68e55504af951aba94"
+    ],
+    "0.0.1": [
+     1187139,
+     "4651ca4b3a3a3e8b5278e35890111dcbbd9bf4efc8a101e0572110d43a4ecb95"
+    ],
+    "0.1.0": [
+     1175450,
+     "ee59f163155e238080457f88682a4653a8bb3c06e4d086c10d968d665c31317a"
+    ],
+    "0.1.1": [
+     1158744,
+     "e22102c3b05062977036b1739ac0c828ce09aae8c5ba344ea8a3ffcb250d3774"
+    ],
+    "0.0.2": [
+     1189722,
+     "54e1db8b9af29dc31548dcbacce32ca2716a53edf0f95f019798b616e7c7458c"
+    ],
+    "0.0.3": [
+     1081635,
+     "4ae8be5322696308244c0185c6f6e69f1d580b7fec5927bafbdf222c87cd0a3c"
+    ],
+    "0.1.2": [
+     1178271,
+     "c2bad6465776559dfcdf0006f162b35380cce156baca00a0dd57901e6ff6d96a"
+    ],
+    "0.1.3": [
+     1069815,
+     "550b688ce4a5389be5a9e2be93b703a73fb24bdac214d092ac7f36fc5db522f7"
+    ],
+    "0.2.0": [
+     1163914,
+     "152c5eefa3c42bcdd838e000d7addfbaab68b4ae63e7f7e472acedd7d84ec691"
+    ],
+    "0.2.1": [
+     1183213,
+     "63a97259f5487dd2989f095c9fddbd84eca895d73d46d44b59ac67db9360aa7f"
+    ],
+    "0.3.0": [
+     993315,
+     "6c9f14bd68244057d61a53829c7f413565a12e730f144d657d1c3f2490a12bf0"
+    ],
+    "0.3.1": [
+     1007582,
+     "83d3089a02384aba1c4d150490729615ef219e89d0ecfac53c61220357e3c4d8"
+    ],
+    "0.2.2": [
+     1196592,
+     "b9d5699654bb292bd903a2711545a194aea44898d312d286c6097ea489cf4c94"
+    ],
+    "0.2.3": [
+     1056832,
+     "2726f584f53606d4afbb07eaa527b04af90b09040e71e698c2b123346305294b"
+    ],
+    "0.3.2": [
+     1027802,
+     "3286a652aaba0fcb3182e201b8d432f97dd3bf92828493440a4341acb9681d88"
+    ],
+    "0.3.3": [
+     920294,
+     "64ba31d4b60711a1fc31870745c71e688ccdc694083563f2a1c9385174db7912"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-02-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "5311be3bcdb4d136c6284186ebf8d601f01e4f0d395580d1722f227049a02818",
+     "context": "ef73f35275bedc4633a3cec70d280bfb74484300501b8dc3c374dfdd75ce5cee",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-02-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "96a576f2e4c10fbdc5dcf7f1bf085c42d52c2307313ca1c807142f4495c5537f",
+     "context": "f852b65a5a8822b7c6c83546f4390e6874f938307f0303ff3a80c3a1f0850874",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-02-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "b6f5af975e1ed562dffc14fdd0a43d6ec1c27fd33048fc934c74274fa5250f4a",
+     "context": "687ee6cbd332067199f2ee7552d3d80499d9288a91e0765c284a7a136acae23e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-02-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "cdd3c1604231f9473ba24fc3512c3d3158e5387233c8d84db71c26fc9d2ff6b3",
+     "context": "df4b5ed8bc9104018e43d4c9e689d9aa19a26cdf140fd14290d92765c4660a4f",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-03": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/20231221180251/u1_Paris4_20231221180251_2048_2048",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     9291,
+     "01a738cf23e88cae93fae188c9666fa75bafa8e223d7b70a0fa52a82ae2bbf50"
+    ],
+    "0.0.0": [
+     1216550,
+     "c9b4b6a87ed9d4249420b605feabbcea3544de08f35f579ef05381c4e62688cd"
+    ],
+    "0.0.1": [
+     1200092,
+     "97b7056a52a2f1bf9511f6b76a590062cc73737f6820a6a2a130b05cb7f228ff"
+    ],
+    "0.1.0": [
+     1176739,
+     "8cf6dfff182428708de1119e663666225d210bbe589cb19d8f31c206b29eb35f"
+    ],
+    "0.1.1": [
+     1157381,
+     "bb5f4b6f84a8443756f974a15b824a488262aa2f13472e97e7355755517c7a11"
+    ],
+    "0.0.2": [
+     1171828,
+     "aa393335bdd5918ce94d6cff0d9e5c82e44673eef4cf2f4145100dbe62b41dbc"
+    ],
+    "0.0.3": [
+     1059353,
+     "3525b5183d2aed8c4d6889ceeb7c4ae657b1237c2626bbbfb8e0e0e72421081d"
+    ],
+    "0.1.2": [
+     1158597,
+     "704d035d0faec0b011360fb2c79c07dc606da6175a57d75fd67cf83e956ec8da"
+    ],
+    "0.1.3": [
+     1032574,
+     "0ce6a56c68d997f82b6a54be4da4208677d517c72c525d6dee38767ed200990b"
+    ],
+    "0.2.0": [
+     1189462,
+     "a26de28a7274beb87232abe2b95e7283d5c624fee795a42dabd9803302c1585c"
+    ],
+    "0.2.1": [
+     1157484,
+     "c4fde203422e04398500678391461b45fae501e8e11e53c596a0343cafce8118"
+    ],
+    "0.3.0": [
+     1001836,
+     "526b46ea2aab415e0135b5fc2ea4c3680c2cc9e86c81d7e14be5b8ddcb8c10d0"
+    ],
+    "0.3.1": [
+     968572,
+     "5aba629bd0d3deff7fccbc1975ef8b1d9ab995440119e1db92f818cf59a58f53"
+    ],
+    "0.2.2": [
+     1155858,
+     "3c350776a0be013f48796e0c62a913fb7398e468827eb73c9886657c6e5b0983"
+    ],
+    "0.2.3": [
+     1032267,
+     "de8da94959420475ed66c9a0abef6e19376bbbc150d60cb0943b7bfcfcc9db92"
+    ],
+    "0.3.2": [
+     985679,
+     "13e6d272f8bd41f872e51cab09231416e4e3089f5bcc905ae4c8ddd5d3c06dc8"
+    ],
+    "0.3.3": [
+     879762,
+     "8df97b092254768837ece59ce8bc4ad68aea49301ca0b45539d1a3152b7d333b"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-03-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "0a3f14f2187e63ef06a332631d1c4ec33a29eaf242a1e89c4313d878a4441c22",
+     "context": "02e8d98f3f4b087b4136449e04e00d11470f14933731a9a1d96b52f6d60ecb35",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-03-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "4c9e5ae78c8b03272bab6a7e738a8b647aa4e1336981f8b8d61d3c4418d0d847",
+     "context": "15200af16b77bbf3c41e2d7def18966d1f02c631067d891dd3ccc7ba76f5a880",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-03-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "5966d45e237170a9fd95f15bcdc90085e3f73a33fb66f34ded91f2ca0f66c48e",
+     "context": "49120c5cc357d772e0fcbf67fc22d3c5aa7f71539d004d7ea79b2139071c96ef",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-03-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "68702f6b94c7cc7791654a99343e6aec864e190ea33967bebb1a507e0e2adfa3",
+     "context": "6db05384e7cd066b23c9d6d91fddbd9e872201796320bbec6a96caa7e5960b24",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-04": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/20260623154617-w089-091/u1_Paris4_20260623154617_10240_36864",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     13415,
+     "c78975106efd0b84d2ee63ac3dd530dea2284ed0fba9ef1934274a74fcc41493"
+    ],
+    "0.0.0": [
+     1192716,
+     "12b2ff440e893bd0b9aa109fa2effdd01ca03c49ed267a056bb9192818db9936"
+    ],
+    "0.0.1": [
+     1222866,
+     "3bf33ba70c4dcdb3883f6c1cc4f03141d5b37becbca7407e34e25b8462c7d91e"
+    ],
+    "0.1.0": [
+     1226977,
+     "f4a6752d60c3706c963a7ef8d8298c67ee3d0bc6e18af9504c90e0a1026120e9"
+    ],
+    "0.1.1": [
+     1233902,
+     "d132eae6b8414066b666c722b4653d21a5aa335d40639d2dd6cdb1e19aaeff60"
+    ],
+    "0.0.2": [
+     1232366,
+     "e068abe68f376c20ddd2f6b214c06e536b1c1c1034b5bfd98bf397d08046b49c"
+    ],
+    "0.0.3": [
+     1107843,
+     "c4df137271eaa710bc74a71911dee64f8395b47f83a889da2422abede3368988"
+    ],
+    "0.1.2": [
+     1236279,
+     "ae372e979f39e4f6bd6d9cd35c8dc8700f6ee733e6b998923fe48befa47ae3e8"
+    ],
+    "0.1.3": [
+     1096122,
+     "7d4be3cc9570f8f9dc2455957fecaf73d81c3690dcf291d2252855c4cca0cc8f"
+    ],
+    "0.2.0": [
+     1147471,
+     "4c4690dd632059fedb89e8fcf6f4a3fb7fa7ddb1c778ec7fb2b0648f74269283"
+    ],
+    "0.2.1": [
+     1188448,
+     "c8483feb187c9f46a0907bc4eeaef9e65c5d55798ab90e7ed2bebaf8dad095c3"
+    ],
+    "0.3.0": [
+     972537,
+     "fcee4d826cb4df3cfe6ea6f9f8d0850a1d29b01b0f54923d96b0032e022ce079"
+    ],
+    "0.3.1": [
+     996965,
+     "2ab6e664b3a39e28db32d6512ff87ed404f515096b223d0cde8cc968be5c5136"
+    ],
+    "0.2.2": [
+     1230204,
+     "26e53ddb98c6fa7380efa8f45415a837b1267cfdebcae662450f3c570138894a"
+    ],
+    "0.2.3": [
+     1079432,
+     "b322170a73e25d87561b9fbf1cb7555fe4e405725feecee12efdf43da48d027d"
+    ],
+    "0.3.2": [
+     967718,
+     "ff20e12085b9f1477f89955f4d7f644d596650165416a3ae2a4c206c6710ab26"
+    ],
+    "0.3.3": [
+     887226,
+     "a7c07c2de06c5d6913f846b49474e11fb991f4f44a86a683e2074062845cd75f"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-04-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "0350f5552ae0f33dd0c60e9aa58f727c281944cf0f8870300e232be0a4491d0b",
+     "context": "2edc8494e0031746c50e730e76decad2134e2c87ca9cb99202069d78b3ead626",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-04-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "2448059bdbab82cdc6e9e3c5ceab922a5e54a700e4321a3cbc3bd93125b537b7",
+     "context": "4f4b35c1d8c6d0f1c7e8c9012ac47ade90381d5f0f30427c4854d0a362a16958",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-04-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "b571a504588bdde73cf263a63033b255972b855c39b822e36d7e09600aa534bd",
+     "context": "35d7cfc929c7a10105e4fbb4053ad074219c90c78c7870cfeea2fa8af1c836a1",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-04-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "c7df5cfd01543085991b13fe3a5051599a569bb7129b9b1bedd2ce3c06aa3251",
+     "context": "0fe4eb858982b110aff62b4e542f7b8f0fa87e2e3a275835c3e57092eefbf63a",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-05": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/u1_Paris4_20260603190005_6144_2048/u1_Paris4_20260603190005_6144_2048",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     5331,
+     "25f588fbc0ba871b5915f79753dfe5ef5b3fa51fce6cdb0140f6ccd34d449dc9"
+    ],
+    "0.0.0": [
+     1201214,
+     "6097b03c622394b6988caa36fea46a49f16bf5f92d8a269a4be85e54b1c8b31e"
+    ],
+    "0.0.1": [
+     1187725,
+     "e8979eea6aedaf703db9e072948b5719ad58b1514db3a3a2ddab64d9e2c6c8e4"
+    ],
+    "0.1.0": [
+     1189046,
+     "3367fc51a4d2bee1ab057be4eed0134e3087d2b68f17e2adaa879684e3635ba8"
+    ],
+    "0.1.1": [
+     1188273,
+     "a4c086971ae5dc57780c70f48d13ddaa50a45f2db3afa1cbcd17dd4c7a377993"
+    ],
+    "0.0.2": [
+     1191005,
+     "812406f007bb9d6b96bb493d0ef4576e3443cf7682f587739b89ec7fb38ffbd5"
+    ],
+    "0.0.3": [
+     958168,
+     "5395523cc37a7b5c485a664188e03d842eebd5be50166b4d2445dde6ff370eb1"
+    ],
+    "0.1.2": [
+     1194520,
+     "a65835c645648a4ccad9dddab4de6dae966d8d02ba41f3f1daa5596352de7cb5"
+    ],
+    "0.1.3": [
+     654366,
+     "36abda34d7c05ceaae35d51b7d089bb63de2fdb9b7a9ae4e5648f72904b9d082"
+    ],
+    "0.2.0": [
+     1195034,
+     "4a59032cf67459c68345ff5a90dc86cf66e664f65745a48bdad3755f23c968f5"
+    ],
+    "0.2.1": [
+     1196170,
+     "a910054795b2848023945d4b6d99eac0ebd441eab117fb26a675f51ab78fcae9"
+    ],
+    "0.3.0": [
+     1026298,
+     "a16c6e00ad0e1b15996b812c31f07e5fd43ac878f69127407d11c657d1182cd4"
+    ],
+    "0.3.1": [
+     1003399,
+     "61596684bc9c10b0ce927d4be55d02715bcfce3fcaabaf817057b61347a6e115"
+    ],
+    "0.2.2": [
+     1199123,
+     "c9cff0a7d107e5be8274491d21e24d3232fb1c339b304f532c4766aac7765dd8"
+    ],
+    "0.2.3": [
+     570648,
+     "5618434796c9313dfdef353c0027ce60e97b6af9a05374c3f0c7b5d046f774d1"
+    ],
+    "0.3.2": [
+     1031795,
+     "5efc6097a08c23591d0ad1596638bbeb6b1d0ebed79bcca92cea4ea97e42b679"
+    ],
+    "0.3.3": [
+     598032,
+     "619f318f7494d45d0b35ec73337e23fa0888878ca205341f70f13b699c113838"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-05-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "b171706fffd2c34266e173f8a1d7b80aac409b38ec6e086ade1970fbb577a254",
+     "context": "1a40eb19b1a0995de96e3c3e38dc37ffa3f141f68df2ef6081b3cabd8cacc1ce",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-05-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 139761,
+     "digest": "d5e8f4d6c6faa959b7e5fb8edf155cbe70f312f25b2f9eca62f5af782c666c21",
+     "context": "a3ee334b2d801a23681e3e0b4302dd15fe7fc9df0aa0b0075db97f3111ffae75",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-05-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "f9a1cf29d4637771d338ecff361b47766f01b6d36ffa32d2497918b964ece7df",
+     "context": "a98569ef018300e4f9c8d23c89bcbafd8d71bbaea5117bdfa68650a492540c3d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-05-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 126870,
+     "digest": "0b04c2a7efc505534f7424d636cbf5fffc5a7896f4023bfc21b1815c5eb5bc40",
+     "context": "4afa0c97d4236d09af80c73b13229fdfdb9c2cfa7fd74a3eeefdedde3b1d715c",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-06": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/20260623153216-w081-084/u1_Paris4_20260623153216_5120_21504",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     9655,
+     "d2554d8a0875f1bed0cdc502ab5ae352c6ab7e2b87f83185abb512a57b7e0c0f"
+    ],
+    "0.0.0": [
+     1208461,
+     "1ecf9dcce2b85089ac1f7983fd499122cb18fd813381161547b57cdca1b0a091"
+    ],
+    "0.0.1": [
+     1010515,
+     "b6040ebd4580152727399733fa74773d6ef593227aa7330ff2373f77719e97ee"
+    ],
+    "0.1.0": [
+     1184227,
+     "b963d0edc62eda99541e6d142ad9ac81cbe1f2cc03b765a529184f150271bafe"
+    ],
+    "0.1.1": [
+     1110942,
+     "c75156da83d08d88fe91efc7c13b8e09bf4bf1c906aa8b859e47b1914bb9b238"
+    ],
+    "0.1.2": [
+     285,
+     "cbebb9663f7c90cec6879047fa8b8116026ac35be197aea6db4ea2bef8ab9f67"
+    ],
+    "0.2.0": [
+     1161603,
+     "f6d234432160ee7fc6aa07f76e32eb0a43115ed0e2acba0d467aaa6d691a106d"
+    ],
+    "0.2.1": [
+     1157600,
+     "18793d1b227dbd44ffbf7ffb8aaa9e4d7fff2223a21813a781c3170e95e51681"
+    ],
+    "0.3.0": [
+     1026312,
+     "0b7a22305c97599227126a4a807825c959468e073e7e48d6703bb396c254e77b"
+    ],
+    "0.3.1": [
+     1011359,
+     "f27a10452d90bf2cba60b00f71b0f4cf7b9c1d86f1f537aafc42ef9eaf2ca05d"
+    ],
+    "0.2.2": [
+     73529,
+     "e3b3237b47c0861ae189b0c01db1c1bc5c85fa1727fbfbb4e8c3ecb4c124b17b"
+    ],
+    "0.3.2": [
+     173465,
+     "2dce89fd2e55ac20670887887433913102268f1e7ad47119477b475970806869"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-06-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "153567af5c966cdb73f9417de356afd0c454fdc697a2b9b6aa27cf7a44bfc10a",
+     "context": "b04b69c7eeb1d26ba285ac0ec239df85a9ddce90ce3acf31fd3acd5a3c8dfe60",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-06-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.1.1",
+      "0.1.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "da64be3689679449cf1d0f3262d568a173d17ca669cfa8685aeed872391bd140",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-06-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "40ca97c58c7a426f1dc3eb85ba19855abdcf93c85b96860d74cb1bc230938a37",
+     "context": "1e5c283ec97b8b7a4e27053df336c7f779da81b8b01efd12940edf73e1c6b172",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-06-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.2.1",
+      "0.2.2",
+      "0.3.1",
+      "0.3.2"
+     ],
+     "measured": 408,
+     "digest": "e82477e0c14a1322044a3a43bc090fb8495a520697cd6dfd9fdaaffc96e7a446",
+     "context": "9d8325c9d96658f9cb9233669df3ad8ee2398268a0503535998c344b3b81f1de",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "paris-07": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHercParis4_Scroll1/20260623155240-w092-094/u1_Paris4_20260623155240_8192_7168",
+   "group": "paris-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     11411,
+     "7e6033eba53d439ba3908bec757f59c36df4052a116450f59766a6e36c1ea48e"
+    ],
+    "0.0.0": [
+     1176066,
+     "357701da7a047a2e13eb196c1e0cba08a2412e8b425eb2108d79149f327ff9e6"
+    ],
+    "0.0.1": [
+     1179610,
+     "ee244d0cd84d5aeb8286169804e931d105cd6f8c804d838157f70611bbb81d37"
+    ],
+    "0.1.0": [
+     1205267,
+     "954fc770c0cbc61f15706200d4f6e6bc001342246600d7b60300e53d6103e8c1"
+    ],
+    "0.1.1": [
+     1197855,
+     "abbe08cf7d48e51a156a04ef5ad460b9780ec2438e00d8ab93246986d6d00ffd"
+    ],
+    "0.0.2": [
+     1175038,
+     "418574017fb57a5ce55db9c2d6764c7f30df9f7511db12e7218a67926720745a"
+    ],
+    "0.0.3": [
+     1074082,
+     "4f2ea88d0452a302e84c4ebf25568710b9c5379a9c81af12ee3ba079946bdcfc"
+    ],
+    "0.1.2": [
+     1175204,
+     "42cb236d2b17f0146751cbedb0f1ce6936623b517d1128917122bd839083dac5"
+    ],
+    "0.1.3": [
+     1044848,
+     "63e04bfdda2521f3bdac27d6fea02906e839159ba5be2a847b6fd5625f03347f"
+    ],
+    "0.2.0": [
+     1201426,
+     "cd8c964dc098ac52ae7630a1ac47d503789e0af5fd4e5239e6f3cb52fdfb3fa5"
+    ],
+    "0.2.1": [
+     1184423,
+     "79ee295f49f31c4ceeb4cacc5a06d02453a93eeea4fc5f4c6e457c8e0faaa374"
+    ],
+    "0.3.0": [
+     993596,
+     "4c6f822315c50589b2f227d3e70c0d411b3322ce9a508ea21788f7e701073d0f"
+    ],
+    "0.3.1": [
+     1015152,
+     "fd8e64b3b27cc96994f446ca672d7e7a4fc91014011f4564a44d2adc1e1236e8"
+    ],
+    "0.2.2": [
+     1194465,
+     "26caeb7394e538bfbaf12487c0cd096b5b7a01eb5fe1bda5a2a91b9dd76ee90c"
+    ],
+    "0.2.3": [
+     1060067,
+     "f0c6e6413da14c678bbd1a65a4c5dae3e5ad111d5455529d39aaff23291f1e55"
+    ],
+    "0.3.2": [
+     1053415,
+     "21cc2eb9d60703ec06bbf0794fc7f4bdf7ea24693d70ea0af68d4349f6733abc"
+    ],
+    "0.3.3": [
+     921684,
+     "e81e0ab5b636534b25994e613f449463fd09b9057d9edd10a23b0d40768fb608"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "paris-07-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "73b72b9fe82ae477ce38ae942509e8799ab6abfd182beb0715880c2eeb6b6802",
+     "context": "a31ca5915ff1d40953a00c053ed12109489f6d399c33cd9a241def08324d981d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-07-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "face2726eb33f125b7150dacd326c023beb3d3aa7be348bf6f1635da4e5ae10d",
+     "context": "1ae5db07486b594f121c847634ca7ff92141c0bb3b9a161824f6812c6de49aed",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-07-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "601868d87bafee5beddef67d1262e1e24e4870d5aa655169f5a89b042f73d8d7",
+     "context": "d95728ab1fde34a8c61bdd3d21354ae1f329c2f4542c8dbc6aa4a886e20759a0",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "paris-07-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "60b3d40e0f83a9351b9769c44887db09dc100ffd636ead70974f2fdc303b4bbd",
+     "context": "ef09370768b4189df5aecb302a9519a939bf721e1c70f4b1964f9fed83d3de3f",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-01": {
+   "size": [
+    1050,
+    1040
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_3072_24576",
+   "group": "1667-manual",
+   "kind": "traced",
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     5487,
+     "3b4b31f481747053ae0ebaba4ce67deb2d8283ce0f76f18f2377361c6675d44a"
+    ],
+    "0.0.0": [
+     1157555,
+     "e7e32bbabd995a2bf822d3f890b85f6ac362f3a8fc54d9112aa8d47c51e54bb8"
+    ],
+    "0.0.1": [
+     1137169,
+     "35ecba694bbafa2e37fd59d6baead9c204ea2c55a70a1561271cbdf350bab38f"
+    ],
+    "0.0.2": [
+     1121691,
+     "205ecad5890c84f19e79eee9ad57f69b839927cceb1cba2999988141b689ca72"
+    ],
+    "0.1.0": [
+     1160812,
+     "0b9957ddb39ea72fe1a3e881b9d6cc339b5c1e55bcbf672897a002124aa06b1f"
+    ],
+    "0.1.1": [
+     1167351,
+     "2f645a9bf39f4cc4dc40258d96e323304f1ecc158d515c52a57925f8dc8a31cb"
+    ],
+    "0.1.2": [
+     1131713,
+     "23243f9c7f9ccee6ae7b2694a1582e0a0b3173b7ff2c8ce00b57560049063716"
+    ],
+    "0.2.0": [
+     1171867,
+     "95aa2d0924ef637a63d5a22b44dc68cfc3f9e89aa52ebbbd93942ebe01da1940"
+    ],
+    "0.2.1": [
+     1150719,
+     "a30cc845450da00a454a0259ed81a057c834843969976610c40a45d87b1359da"
+    ],
+    "0.2.2": [
+     1120076,
+     "d43866689bae31266a39215d1436dd2047a568ff149c940a29139039f5f89b08"
+    ],
+    "0.0.3": [
+     972196,
+     "7950670b7b1706a116285dbd3e482eb29ddd3fe6716a89426673e2150eaf4483"
+    ],
+    "0.1.3": [
+     1044355,
+     "e41853588afc86cfcaeb7d58e584588a7060a1e99a8041485818d939d996aba8"
+    ],
+    "0.1.4": [
+     14339,
+     "9fb4b654e5ab46354f13e2da35786cd80beab61375ccda969b66251e77fcac26"
+    ],
+    "0.2.3": [
+     1033625,
+     "382908a15fe05c46cba9d180718d2a7d4be0f7a9178f40ff52be5a01c32fcc6c"
+    ],
+    "0.2.4": [
+     5965,
+     "80b5988bc02f79a0ea2978a065646f0b4655213b61d54f5ee48131e0f6aeecfd"
+    ],
+    "0.3.0": [
+     1164207,
+     "aee38aa8eef685499216b023d7dec2bec3523d961d6b5c8ed5a81cdf4383b08a"
+    ],
+    "0.3.1": [
+     1127306,
+     "0846f837973b0916ef562215f71844b87b39a5b6214763af4e70aa2d1d5295f8"
+    ],
+    "0.3.2": [
+     1114192,
+     "70514de6cfb099b464a7532f5375f37ca49459401d8c8a4dfca9efff99812a52"
+    ],
+    "0.4.0": [
+     117666,
+     "ace3d189793b50a227ca97cf6cf1c2f5615304a406f964384d2e2e167aa40980"
+    ],
+    "0.4.1": [
+     117901,
+     "761e018134994ca8ac7f4f495eb5c0d163e250415d1773618d225be44b28e63b"
+    ],
+    "0.4.2": [
+     114021,
+     "c27ffae6a9c5fd61c340a32ec99424fce9c4daba71a1c6c8d03c5c69923443d4"
+    ],
+    "0.3.3": [
+     772864,
+     "3d94af45e99dc983b4e84db7d244cecfc8244d8da0bbc093bfc73a5df70124b0"
+    ],
+    "0.4.3": [
+     66852,
+     "b328cab37d75732d6ce0833a37addc257b6a8c7b1f2d397b4e4ecebc2afdfc32"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-01-00",
+     "yx": [
+      77,
+      72
+     ],
+     "outer": [
+      13,
+      8
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "67d72f87d3502e14bd4afbf435b04fff0e1c65b05a45380fe4ae98e34b39882b",
+     "context": "6b46ad67e2958126310f68b5a47cd577561a15e17db666690b55dc97227eb58a",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-01",
+     "yx": [
+      77,
+      584
+     ],
+     "outer": [
+      13,
+      520
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "689679cb13501a4ee0bce58916ec0f12eed31c31e1d0023e0f03c3deb666f9c0",
+     "context": "40d18442909f9d6c07db1fd231b60c8695755cea1e8cdafd55b3e88186dd4221",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-02",
+     "yx": [
+      589,
+      72
+     ],
+     "outer": [
+      525,
+      8
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "30f7edaa14a47b1f6545b265d31bf9acda689323561ba448145192079b5084f0",
+     "context": "cc7017d49921914e29e1046a30d412fd13b6ec590b6f30be94f78b32b7e05e85",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-03",
+     "yx": [
+      589,
+      584
+     ],
+     "outer": [
+      525,
+      520
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.4.2",
+      "0.4.3"
+     ],
+     "measured": 141584,
+     "digest": "25cb9fcb3ba32de28eab0c5c46c9664c0eb2e76194b929da992ba32108e2744f",
+     "context": "9c8b481f8c85a4d501915d1ea4c3dd35a26d8c1d19075c780cc028186e4397ce",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-02": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20251208130119-w028_20251208130119156_flatboi/1667_20251208130119_4096_1024",
+   "group": "1667-manual",
+   "kind": "traced",
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     4138,
+     "92ae6488c9f0d53bc5cd369a00cb60a59614ff440aa52d339325f8c3ebb6a0f9"
+    ],
+    "0.0.0": [
+     1223895,
+     "0cef9cdcd36c270a15a11af39bc59f1cdd37ffb0dba0520f4f9f0a36d84c1e5d"
+    ],
+    "0.0.1": [
+     1182102,
+     "f3ae438e9fde1aeacf3881a749a053eaee4bb05a69fc0e3edbfe7ad53bc58868"
+    ],
+    "0.0.2": [
+     1173266,
+     "1349a7d0df6d2d73701fda4145ca96d2dd127664e905bb35ac18cd096dfaa82a"
+    ],
+    "0.1.0": [
+     1158685,
+     "5df4f497302b404fe50ea721194540e8d6dcc11ddd28f463b6153bd0eb92c74a"
+    ],
+    "0.1.1": [
+     1176375,
+     "6e0f7784604b358b66936515f73248627b25970a2eac072b4dcc5c0dd26dfe33"
+    ],
+    "0.1.2": [
+     1161184,
+     "4aa0750718a37f567f7033fdc39c460a6c35871aa099e5edb5050c3fbf7fbe6c"
+    ],
+    "0.2.0": [
+     1178659,
+     "51bced6b9c0e332a6c044f32490ab92bd547f18ca2f984878e96a8a55d2d94e9"
+    ],
+    "0.2.1": [
+     1187593,
+     "d72abca41e7952514748ca9945177dd75ce82f4d21502723050f8e79e9e56274"
+    ],
+    "0.2.2": [
+     1192468,
+     "65d0a2ccd75eae04bbfb4aaef3f5e9b017d08047232ded270e9e78c6facc67ee"
+    ],
+    "0.0.3": [
+     1170386,
+     "d20dc591265092f01fa05763749625662d8655089bfa062801a199b25dbf703d"
+    ],
+    "0.0.4": [
+     141979,
+     "d03031e67cad7c5b7aa4fd4cba9367acf1526f5902da430df948a96bd3dbd9d0"
+    ],
+    "0.1.3": [
+     1162852,
+     "dd994b405b03a00c62a83f39dacf173cc864f862cc972e65aa1c354da42071d2"
+    ],
+    "0.1.4": [
+     140490,
+     "2d0779a279dd854383001e36d790f9fd82d92a98fbf680a94744546bc18302c8"
+    ],
+    "0.2.3": [
+     1185561,
+     "26c43920b9bee359d011d3433270286b44ca6338e57c7ebc3901bb24b4132771"
+    ],
+    "0.2.4": [
+     142432,
+     "efab1254c86f33eb66d299e953b8c2f8d0f3e62eae9c99ed3633870ebb3406db"
+    ],
+    "0.3.0": [
+     1182859,
+     "f362717b35b033d139cad9ec2db87a57143ba9722ed762489698a10aedca8913"
+    ],
+    "0.3.1": [
+     1160940,
+     "95588bee1aa9ba2d998a44be2b6bc280e6ba56bf74061088fe7c73559fa43097"
+    ],
+    "0.3.2": [
+     1168847,
+     "11c042b348b99aeace654708ac76dfc7f57c03ee44bd3754b4c4d90244057573"
+    ],
+    "0.4.0": [
+     121549,
+     "0a45e43c2acb8085228cdf3eaa90b94f25a7b2115723e7552b8e989900ff524f"
+    ],
+    "0.4.1": [
+     119093,
+     "ffbd9a8e654bed88f5fb5b3bd428f9ce50f6d483e108c463f5d60b573fa74e99"
+    ],
+    "0.4.2": [
+     121177,
+     "a162a9f2aebaaba919026c734cc60768fef6a67d422ddb8072fcc5b107725aa0"
+    ],
+    "0.3.3": [
+     1166048,
+     "178cd72d37f6c8100f4727d6ab87722a325b76719c270dcafcf834eb50864f80"
+    ],
+    "0.3.4": [
+     139804,
+     "be5ddec694501b14310452a8bb04f6f874497f4a99e9d8edae118aa85e56bf35"
+    ],
+    "0.4.3": [
+     121649,
+     "c1f5dcc99d1353a1114b49f95087b75ec806b066e53deb0e56e8ccfee4724e9a"
+    ],
+    "0.4.4": [
+     15521,
+     "b0b70104e21d2952c84616b94dbdd8f8f22aa1d9916041de144aef13edf905f3"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-02-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "f9632e769a84d63df131da3f47717a1a627aec9179a4e118135c446736e2bca8",
+     "context": "a51e7355f8f1a6c79ecee2a10d3e04abf9081e7e9723eb13459c2c97201d47b2",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "a976d8635ab4e5833737ffa90647714a7463119403c72478e1891e25e737c627",
+     "context": "dc354e2ff4fd504f3811cfa795a087c24c1f33f1976d822cad78854f419d5314",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "b458e1cdfb03bf54685ba46c1e8bfb9902e6a3859f5873072eb567a93289e2f5",
+     "context": "dcfb821134897f87f008cd02c0b2d12cb4b97367076193dbf5a00a66e74723ee",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "72e7912b46514dad86565d609e896c816485829ed87e7d7648f21efe5a49cc53",
+     "context": "19baf73a4dd260121dc133325999efa1a138392c56f4840be400110f6d388f2b",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-03": {
+   "size": [
+    512,
+    512
+   ],
+   "source": "PHerc1667/20260701183146/ec_5_82830574_7_1",
+   "group": "1667-manual",
+   "kind": "corrected",
+   "family": "retraced_9um",
+   "assets": {
+    "origin_label.png": [
+     2174,
+     "e8b54162ba5717f5259ec6ebe3be35fbec10b8f4153f6302862209db74c25219"
+    ],
+    "0.0.0": [
+     1016590,
+     "84e8c82cf256bb82c03b6630a2a7c5f0df8254e73d12373ce6ee1faa2fbc379d"
+    ],
+    "0.0.1": [
+     994853,
+     "046d4ac49c6e1c3fa10efc61483331ec4ac12b7c759d791ae1ea9be674995b85"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-03-00",
+     "yx": [
+      64,
+      64
+     ],
+     "outer": [
+      0,
+      0
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1"
+     ],
+     "measured": 59136,
+     "digest": "eb77dbc995f280fa86b4fa64197bf6ce25c67d664b98acd5d38a30e3c1f2b8ab",
+     "context": "244ed5309b292fbd51b75185f247aaf7061af91c0baf20bfbabc309b6fb90e44",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-04": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/20260105050000-w032_2026010505_flatboi/u1_1667_20260105050000_4096_0",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     5619,
+     "5e2e8cb90134c93a69f3fc75dbe3d74dd78972bda1b33c30eb9c812a0f4bec91"
+    ],
+    "0.0.1": [
+     591358,
+     "095631e57adcedbfe9d60f82d7c61ff748e3eeb9d4137398e657b9a386823cd2"
+    ],
+    "0.1.1": [
+     341585,
+     "458c3b54a0d45771a4b05b9e4c813dd0b182bb838ff308fe378816e0296eeb1b"
+    ],
+    "0.0.2": [
+     1091476,
+     "7302831a6ef653ee3dba24353c2fcfb01508b5f693e33ad8946fb570a777093f"
+    ],
+    "0.0.3": [
+     976882,
+     "232aa29a2027f7542279b3c89b567e192615c309aecead696659399762f2c739"
+    ],
+    "0.1.2": [
+     1082516,
+     "d93cd2b044c3dbd20738edbc32a519ac1dbb3247198026ce46a93653ac4be649"
+    ],
+    "0.1.3": [
+     985315,
+     "3a194179b7617926162e420a96005db5a177baff9089b6fb0db7eaa5ff40bf31"
+    ],
+    "0.2.1": [
+     177500,
+     "9333e31c51fc47fbde07b280f9731b946ecc57d523d4ae300a6240ff13a51115"
+    ],
+    "0.3.1": [
+     244945,
+     "b6c5ae2130c56a7e37daf3c1867218206a8bd7a87ca2f2e7716ac245146ec9cc"
+    ],
+    "0.2.2": [
+     1069499,
+     "2471a08729e569b92cbe5636ef77be02179cec629671cb5b80b6b15ede7f1633"
+    ],
+    "0.2.3": [
+     998415,
+     "f994dc19e081f1d9cf6106b972d7e259d314abf21edebf0ddced230af28eb52d"
+    ],
+    "0.3.2": [
+     940470,
+     "079edda51921723b48e641fa5c111072fe290e239478bf0edb7dcb65d221e65a"
+    ],
+    "0.3.3": [
+     822433,
+     "3d29f80015a9fe0a70b5cd29ea4810cad485bd469444ed754936413757e1bfa6"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-04-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.1.1"
+     ],
+     "measured": 9552,
+     "digest": "8c48aae9101cac6b660c3d669781158f345af11639874890e315696415d53a62",
+     "context": "4c94bea7604643664b420e1a28b0c2682ba8ddec764a12786cf4df4bae6061aa",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "28f93b15c4e8bd85b0a15a7c49f0cbd40943fb494e3f13f5e857b7e864129600",
+     "context": "afabb5ad782d050fa5e4abe2a839e2f5e3d49dc3dee8ee51661796ee7a1989f5",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "ee848327de28a4ad46581b9af0a1a897ebcdcb0ea72d7739acb196fe98b45065",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "b565a4e073ec1becd5fca01be31b51a750fc559b3535452a2b6d6d099d7c0c88",
+     "context": "681e0a631cd08480384446207c5ad8b93797f4d283e47e37e8b23fede30e0839",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-05": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/20260116230000-w035_2026011623_flatboi/u1_1667_20260116230000_4096_7168",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     14062,
+     "ba768b97e1de589107879b7980bf274b96a00847eedc6f0cbeb2c1525971e191"
+    ],
+    "0.0.0": [
+     543017,
+     "cb18e3f91c34739073aff527fc26470087d84cf8d9aa33091bf8c6dd567851d2"
+    ],
+    "0.0.1": [
+     724128,
+     "349b60571173321a7fc3db21520e5cbd7e30841b79ee5b7b611ba2c1ee610472"
+    ],
+    "0.1.0": [
+     837820,
+     "6402cd039462712e64ee14a28fd914f68c1be3ed86bf12ecfa6f8c8c1d4355a2"
+    ],
+    "0.1.1": [
+     992338,
+     "45b79e5887761327065c61066269ba8dfdef24dfc76313d01a7945820ac3cd57"
+    ],
+    "0.0.2": [
+     1097705,
+     "3087863cb52bab7ca9640e08abc02d71c1da2b2e00a69cbba6f21f37d97fd2b0"
+    ],
+    "0.0.3": [
+     980263,
+     "ceebe7bd107ab40e25eca21d88e66a0eb468f859f3bed408f932aac7ee56e4d1"
+    ],
+    "0.1.2": [
+     1075473,
+     "d615364f647dfb75c2d193516dc485e80ddd3d01886f2b79e898b5ce4064d58a"
+    ],
+    "0.1.3": [
+     1003999,
+     "8f4c370a974ea3fcd543cda6e7993f53a43398f58cf76f05ca99221689d0b300"
+    ],
+    "0.2.0": [
+     832660,
+     "f95bfb6a1ed85a9efe5f25461913199cf7955cec542bc58534043cdf37c02688"
+    ],
+    "0.2.1": [
+     632145,
+     "eb46e683ebd7976dcfdd12b0a837ceb38e0dabec77db09fe8d5b69b22cd1e4a2"
+    ],
+    "0.3.0": [
+     692829,
+     "e45f87b05f6f7736203c7880df0beb71a80f7d96568e7759d118e46a5051a28d"
+    ],
+    "0.3.1": [
+     227918,
+     "94084cee6deb2232be7093635b7413954915ddbb1b3de91051ad3868c28341f9"
+    ],
+    "0.2.2": [
+     1123204,
+     "b342d622d76de110e321237550ef34088e9a9e80478a095fafd5c447f0a4288b"
+    ],
+    "0.2.3": [
+     992724,
+     "2de3e6a93fb9be681bdb975001d847b778554f162f525701e276346541be884a"
+    ],
+    "0.3.2": [
+     922177,
+     "0e47b98da6b3c7e30d252ba0228cb51fe7fa66606cf7eded800de7bfede10104"
+    ],
+    "0.3.3": [
+     840368,
+     "d02eccf47ede34c05ccb3f6b338ab3932a8c8ca7afe221798c444d5e38df2c36"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-05-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 87782,
+     "digest": "5d8f0e74c2d83cededf6c86a496dda6d5efb6910462f0e56cb098f8bfd44532f",
+     "context": "8557b0ecf206e46d40836858c4e5c614739f1d532d5df586fa93e6db6e079b8c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "c90f8376793a4f9d8267b3f0e2e0e0378f5f42df1a46ff18924d070ac751d2e2",
+     "context": "f20dc0c50ecf022460f91909307098f24685a5f5d2d77de898fa6fec7819d0d6",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 59163,
+     "digest": "51c518225748ce44a37fa6fe0cfdb0c7c244c9ca9320f5f9cb65d925facd7f63",
+     "context": "fa7b6f35144b36fda1a8b37badf7d056d5331df0a09e546a628eba09f36930e1",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "d470964008bb82d1986bc6cec8dac6dfa43a0127eb210ba186d48025cac53ab8",
+     "context": "863f07a75c0200cc3aada91524c85514fab4e10d2fe70c8fee003c7b23fb7b8d",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-06": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/u1_1667_20260115160000_2048_6144/u1_1667_20260115160000_2048_6144",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     11443,
+     "5f69875e85dd1f396b27698fe79aa3e8bff20ab2f9263a015c65fd76f9469f1b"
+    ],
+    "0.0.0": [
+     304494,
+     "454343f2dd76983bfaa313faa25085d9691b5c65ef00b7ac18eb110178d64299"
+    ],
+    "0.0.1": [
+     231073,
+     "617c1821eec02537b7bd48c515d8da79de16d6f4f9dd567cc11ccaaf94c4246f"
+    ],
+    "0.1.0": [
+     1054353,
+     "696b685a1dd647b39fb52f11b72a84e65a9d2c9a05f847948430cd9abf203fd9"
+    ],
+    "0.1.1": [
+     1102156,
+     "9418024137dbdec0f824039442abc40aadf089d9a592c3dab8ef7317cf92e96b"
+    ],
+    "0.0.2": [
+     173187,
+     "10c98f5f03e310253d4853391478b1616635eb2365cc1f7b65a19f8398dcfae6"
+    ],
+    "0.0.3": [
+     116800,
+     "9c3565d04827de138657a8df270121d361190285669d2f5c3dde8aafa5a3f7a3"
+    ],
+    "0.1.2": [
+     1081319,
+     "bf8624f8f35d04a41e389c90d63393cba9a59f50ba00ee6b3b6b7c87daeb1152"
+    ],
+    "0.1.3": [
+     780702,
+     "608046aef9c4278a0b0cd5aead2c1fa38fed69ad2996687c87c198f0239561c3"
+    ],
+    "0.2.0": [
+     213450,
+     "5281d9b411962c1ab9fe96de44d807626ea03911ae3c7ea2075b1d607933e98e"
+    ],
+    "0.2.1": [
+     801443,
+     "7801bdf3e965601f3c4757335c10e34acd3c75abad6d73d294e1cdbc8923ece0"
+    ],
+    "0.3.0": [
+     2230,
+     "5fd28bc5946f3972375d376bb90950b0d6991d602e3baa0d044d20577a34fd6d"
+    ],
+    "0.3.1": [
+     246578,
+     "0580513397db9040db229182c892040e751add9c94d3796d82759ed8706206e9"
+    ],
+    "0.2.2": [
+     1119309,
+     "6b663d85975de988cdacfe11128451cf87bab05969ad0afd43e724ff4070f71c"
+    ],
+    "0.2.3": [
+     815409,
+     "6d08c117de67aa8048489ae37d52bb2eb8e067e31bef7ece1d507fafc367349f"
+    ],
+    "0.3.2": [
+     953458,
+     "8db0ed41bce03cdb8a37af2493fa5f15dc5dbf5dc00247af09767d0c13c97621"
+    ],
+    "0.3.3": [
+     724633,
+     "16670412b8f572948da2f9ada152f2257ceac612e82706d2bbe1a3f9531a3f52"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-06-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 90742,
+     "digest": "998fb8196349b9111f7f71dc1fb1ac66dade29c4110494b2051175b5b842762f",
+     "context": "5735995e8557da2069dafc00d8b65d76374f8c76354c24db916c9421ac360c2a",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 80611,
+     "digest": "e84de90c378fc61ba5e8a095e5d7909fe8f97914f3cbb4d2044c89b1730cc050",
+     "context": "58558058292d3f2e607bce12f38c6259f54711d195663704a0aa5e14a123f09d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 30847,
+     "digest": "687456223e8f9df88f6bbcb091c7ad6cfd96fd123df29dd565e86e92d29021c6",
+     "context": "c399036a185d89d8b5f2d1670f1088dd3adb92ac038027790f3699f3b36120ec",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "6ad02bf1106d868ced8687b1fe5f5e6b277c8b21e93542f196c09d3c831b09b3",
+     "context": "ea81b00b36f62d5bc43860f36f657b529f7cf0061e7fca410c1b47240db4bb15",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-07": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/u1_1667_20251206103305_5120_1024/u1_1667_20251206103305_5120_1024",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     7760,
+     "bccd5f1e7dd13bd949cf2279286da41ed552780f0e8ee058539f7029c13c9d6d"
+    ],
+    "0.0.0": [
+     1052484,
+     "8528719726a7f25d8a4d3b895d7e2fd51c34ed91b12a287033edbb9ee117b747"
+    ],
+    "0.0.1": [
+     1072500,
+     "aad929aec1b96aba5183233bed63be54db7dcada5b0445282c711edde97f50f3"
+    ],
+    "0.1.0": [
+     1017308,
+     "7eb02dc0cd348626dba1de631493f8d7903ebb6c20b8d684a1cd26ffa5a53b4f"
+    ],
+    "0.1.1": [
+     1026795,
+     "ee7641c1b34f5e621db034cc5f8f8654ba7e8c1683954cd3feba9111cc27b965"
+    ],
+    "0.0.2": [
+     1059009,
+     "cf8e812ff624260afa474a3bc6bcdb94e71fcb934eb376b50594e6a34e1da198"
+    ],
+    "0.0.3": [
+     934955,
+     "49300ba8b9818a9ebea3c8219255209c0f87d036024d2d87768d37abf85bc2ed"
+    ],
+    "0.1.2": [
+     1042998,
+     "0935d1e788ccad089d5b6669b4f2cc255dea9984fd73a5694ab0a08778d139c7"
+    ],
+    "0.1.3": [
+     932284,
+     "85ab66987dc3e2109690bdb59ff91f1bb4ad398ec6a26edc54db5f8617d84dc4"
+    ],
+    "0.2.0": [
+     990351,
+     "5aa67aeabc74afe420e2edb0d0c60ae7db3459e0f1874ef8c9750a1b73fe577b"
+    ],
+    "0.2.1": [
+     1016612,
+     "8dc8ee390e950682b5af5630e03db4f2c193b7f429e3108bcc1f665048db4bb0"
+    ],
+    "0.3.0": [
+     860729,
+     "e8e02695228de9a1663803c9aa715881188ecf82d7292a2acae10762da4ea343"
+    ],
+    "0.3.1": [
+     873183,
+     "7eb25f622935121b9b209bed7168419bf7ee2b219909c4354ae589cd14db3d5b"
+    ],
+    "0.2.2": [
+     1040169,
+     "0fbcd348df3a474d4b839baa53100752efaa0ba0e2d0bb7baa334a2d4ebeeff3"
+    ],
+    "0.2.3": [
+     906056,
+     "4636bcd8be98f80dfd3f40013a4d25851a0436c940c2607347558ec98190dd72"
+    ],
+    "0.3.2": [
+     885034,
+     "d60b40f6f7862a4e1b96438060d4520c5fd9baca3af0c4f3a6b968042358ee41"
+    ],
+    "0.3.3": [
+     777209,
+     "f640985d1a55f06361f51c072073aa181dc8bbfedcae42856d056ddc40c36dbe"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-07-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 147456,
+     "digest": "dadea842383a6ae9a68dbe61760aba634a56aa2c5744644ef6bae81541f7c085",
+     "context": "8b86ec288ba98303006ff62c13b6c0f9841a68c8f00313205e8cd05e39731ec6",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147456,
+     "digest": "3a57821296dd806702fdc30b4ad5f19ed9555074bce08a4736aff15bfa9f4b4e",
+     "context": "1c06017bd3d8c76b136f1fa2f7552775c94b2ca103262ac2ba1029387bddb3b2",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 147456,
+     "digest": "85825d863f635f367a5dbbd81fd7c3f84848fe572d85b269b329616821f8d35d",
+     "context": "15393ff3af433d531b52ef62cb4b90c6d02d58ac8eebe78aaa4918a7df40968d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "54003fad6d2af5808353eb37bcc55a0eaa594e6a0e46943544be4e8bf00d5f5b",
+     "context": "d7c588dd6f2e3c301b907927e545aa314fde5dc6b7cdedc0ea59d6e1c3c826d0",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-08": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/20260110010000-w033_2026011001_flatboi/u1_1667_20260110010000_4096_3072",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     15786,
+     "89a17c116dd5ea31afac9138206f046e42f98fcb3a78bf846f18d10e61d247d2"
+    ],
+    "0.0.1": [
+     183286,
+     "f42a0ad7400ef9e6e2d54b01ee6557f3963544712cfa12a6abf370f30b8f90bf"
+    ],
+    "0.1.1": [
+     286859,
+     "9d0f1ce9e150cb657e70d574c1f8b7575869f626c80778e11ccb129811ea3337"
+    ],
+    "0.0.2": [
+     963348,
+     "05a1755bb0f6fa117e08345f567eb0ab0a420962ce466d9e0913952073507aa8"
+    ],
+    "0.0.3": [
+     988355,
+     "d57c68dd3f82ca3cf5ba7fe1a7bb5c268554df5f81787ec69ddc503198a832ed"
+    ],
+    "0.1.2": [
+     542278,
+     "9a0f0fe342289220179c4a239bbe4eef7400a115c5e6b71903a87de1d831c84e"
+    ],
+    "0.1.3": [
+     974649,
+     "1d89f9a6d9c626212b053576549190d93abf410ab5ec0136bf13435dc83d053a"
+    ],
+    "0.2.1": [
+     965063,
+     "76535877178d9c06ba114aac8bf4770b55d9b8f9918375be16b4f15637d3f584"
+    ],
+    "0.3.1": [
+     345305,
+     "75d1b88265680c0ebd4677ca7f0f0ca37b57e6a8964c23a4c4d2e4570f32b27c"
+    ],
+    "0.2.2": [
+     906991,
+     "2253c3fdc36eb3b6b06f3ec110aa1506df7c074b58dd3d314832eefe8d292bea"
+    ],
+    "0.2.3": [
+     650342,
+     "1578ab2bc2aa0d8115c70bd5bb2bdb0a567c884e4e55dfaf7ce747fd7faf2f40"
+    ],
+    "0.3.2": [
+     891145,
+     "8d40a2ed63d3a00ce29cc46463da150cbe3bb07a5cee826caec57d797642e498"
+    ],
+    "0.3.3": [
+     377202,
+     "03bc17cc57961cd4bc7b9769630fa54771516b42df3b45fbab270f4cadffc7da"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-08-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.1.1"
+     ],
+     "measured": 2382,
+     "digest": "496f6fb315855e8d1f35b447f36237001926203c59608726619b285caba8fadf",
+     "context": "b2b3ce2d73d2545c85274fd77dce937506b469985186d344996a97b2c4e4d2b2",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 135654,
+     "digest": "bfbe3fe46928aea0df0799bd911715d0172baa4a2f4714fe656c7d3ae5663766",
+     "context": "63016b498238d32156bd97663cf59bb12d8cf233cb0448c5adfa76df6144fa16",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1"
+     ],
+     "measured": 38311,
+     "digest": "5c6beb6e2815eeabfa0a6bf7e781dbd984bc29f6fd94b92d279b1aba3cf39862",
+     "context": "839883c995a17c50fb1fcc2826d9be4288ab446bf34b110fd7523c025ed0ac01",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 127193,
+     "digest": "89cfb50f3b3aca2d959fa577e69501d5694c3b6d4dc4b91cfee4e9ad2833381c",
+     "context": "8fcb8b306a7ddaa9ae41fa920d6c0f21aa489330f337b15c7d4c0050dc985fa5",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-09": {
+   "size": [
+    988,
+    988
+   ],
+   "source": "PHerc1667/20260123230000-w037_2026012323_flatboi/u1_1667_20260123230000_4096_6144",
+   "group": "1667-proxy",
+   "kind": "prediction",
+   "family": "u1_1um",
+   "assets": {
+    "origin_label.png": [
+     17718,
+     "5c0b64056fd1411c5f15264ec4073d5ffe911c183ee5ec15453233b6e28dfe10"
+    ],
+    "0.0.0": [
+     738637,
+     "2ba38a41b768731ea89a46b70e7c74128e91c382f811f9eb36cb1caad83cc8d6"
+    ],
+    "0.0.1": [
+     574253,
+     "74269d8da778ae2737c15db502b07e20c111fdc0be3cc52c95a787377527ba91"
+    ],
+    "0.1.0": [
+     969307,
+     "e169ceb3309c86c09c1f0c6b039c52ed6fd45c82bd0b4c2ca4a16995e27148e8"
+    ],
+    "0.1.1": [
+     1067304,
+     "9b0f119d1e60f00e77e7b0c397d3e3b185c9143167505efcaecc724f311fbb22"
+    ],
+    "0.0.2": [
+     970962,
+     "210c78717a75375af570c99d2ee799e51a761e5f5756b5cafdc21be68b5e0235"
+    ],
+    "0.0.3": [
+     951698,
+     "4bf87cef569b801f01fc9ac51676d30a5e5d664d9ed6bc3e9b2c7d157a1305f3"
+    ],
+    "0.1.2": [
+     1083033,
+     "337b95f50ba12fb360d74c09519e22e294d6eb8af02b35cb18ac9fada729ca24"
+    ],
+    "0.1.3": [
+     953383,
+     "706ff6d1727ac34810cb4a489b5bb3cd9a0c36e9616eef54986e2e398b7b9121"
+    ],
+    "0.2.0": [
+     393476,
+     "6290209a57579e7a8c8009d15140c04c8f761cf0384231afc3c9c9f2dc1a901a"
+    ],
+    "0.2.1": [
+     795140,
+     "1c5336af6c895827ca6934a52a3864c7ccd4d2b29c31dd0a7bc56bd71a303495"
+    ],
+    "0.3.0": [
+     256,
+     "187811a6ef4d4671b34c5ad65e665323bf45ead7c6bb393b4fa872b7dfa8041e"
+    ],
+    "0.3.1": [
+     38421,
+     "234e77cbda3157b0630ca3449ce2df24e5d27bb745bee3629e9506f4621b716a"
+    ],
+    "0.2.2": [
+     1036417,
+     "10e90ba7757de77160dec7e310987bb183ea24426407aa7a53bb0d0de29de52f"
+    ],
+    "0.2.3": [
+     941525,
+     "975d76cbf3e345e2a7e26c537bde60264ea907814dee0effcac1be1788597759"
+    ],
+    "0.3.2": [
+     723671,
+     "0381c979ebf5fa5ed7665cf5470a3eddd30df1a54584aae8706071c8ef759761"
+    ],
+    "0.3.3": [
+     832181,
+     "f0eee1256017ffaa8cbd99b5c6f193238df3bbba8c10b7d9cd48ecd6fdd8445e"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-09-00",
+     "yx": [
+      46,
+      46
+     ],
+     "outer": [
+      -18,
+      -18
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.1.0",
+      "0.1.1"
+     ],
+     "measured": 118812,
+     "digest": "b323742e751cd38a21af1d93b44b94ed38598abb5de3b6b6dda0c5f212c44b35",
+     "context": "a498234bfbd16f8bc1342e79cc36a8aba9e8d8f750b61c73c8d19e35700f17de",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-01",
+     "yx": [
+      46,
+      558
+     ],
+     "outer": [
+      -18,
+      494
+     ],
+     "tiles": [
+      "0.0.1",
+      "0.0.2",
+      "0.0.3",
+      "0.1.1",
+      "0.1.2",
+      "0.1.3"
+     ],
+     "measured": 147234,
+     "digest": "ede9386c2b6adecfb98d1969f59be0fc33d35fd27cdc2ba9f3f57519997c794a",
+     "context": "9dfa8c791f093a657512fe894bc63c785cfe0388371431ead96c9ebfc500fc5a",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-02",
+     "yx": [
+      558,
+      46
+     ],
+     "outer": [
+      494,
+      -18
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1"
+     ],
+     "measured": 45740,
+     "digest": "f92e52048c1225e68c3ea8c690d6d6e3374a13d247bff4c7727b9de0a887688b",
+     "context": "ea937aa8aa335c79f7a2ee89d9026a307d212de54f841af2d5e09e443af7ff06",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-03",
+     "yx": [
+      558,
+      558
+     ],
+     "outer": [
+      494,
+      494
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 143120,
+     "digest": "ce0d12ed0cb3b28a8cbeac17b5f0581c82625cbd5917951cfd29d554731550a6",
+     "context": "1d93c87b54067084a2adfc449a415fb66b7ed1627df3f81450165299066e938e",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  }
+ },
+ "url": "https://huggingface.co/datasets/vincentl065/herculaneum-ink-labels/resolve/e5db4e3708dcc9d2377953e48ec13173981775a6/",
+ "plan": "9bed11ddafeec6b2aa66097f48332c9373ff944db6c1d264e53abb7a308ac417",
+ "context": "d180e284efa2433945c4b2c94c4c59ce7473d8b3bcd098abf30898a389c92336",
+ "protocol": "3e27b72cdfc8382b0d028f0a636e275cb50e7a28c0c602e0f5347931133ebd78"
+}

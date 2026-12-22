@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; script-src 'self' file: 'unsafe-inline'">
+<title>RC14 · Surface comparison</title>
+<style>
+:root{color-scheme:dark;--paper:#d7e5e7;--t:#92aab1;--cyan:#61e0c2;--warm:#ffbc66;--line:#294652;--bg:#0f2029}
+*{box-sizing:border-box}body{background:#09171e;color:var(--paper);margin:0;font:15px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1300px;padding:18px 27px;margin:auto}header,.row,.head,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:12px}h1,h2,p{margin:0}h1{font-size:22px;letter-spacing:-.5px;color:#f5f5eb}
+b{font-weight:600}small,.sub{color:var(--t);font-size:13px}a{color:var(--cyan)}button,select{font:inherit;color:#e2edf0;background:#172f3c;border:1px solid #365868;border-radius:6px;padding:6px 10px;cursor:pointer}
+button:hover,select:hover,button:focus-visible,select:focus-visible{border-color:var(--cyan)}button:disabled{opacity:.45}
+input{accent-color:var(--cyan);cursor:pointer;vertical-align:middle;margin:0 4px 0 0}label{cursor:pointer}
+nav{padding:10px 0;border-block:1px solid var(--line);justify-content:space-between}
+#site{max-width:100%}#details{overflow-wrap:anywhere;margin:5px 0 10px}#time{font-weight:600}
+.compare{background:var(--bg);border:1px solid var(--line);padding:15px 17px;border-radius:10px}
+.head{justify-content:space-between;margin-bottom:10px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.panel{min-width:0}.name{border-left:4px solid var(--warm);padding-left:9px;margin:0 0 9px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+#right .name{border-color:var(--cyan)}.name select{max-width:100%;font-size:16px;font-weight:600}
+.stage{position:relative;background:#152b35;aspect-ratio:1;overflow:hidden}.show{display:block;width:100%;height:100%;object-fit:contain}
+.stage em{position:absolute;top:8px;left:8px;background:rgba(6,18,24,.81);padding:2px 8px;border:1px solid #39525c;border-radius:4px;font-size:13px;color:#e1eef0;font-style:normal;pointer-events:none}
+.stage a{position:absolute;right:6px;top:8px;color:white;background:#09212dc9;padding:2px 7px;border-radius:6px;font-size:12px}
+.stage.absent:after{position:absolute;inset:0;display:grid;place-items:center;content:attr(data-missing);color:var(--t)}
+.legend{display:flex;flex-wrap:wrap;gap:5px 14px;color:#abbfc6;font-size:13px;margin-top:10px}span.dot::before{display:inline-block;content:'';width:10px;height:10px;background:var(--dot);margin-right:5px}
+[hidden]{display:none!important}hr{border:0;border-top:1px solid var(--line);margin:16px 0}.timeok{color:var(--cyan)}.late{color:var(--warm)}
+#xybar{margin:10px 0;display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;gap:12px}
+#slice{width:100%}.xy canvas{display:block;position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+#position{margin-left:auto}.snap{padding:4px 12px}.table{overflow:auto}table{width:100%;border-collapse:collapse;text-align:right;margin:10px 0}th,td{padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}th{font-weight:500;color:var(--t)}th:first-child,td:first-child{text-align:left}tr.active{background:#203945}
+details{margin:16px 0;padding:10px 14px;background:var(--bg);border-radius:8px}details p{max-width:970px;margin:10px 0;color:#b9cbd0}summary{cursor:pointer}footer{font-size:13px;color:var(--t);margin-bottom:16px}
+@media(min-width:1140px){.stage{max-height:54vh;max-width:54vh;margin:0 auto}.pair{gap:18px}}
+@media(max-width:730px){main{padding:8px}.compare{padding:9px}.pair{gap:6px}.name select,body{font-size:13px}.stage em{font-size:11px;padding:1px 4px}.stage a{display:none}#xybar{gap:5px}#position{display:none}th,td{padding:5px}}
+</style></head>
+<body><main>
+<header><h1>RC14 <span style="color:#63848e">/</span> Surface comparison</h1>
+<div class="row"><span id="count" class="sub"></span><a href="cases.csv">All measurements · CSV</a><button id="lang">中文</button></div></header>
+<nav><div class="row"><button id="prev" aria-label="Previous">←</button><select id="site" aria-label="Region"></select><button id="next" aria-label="Next">→</button></div>
+<div class="row"><label for="clock" id="cLabel">Clock</label><select id="clock"><option>55 s</option><option selected>60 s</option><option>65 s</option><option value="all">∞</option></select><span id="time"></span></div></nav>
+<div class="sub" id="details"></div>
+<section class="compare">
+<div class="head"><b id="topCaption"></b><div class="row"><select id="mode" aria-label="Surface view"></select><button id="exchange">⇄</button></div></div>
+<div class="pair"><div class="panel" id="left"></div><div class="panel" id="right"></div></div>
+<div class="legend" id="mapKey" hidden></div><div class="sub" id="note"></div><hr>
+<div class="head"><b id="section"></b>
+ <div class="row"><label style="color:#f9f5e6"><input type="checkbox" id="solver" checked><span id="lines"></span></label>
+ <label style="color:#84bdff"><input type="checkbox" id="a" checked>A</label>
+ <label style="color:#ff7aa8"><input type="checkbox" id="b" checked>B</label>
+ <label><input type="checkbox" id="points" checked><span id="guide"></span></label>
+ <button id="clear" class="snap"></button></div>
+</div>
+<div id="xybar"><b id="plane">Z</b><button class="snap" id="back">−</button><input type="range" value="6" min="0" max="12" id="slice" aria-label="Z"><button class="snap" id="advance">+</button></div>
+<div class="pair"><div class="stage xy" id="x0"><canvas id="p0" aria-label="First XY view"></canvas></div><div class="stage xy" id="x1"><canvas id="p1" aria-label="Second XY view"></canvas></div></div>
+<div class="legend"><span id="reference"></span><span id="position"></span></div>
+<div class="row" style="margin-top:10px"><button id="save" disabled>VC3D</button><span id="marker" class="sub"></span></div>
+</section>
+<div class="table"><table><thead><tr id="th"></tr></thead><tbody id="values"></tbody></table></div>
+<p class="sub" id="denom"></p><details><summary id="help"></summary><div id="how"></div></details>
+<footer id="footer"></footer>
+</main>
+<script src="cases.js"></script>
+<script>
+'use strict';
+window.SECTIONS={};
+const $=id=>document.getElementById(id), names={Slope:'Ink Slope',Mounted:'v5 · moving frame',Arc:'Arc',Bent:'RC14 · Recto'};
+const ids=['left','right'], arms=Object.keys(names);
+let zh=navigator.language.toLowerCase().startsWith('zh'), params=new URLSearchParams(location.search);
+let i=Math.min(CASES.length-1,Math.max(0,parseInt(params.get('case'),10)||0));
+let active=CASES[i],chosen=['Slope','Bent'],xy=null,hover=null,point=null;
+if(arms.includes(params.get('left')))chosen[0]=params.get('left');
+if(arms.includes(params.get('right')))chosen[1]=params.get('right');
+const say=(en,cn)=>zh?cn:en,txt=(id,t)=>$(id).textContent=t;
+function options(el,choices,select){
+ el.replaceChildren();for(const [key,label] of choices)el.add(new Option(label,key,false,key===select))
+}
+function captions(){
+ document.documentElement.lang=zh?'zh-CN':'en';txt('lang',zh?'EN':'中文');
+ txt('count',CASES.length+say(' regions',' 处区域'));txt('cLabel',say('Clock','时间预算'));
+ txt('topCaption',say('01    Surface · native CT texture','01    纸面与 CT 纹理'));
+ txt('section',say('02    Same XY plane','02    同一张原始 XY 切片'));txt('guide',say('Marks','起点'));
+ txt('clear',say('CT only','只看 CT'));txt('lines',say('Prediction','预测'));
+ txt('reference',say('Blue A · target chart     Pink B · competing chart     Bar · 1 mm','蓝色 A 为目标网格，粉色 B 为竞争网格。白色标尺为 1 mm'));
+ txt('help',say('How to interpret the measurements','如何解读这些指标'));
+ txt('footer',say('For local review only. CT © Vesuvius Challenge contributors. Reference meshes from corrected ATLAS-15k. See CREDITS.md before sharing.','仅供本地研究。CT 来自 Vesuvius Challenge，参考面来自校正版 ATLAS-15k。共享前请阅读 CREDITS.md。'));
+ const notes=[
+ say('All solvers received the same CT and four ordered positions. Each surface was exported, reopened and rendered. The clock runs from the first site of a scan, including previous sites. It excludes setup, downloading, marking and later assessment. Late results stay visible.','所有方法收到同一 CT 和四个有序坐标。计时从每卷首处开始，包含先前各处、导出、重新载入和墨迹推理，排除准备、下载、人工标记与事后评分。超时结果仍显示。'),
+ say('The leading v5 comparison here uses its three-view network on a moving frame. Results for the original fixed v5 queries are separate. Each row describes one site. The operation order is identical at each site, with the method order rotated across scans.','这里的 v5 使用移动坐标系和三视角预测。原版 v5 的固定查询结果另报。表内只列当前位置。每种方法的区域顺序相同，各卷轮换方法顺序。'),
+ say('Area in mm² uses the eligible reference cells beyond the guide exclusion. All four corners and two centroids must pass the four-voxel tolerance. A B contact is a separate check against a second reference. Neither reference identifies a physical winding with certainty. The shared column scores cells intersected once by all four solvers.','面积单位为 mm²，已排除起点线附近。四个角点和两个三角形中心均须在四体素内。B 接触用第二张参考网格测量。这两张网格均不能确认物理卷层编号。共同命中仅统计四种方法都能唯一覆盖的区域。'),
+ say('Use arrows to change region. Use [ and ] to change slice. Press X for the CT alone. Click the top image to open it at full size. Original image coordinates depend on each method. For a registered comparison choose the first view.','方向键切换区域，方括号切换切片，X 键隐藏或恢复叠加线。点击上图查看原尺寸。原生纹理可能存在旋转或翻转，统一位置对比请选第一项。')];
+ $('how').replaceChildren(...notes.map(s=>{let p=document.createElement('p');p.textContent=s;return p}));
+ const m=$('mode').value||'common';
+ options($('mode'),[['common',say('Registered texture','同位置纹理')],['native',say('Native surface','各自展开纹理')],['map',say('Cell agreement','几何误差分布')]],m);
+ const words=zh?['未评分','无完整覆盖','多次相交','其他偏差','超过 8 体素','符合 A','接触 B']:['Outside','Uncovered','Multiple','Other miss','Over 8','Matches A','Touches B'];
+ $('mapKey').replaceChildren(...['152b35','495a66','9e7bb3','bcab87','ef9851','39bea0','ff5f72'].map((c,j)=>{
+ let t=document.createElement('span');t.className='dot';t.style.setProperty('--dot','#'+c);t.textContent=words[j];return t}));
+ $('th').replaceChildren(...(zh?['方法','总用时 s','覆盖','符合 A','最大连续面','共同命中','接触 B','偏差 >8']:['Method','Elapsed s','Unique','On A','Largest','On shared','B contact','Over 8']).map(label=>{let c=document.createElement('th');c.textContent=label;return c}));
+}
+function setPanel(j){
+ const parent=$(ids[j]);let m=chosen[j],t=active.panels[m],mode=$('mode').value;
+ const selector=document.createElement('select');selector.setAttribute('aria-label',ids[j]);
+ options(selector,arms.map(k=>[k,names[k]]),m);selector.onchange=()=>{chosen[j]=selector.value;paint()};
+ const head=document.createElement('div');head.className='name';let time=document.createElement('span');time.className=status(t);
+ time.textContent=t.done.toFixed(2)+' s · '+t.good.toFixed(3)+' mm²';head.append(selector,time);
+ let stage=document.createElement('div');stage.className='stage';
+ if(active.absent||(!t.mesh&&mode!=='map')){stage.classList.add('absent');stage.dataset.missing=t.why||say('No result','无结果')}
+ else{let a=document.createElement('a'),img=new Image();img.alt=names[m]+' '+mode;img.className='show';img.src=active.id+'/'+m+'-'+mode+'.png';
+ img.onerror=()=>{stage.classList.add('absent');stage.dataset.missing='Missing image'};a.href=img.src;a.target='_blank';a.rel='noopener';a.textContent='↗';img.onclick=()=>a.click();img.style.cursor='zoom-in';stage.append(img,a)}
+ parent.replaceChildren(head,stage)
+}
+function status(t){return t.read&&($('clock').value==='all'||t.done<=parseInt($('clock').value,10))?'timeok':'late'}
+function paint(){
+ let r=active;ids.forEach((_,j)=>setPanel(j));let mode=$('mode').value;
+ $('mapKey').hidden=mode!=='map';
+ txt('note',mode==='common'?say('Each solver sampled on the unique intersection with a reference normal, up to ±64 voxels. A common contrast window is used.','沿参考面法线在 ±64 体素内求唯一交点，显示该点的 CT 灰度。各图使用相同的亮度范围。'):mode==='native'?say('Center plane of each saved stack. The two UV grids may have different orientations.','每张图来自导出后重新读取的中央层，各自的 UV 网格方向可能不同。'):say('Each square represents a measured cell of chart A. The color for B contact has priority.','每个小格是目标网格 A 的一个单元。若与 B 接触则优先着红色。'));
+ txt('details',r.key+'   /   '+r.scan.slice(0,14)+'    ·    '+r.pitch+' µm    ·    '+r.side+'³    ·    '+say('second chart ','另一网格 ')+r.other);
+ txt('time',arms.filter(m=>status(r.panels[m])==='timeok').length+'/4 '+say('complete','按时完成'));
+ txt('denom',say('Eligible A','A 可评面积')+' '+r.total.area.toFixed(3)+' mm²    ·    '+say('B check','B 可评面积')+' '+r.total.dual.toFixed(3)+' mm²    ·    '+say('Shared','共同覆盖')+' '+r.total.shared.toFixed(3)+' mm²');
+ $('values').replaceChildren(...arms.map(m=>{let t=r.panels[m],tr=document.createElement('tr');if(chosen.includes(m))tr.className='active';
+ [names[m],t.done.toFixed(2),...['seen','good','largest','shared_good','contact','extreme'].map(k=>t[k].toFixed(4))].forEach((s,j)=>{let td=document.createElement('td');td.textContent=s;if(j===1)td.className=status(t);tr.append(td)});return tr}));
+ $('prev').disabled=i===0;$('next').disabled=i+1===CASES.length;draw();
+}
+function z(){return (active.z||[])[Number($('slice').value)]}
+function draw(){
+ const n=active.side,orig=active.origin,level=z(),valid=level!==undefined;
+ txt('save',say('Export VC3D point','导出 VC3D 坐标'));$('save').disabled=!point;
+ txt('marker',point?active.scan.slice(0,14)+'    ·    XYZ  '+point.join('  '):say('Select a position on either XY image. Use its original scan in VC3D.','点击任一 XY 图选定复核点，请在 VC3D 里打开对应扫描。'));
+ txt('plane',valid?'Z '+(orig[2]+level):'Z —');$('back').disabled=!valid||$('slice').value==='0';$('advance').disabled=!valid||$('slice').value===$('slice').max;
+ const table=valid&&SECTIONS[active.id]&&SECTIONS[active.id][level];
+ for(let j=0;j<2;j++){
+  let m=chosen[j],c=$('p'+j);if(c.width!==n*2)c.width=c.height=n*2;const g=c.getContext('2d');g.setTransform(2,0,0,2,0,0);g.clearRect(0,0,n,n);
+  if(!valid||!xy||!xy.naturalWidth){g.fillStyle='#94abb1';g.fillText(valid?'…':say('No CT','缺少 CT'),12,25);continue}
+  g.imageSmoothingEnabled=false;g.drawImage(xy,0,0,n,n);g.lineCap='round';
+  function path(key,color,width){if(!table||!table[key])return;let v=table[key];g.strokeStyle=color;g.lineWidth=width;g.beginPath();
+   for(let k=0;k<v.length;k+=4){g.moveTo(v[k]/16,v[k+1]/16);g.lineTo(v[k+2]/16,v[k+3]/16)}g.stroke()}
+  if($('a').checked)path('A','#84bdff',2.4);
+  if($('b').checked)path('B','#ff7aa8',1.9);
+  if($('solver').checked)path(m,j?'#61e0c2':'#ffbc66',1.05);
+  if($('points').checked)for(let [x,y,z0] of active.marks)if(Math.abs(z0-orig[2]-level)<=.5){g.lineWidth=1.4;g.beginPath();g.arc(x-orig[0]+.5,y-orig[1]+.5,4.6,0,2*Math.PI);g.strokeStyle='white';g.stroke()}
+  let w=1000/active.pitch;g.fillStyle='#07151e';g.fillRect(9,n-16,w+4,5);g.fillStyle='white';g.fillRect(11,n-15,w,3);
+  if(point&&point[2]===orig[2]+level){g.lineWidth=1.3;g.beginPath();g.arc(point[0]-orig[0]+.5,point[1]-orig[1]+.5,6.6,0,2*Math.PI);g.strokeStyle='#ffdb61';g.stroke()}
+  if(hover){let x=hover[0]+.5,y=hover[1]+.5;g.lineWidth=.7;g.strokeStyle='#ffffe2';g.beginPath();g.moveTo(x-10,y);g.lineTo(x+10,y);g.moveTo(x,y-10);g.lineTo(x,y+10);g.stroke()}
+ }
+ txt('position',hover&&valid?'XYZ  '+[hover[0]+orig[0],hover[1]+orig[1],level+orig[2]].join('  '):'')
+}
+function goPlane(){
+ xy=null;draw();if(!active.z)return;
+ let img=new Image();xy=img;img.onload=()=>{if(xy===img)draw()};img.src=active.id+'/'+z()+'.png'
+}
+function go(k){
+ if(k<0||k>=CASES.length)return;
+ active=CASES[i=k];hover=null;point=null;xy=null;$('site').value=String(i);
+ let r=active;$('slice').max=(r.z||[0]).length-1;$('slice').value=r.z?r.z.indexOf(r.center):0;$('slice').disabled=!r.z;
+ if(r.z&&!SECTIONS[r.id]){let node=document.createElement('script');node.src=r.id+'/curves.js';node.onload=draw;node.onerror=()=>txt('reference','Missing overlays');document.head.append(node)}
+ paint();goPlane()
+}
+function step(d){$('slice').value=Number($('slice').value)+d;goPlane()}
+let prior=null;function raw(){const list=['a','b','solver','points'];if(prior){list.forEach((s,k)=>$(s).checked=prior[k]);prior=null}
+else{prior=list.map(s=>$(s).checked);list.forEach(s=>$(s).checked=false)}txt('clear',prior?say('Restore','恢复'):say('CT only','只看 CT'));draw()}
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);$('back').onclick=()=>step(-1);$('advance').onclick=()=>step(1);
+$('site').onchange=()=>go(Number($('site').value));$('slice').oninput=goPlane;$('mode').onchange=paint;$('clock').onchange=paint;
+$('lang').onclick=()=>{zh=!zh;captions();paint()};$('exchange').onclick=()=>{chosen.reverse();paint()};$('clear').onclick=raw;
+for(const k of ['a','b','solver','points'])$(k).onchange=()=>{prior=null;txt('clear',say('CT only','只看 CT'));draw()};
+function pick(e){
+ if(!active.z||!xy||!xy.naturalWidth)return null;
+ let r=e.target.getBoundingClientRect(),n=active.side;
+ let a=[Math.floor((e.clientX-r.left)/r.width*n),Math.floor((e.clientY-r.top)/r.height*n)];
+ return a.every(v=>Number.isInteger(v)&&v>=0&&v<n)?a:null
+}
+for(const k of ['p0','p1']){
+ $(k).onpointermove=e=>{hover=pick(e);draw()};$(k).onpointerleave=()=>{hover=null;draw()};
+ $(k).onclick=e=>{let v=pick(e);if(v){point=[...v,z()].map((a,i)=>a+active.origin[i]);draw()}}
+}
+$('save').onclick=()=>{
+ if(!point)return;
+ const vol=active.scan.slice(0,14);
+ const collection={uuid:crypto.randomUUID(),name:'RC14 '+vol+' #'+active.id,color:[1,.72,.16],
+  points:{'1':{p:point.slice(),creation_time:0,wind_a:null}},metadata:{winding_is_absolute:false}};
+ const data=JSON.stringify({vc_pointcollections_json_version:'1',collections:{'1':collection}},null,2);
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));
+ a.download='rc14-'+vol+'-'+point.join('-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+document.addEventListener('keydown',e=>{if(e.target.matches('input,select')||e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='ArrowLeft')go(i-1);if(e.key==='ArrowRight')go(i+1);if(e.key==='[')step(-1);if(e.key===']')step(1);if(e.key.toLowerCase()==='x')raw()});
+options($('site'),CASES.map(r=>[String(r.id),String(r.id+1).padStart(2,'0')+'   /   '+r.roll+'    '+r.key.slice(r.roll.length+1)]),String(i));
+captions();go(i)
+</script></body></html>

@@ -1,0 +1,6749 @@
+{
+ "groups": {
+  "Paris4-00": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/gp_Paris4_20230620230617__0_0/gp_Paris4_20230620230617__0_0",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20230620230617",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     5661,
+     "f8840e27d078b66e665ab176fa2226114f4d4f27eb88acddc220daa0ccd545e3"
+    ],
+    "0.3.1": [
+     178947,
+     "8d250d0c29169dc83906504a509e9ceb7a0940e4cb5ce66c37e09ba9fc7c0cf2"
+    ],
+    "0.3.2": [
+     838870,
+     "4143476243aec6a208a838f2ceda2031477819cd0b78bef3a879e9d656c9db97"
+    ],
+    "0.4.1": [
+     445596,
+     "857b245b4504aee79c57f200fed83892e6dd67f7596be3aa1bb24688dd5c765c"
+    ],
+    "0.4.2": [
+     1160710,
+     "f8c2ff37e0b7de2f736590b072c468583492b97cb614ae9f0a509e67038a715d"
+    ],
+    "0.3.3": [
+     987054,
+     "e84db395ebc441b30b77abc18150104fe6650b9612847654b55dd16b53e99288"
+    ],
+    "0.3.4": [
+     804061,
+     "09952a3767b630d8169d0435a3e94cf41e7feb5d4cf795ddbe5ab89319167a95"
+    ],
+    "0.4.3": [
+     1150666,
+     "3a782768999aa061f8f321352a0fecdb52a0574dc5d20a6464b10b95e4a1714d"
+    ],
+    "0.4.4": [
+     1150750,
+     "44ef8738ef4708a2ec11c0f58ab35de85a20188642ac0821a3ca2f64321eed14"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-00-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-00-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-00-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.3.1",
+      "0.3.2",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 30730,
+     "digest": "dc80cd5c4787b030cd6f67601279476c65946299ebcf1cd31c1e9e0c061d2b17",
+     "context": "9e468ff7d79f52eba73ca7103d37f0bf79dffefb4838fe1840f2377ce200e4ed",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-00-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 106869,
+     "digest": "c931d3f08cfed258d8ec2015f3a1ad5c214928df672826d06da4c12aa882a917",
+     "context": "ad4123c17c1e6387e56e261c2a5d544bb12d4560600c86c02c0740a179b7c5ad",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-01": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/gp_Paris4_20230820203112__0_1520/gp_Paris4_20230820203112__0_1520",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20230820203112",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7000,
+     "a15774a44986406c42e731cd26b87b0a63238908aee717d189c99ca32e6694ba"
+    ],
+    "0.0.0": [
+     481104,
+     "cef5c9fdac7eebe56311eb1ac2dc169aaedca99b9188c3f946405c9c022515ee"
+    ],
+    "0.0.1": [
+     286051,
+     "1c8f76865bbbcc28d4ad0ddfcb6ef6e61c2d845d86885ab9758d433459cd05ca"
+    ],
+    "0.0.2": [
+     33274,
+     "6a9653ee08ad2f04ab2de7e81cb15e7757fad37f9917f6d544254fdead0c7596"
+    ],
+    "0.1.0": [
+     1169866,
+     "c00913916262881aa2c6fd9e55f237b4949f42c7a537accbf470738a840debc5"
+    ],
+    "0.1.1": [
+     1162046,
+     "738e885468b0a495d1988869153008c60ee7eb86450f049337898b41ccd9c22d"
+    ],
+    "0.1.2": [
+     708855,
+     "550d070769fe05061c857bf84cad2e39e1ee9c35f1ace5975476da2a62e6076d"
+    ],
+    "0.2.0": [
+     1160565,
+     "866bbe880067705e645bb878285d700b5f82360ba9509c99218667bbd42e8d09"
+    ],
+    "0.2.1": [
+     1152670,
+     "8e6043b853a0897cab3b25ef558dfa6653c72fd3ca8bbf463ac1484289aa01ab"
+    ],
+    "0.2.2": [
+     505217,
+     "4b6741dcb6244505e215eab5c5986bc53b655b9aff67e68aa222796c9c0f9bbb"
+    ],
+    "0.3.0": [
+     665291,
+     "c86bce5c9170b5ad31cb4bd182db871617265fd3ede2ba35a982c3510707e560"
+    ],
+    "0.3.1": [
+     600222,
+     "1f7d008a2c7e9d530439eedb5090b02104844efbca354500182401eafe17c7cc"
+    ],
+    "0.3.2": [
+     82292,
+     "2c12d2710367a8c6dc6093785701c098a7e069be3e40008f85274fb04754b34d"
+    ],
+    "0.4.0": [
+     1022196,
+     "13798090572c773912d70213867c63c5b172c72f847e6ff6c46818575cd35628"
+    ],
+    "0.4.1": [
+     376869,
+     "f0f298b756e33e2a7af3f1d6c852feef583bf6362d4498b97e6b0a6d085f1cd3"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-01-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 142715,
+     "digest": "b36db9c566d6fbcfbc499af4b7a8e803e16a3a418cd640a2a217074dd907437f",
+     "context": "13805db8e6d99dc1902deefd84e3818d95dec44b7c3a00a85d94c9f67cbd0070",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-01-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.1.2",
+      "0.2.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "8b6d952a9852960135fef97b2f3f8310e832b3d26ced24bbbe42b7c6b657a69d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-01-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1"
+     ],
+     "measured": 70662,
+     "digest": "a0d9570a8d55bcd3f0d76faf6ae0a25d0d9e21cb4a43975e5918ff0a589ecaa9",
+     "context": "cde26689515751cecb67e28b3a3beb1fe4b9f594417ef22c332d9fd18492b573",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-01-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.3.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-02": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__0_21280",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     8940,
+     "3f64ef6275184e0c1915632f65a389765aad35ca87cf6b74f47f1a6bd261b050"
+    ],
+    "0.1.0": [
+     239043,
+     "7e43181467e4e340e047c58365f9695be5e5117f492bcf4a502c05c57dcc19f5"
+    ],
+    "0.1.1": [
+     32109,
+     "5fc6c5dbe275b8dae4e07cbdb33b2325960e95b2b8d7279a1ee13f6553b06c68"
+    ],
+    "0.1.2": [
+     29331,
+     "50ba397b520d4993355c49d2e91946745b5357f7a1a88f90186b958ad007c29c"
+    ],
+    "0.2.0": [
+     1087329,
+     "392622b29e0dcbf537c47ee0b88dd5c1067d3e4f0b6140613bf0d049a55ddc02"
+    ],
+    "0.2.1": [
+     1039953,
+     "cb3943a3b8619ea4432ae977f3aa363ac1e2c18428fb6c04bca809c7924df62d"
+    ],
+    "0.2.2": [
+     1068202,
+     "836bf8a0335d6cc55a2e2157c05e32a0f90faaa17782af41ca48a06228ed7c58"
+    ],
+    "0.1.3": [
+     143383,
+     "1f76bb381c0c62f861dfdfbfcc3fc4b3fb1fa5749a24227883516cded59754f9"
+    ],
+    "0.1.4": [
+     18859,
+     "e0f40acc89778c6469f1545521ada84b56622683c1d40ea0ba1c73488171d990"
+    ],
+    "0.2.3": [
+     1108709,
+     "b3cb963f7e09c8b93c88444d8f0125a79bd2eb7c1e406a3eaa6780bcc9ddaddd"
+    ],
+    "0.2.4": [
+     947422,
+     "a84dfa3c4d8dace1ce3757746d06fb6523ccd39b734631f4aa91a961810dc899"
+    ],
+    "0.3.0": [
+     1087739,
+     "2787aa6e90ecdc34d32e1fb905aa8aec6e40a1b366679b45d452aabe0f60901b"
+    ],
+    "0.3.1": [
+     1121118,
+     "8c09b69e36ddfd2d63f0248e7fd82ac6502fd6b13d49b7d63aab73e3915df125"
+    ],
+    "0.3.2": [
+     1136922,
+     "6e809f539f0e5bb549b79c3a9bb4e2c79c0394dcbdbd117080544a0b79a00bc7"
+    ],
+    "0.4.0": [
+     1070970,
+     "e13a569edb1f908b7b038f5d3e5ff7a65de3f00fa5a385efdca2fb8585832767"
+    ],
+    "0.4.1": [
+     1130213,
+     "816af3010dbf77acfcabf872d056f41e6f342b01974c2b14a1a25784d73f1393"
+    ],
+    "0.4.2": [
+     1134811,
+     "ba7ae34098c1de68b63291cbe973de8b893115ec83694544f290a71d7c5d7bf3"
+    ],
+    "0.3.3": [
+     1137054,
+     "555c9585ad73d3f5710f700173d278791fd4bdeb437120a98629901f7d21c05a"
+    ],
+    "0.3.4": [
+     1119766,
+     "33759174f6087a63f7cf9a2461841260848efe1d97b4a5c9daa9804547bf14e8"
+    ],
+    "0.4.3": [
+     1131711,
+     "b6e1c440fddf8d3f462d2c9661ede8bfd125a3f6edc52847db69463568bbbe4a"
+    ],
+    "0.4.4": [
+     1119351,
+     "a697765db43c064ac3310b4d981d4e36c258962b17adc784d6f6d9b4b576d0a1"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-02-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 23540,
+     "digest": "037e234f58ca42754a352a40c8b7ecf896737079364d54ea2aa280eea96d929d",
+     "context": "b2e3fd4e02f2bbc9caf56f3bd40bf4f1eb7d0bca6d4f46a074a82941d57c6a7c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-02-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 32913,
+     "digest": "bd4403c4012adf75e20698f3ebddd9135eb9518418dbf3b14f6e4ba7a5c0e0a6",
+     "context": "dad2deed690f0ac4d433dc66fd2cc0f23e1384a877e3a797f095365afedb675c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-02-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "eb5109a90c36f4511adbbd34ac6ba925979ce6c1fbe88e336fa14b5c05d37b26",
+     "context": "b705444dd8f573b6140bb83e1df4f2df7e04e2e117147ebbc541844ba3adf08c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-02-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "2aee4ed08efafc456fad5574bace942f4bb9cffdb630465808df22359b6f364a",
+     "context": "900f7944221d9070139c828266d6da222b7690176e01f2d0cc052e9004edaf21",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-03": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__4560_10640",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7599,
+     "c96c7963ac28ff291f200c6f0938f31189f10c49598cdfa5b0a999b2d0ed5ac2"
+    ],
+    "0.1.0": [
+     846849,
+     "777f974da4bd4bcbad073137e92188aa084a76d41cbb513fed4be6d8f36e9b93"
+    ],
+    "0.1.1": [
+     473735,
+     "5c0cdac4985e3740462e02acf85d151166a4b0612b14909ab07f4e5b77f66a62"
+    ],
+    "0.1.2": [
+     432838,
+     "665de370ff40d8e69d410542e561f51a7e81107bb26f5de925764f02e8b55176"
+    ],
+    "0.2.0": [
+     1084494,
+     "d8830f0c3db5addae11acc06622db59f8efbe84bc3da924f67992d6a23085b14"
+    ],
+    "0.2.1": [
+     1077257,
+     "1c258e704d0dd77f6920c0f6e7cdca83797b946ccd2f0f498bf27bd6e50907bd"
+    ],
+    "0.2.2": [
+     1055757,
+     "e339064a40572a847a3cadd636aee8c46864813a83b788ffb86a782ce71ac5e8"
+    ],
+    "0.2.3": [
+     158853,
+     "b3d843365dec813896be3a787e2e883e0eee7cb14c3a798d5fc41f6f93e8b00c"
+    ],
+    "0.3.0": [
+     1053389,
+     "497bc187b3e236462c7d04f68deedd7abcf452ec70b5cd472b0d51c17d2bef6b"
+    ],
+    "0.3.1": [
+     1035195,
+     "3472d5eed3eb0cd9d93d18439c390163d35546819c1322daa945e8b673dadb2e"
+    ],
+    "0.3.2": [
+     1083482,
+     "e88fdc0dd686e827148ef1fe41db50f79dd11c94f786770fd6afae3b34a4efc5"
+    ],
+    "0.4.0": [
+     489219,
+     "6ea21f5956104daae6574b1b2976d4ea4d720df3d97fc043019a0f6127dafdda"
+    ],
+    "0.4.1": [
+     483719,
+     "ac5ee46f8ca5d3b7b3377a5490e275b17590c19ff19c0706d8e64a9de50ebc3b"
+    ],
+    "0.4.2": [
+     504975,
+     "116b18c14d8d84d76b4b1114f7ecfa76e1c52cf5de6d33966a42696cb51a23b5"
+    ],
+    "0.3.3": [
+     173875,
+     "1418f0695bbfdfa66600849d89243fca89c87815deb71d18f86530d0a8fc0404"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-03-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 71621,
+     "digest": "af2ee7083fa46e1a5f3257bb72bddbd9bf1a655a528488b36171f84c4e64eca1",
+     "context": "51113df6dbc2feda784b78eabf0ab1ad4db886baf83f73efa76b338d463badb6",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-03-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.2.2",
+      "0.2.3"
+     ],
+     "measured": 6373,
+     "digest": "c5475cc2f7e0db5cd35cc77f7320d7a291002f2518ef531f0789fac98af43009",
+     "context": "cf7abba0880f75cb11fdb9f582c074a2b58adb854581944f9551fc1082c8007f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-03-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 146394,
+     "digest": "d34907af9caf798316bf07fd7c65734bd23202d99377b142147b5edd369a6aaa",
+     "context": "e9d100bbe39b77908d350662c062eb0d524d5c6e988379be72c7cebcdbf1cd06",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-03-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.3.2",
+      "0.3.3",
+      "0.4.2"
+     ],
+     "measured": 33592,
+     "digest": "ef3e5c4651374e7c229f86add8a9801e36cac1326e295db6725fbbcee923c35b",
+     "context": "c82f4b16862d16ca10556855d4761e89b24864c3ddb4fbad0989b423610e3b01",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-04": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__1520_28880",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7190,
+     "4699dd110a60328561a43234568756c168eb68eaeba7b8daea07e48fb80d9294"
+    ],
+    "0.2.0": [
+     78845,
+     "1814e08bfee3978b155a39176d723bbc3fbec86cda8ab5d89ed4423222019925"
+    ],
+    "0.2.1": [
+     471562,
+     "603be2f47b7138b49c1664bab4fa7777741957d7057b38a0a3915bde5a93576b"
+    ],
+    "0.2.2": [
+     366098,
+     "3b08bfe26d21e581b52c36442028724698a08e75c906877a2c7f3e4145698e9e"
+    ],
+    "0.2.3": [
+     301583,
+     "b30aa6c78a512a44ae541b0d9b47ea301478f69c9a04788a3e34cd3d9a95e393"
+    ],
+    "0.2.4": [
+     184554,
+     "4dbcd36091c317e66366cb21cf43d8707a3905633e9ad09eee57859a8481250c"
+    ],
+    "0.3.0": [
+     1058044,
+     "ea0a5e766be693bb572cffc18cd077919f266416c4f16bb908c0dc368c28602d"
+    ],
+    "0.3.1": [
+     1074324,
+     "db02d5f38f2605ccb413267e1595dc94617d8c40cb94c761ead53a43013e8c43"
+    ],
+    "0.3.2": [
+     1080509,
+     "14c979c0cc83d30190c374072fd27f3b92c26c216203b119174c3cc1e036daf5"
+    ],
+    "0.4.0": [
+     1055142,
+     "3424369e67abae9e11d58eb50a6b8eaeb01b93284a4a4472cc9f4618860df4bb"
+    ],
+    "0.4.1": [
+     1058421,
+     "67c43c416335487bbe2ef52fbb7d11b75d483fc517a5ccd1d9e0ccf2b344946e"
+    ],
+    "0.4.2": [
+     1056043,
+     "a6b5b34bd406bd797cb664294ef8edb51090b6298f902e02f280d6234012af55"
+    ],
+    "0.3.3": [
+     1114522,
+     "36c7741983cf6e26c5ddfdca62857ea27700f9b53ca265be5d6ba2e69f84f2cc"
+    ],
+    "0.3.4": [
+     1114559,
+     "b27b34c975642ce20ffc668e3c22ee2a1d3f1c50936149337cc83af2fe377892"
+    ],
+    "0.4.3": [
+     1072876,
+     "2c31402e36ca2251588a9e956b7acf3e3ea2a05019e1222828fd0256f95a09e1"
+    ],
+    "0.4.4": [
+     1103521,
+     "091b61cfec88dd0d1e2cb1f63351650d092d086360f94244fe4799c7c4560ea8"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-04-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "5475448c0f2aeb51553aaf4919ff15b0a5d76cbf77c937b877dbf838d372885c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-04-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-04-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 145933,
+     "digest": "90e0308fa40f00695d535321c1a31c5618bedd9ad244e59c9193a7c785a7bb49",
+     "context": "2aa973368ddecdf3a2d4e0f2375dafc9e8b13006509044318012faacab2515fd",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-04-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 141640,
+     "digest": "d0f70a7096a9fa943ddca5db8b40aae162ac872c622a72620fcaa6b6d4e79eae",
+     "context": "74f5c5611bf0e9e43328b4ba206cdb709101724bd02743f39a4c69ec009cd710",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-05": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__3040_27360",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 4560,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     8620,
+     "c8b1115e5311638731503a31c395b14b3b6a34276916f3c9173dfe13821e8acd"
+    ],
+    "0.0.0": [
+     1052135,
+     "d3e86913c7869cd8855ec1b51d8ee91c4b6befcd4786db41a2da48d1cf8e1c7d"
+    ],
+    "0.0.1": [
+     1011754,
+     "459c44b5bc08777bfb739098730abc4409cc088615a31c2d157e9aa10625cb4c"
+    ],
+    "0.0.2": [
+     1084559,
+     "daa6ad8a3c79a4478d521dd4891bdcb5206f32647e8a49bf42e6bed2318a18ab"
+    ],
+    "0.1.0": [
+     1098537,
+     "b6a7e00048b4ef80b1940479c4d87da0842a71cb90e8a684be8feddb060de674"
+    ],
+    "0.1.1": [
+     1084008,
+     "c2015f276a8ce405bad0a17d57403dd02265fd5714bed491e4b7982eb7eb0cd3"
+    ],
+    "0.1.2": [
+     1116894,
+     "44f7ed5d1995daec84c03541b29e52fac20864f4d6df35b9dfc3020d290aca2c"
+    ],
+    "0.2.0": [
+     1124515,
+     "034ecf8af06e2be4fc1b24476ec64fb2e1e9dd46b4733ac1fa5cf861b185eb68"
+    ],
+    "0.2.1": [
+     1101720,
+     "e76191ea8c6ecd15bc66df60ca891d1c4448a49d5c002f03e51e1eb67c312c8f"
+    ],
+    "0.2.2": [
+     1077763,
+     "b4830821c17688567e883773ab8f9cafc9796888505cce157f1f90b094899123"
+    ],
+    "0.0.3": [
+     1066983,
+     "7a656166f9911afe6ab319e37f6df2bc36ac5ffa850a7deb235639f41c3e83a8"
+    ],
+    "0.0.4": [
+     1043262,
+     "d2322187b693f4f2ce1a6cbaf43a168edf279e26e633404583a1c84da8d424b1"
+    ],
+    "0.1.3": [
+     1073914,
+     "e15e4ed5080b69137ac03a8ee066495c96d2505c956def1f28a9f331f8407d1a"
+    ],
+    "0.1.4": [
+     1048813,
+     "1d487b6ed2a1f12eba04b08e613bc6cccf03d1b053226e93cefc0700daf7a5f9"
+    ],
+    "0.2.3": [
+     1065120,
+     "1386dfba0767dc52a07a60167eb62b22d3293b612a7147c23b7f464ba2e1690b"
+    ],
+    "0.2.4": [
+     1030727,
+     "0650d6e1a2b66df3c6c41fc051795d685bd246c8b7b9be41b1d4f44d4b648273"
+    ],
+    "0.3.0": [
+     776035,
+     "020f9503e2f430cd6566cc4f9fc88964e41967544a3e4e16cf83c9a63edf852f"
+    ],
+    "0.3.1": [
+     618987,
+     "e81638615fb994200a1c05420c0a76a0ded2e5cc3ac2cf45b1ac89dc1fe11b10"
+    ],
+    "0.3.2": [
+     588459,
+     "1bdf3d4a188e5cb182411a0dc9b6ad9981dc58a410faad5c947f15168f328e1e"
+    ],
+    "0.3.3": [
+     640606,
+     "b685780e94cc0a26c50f622ee458c76c23812d8f7781f2de1ce81905860e6a0d"
+    ],
+    "0.3.4": [
+     746058,
+     "e3c7394e1e4193701e540fbe7989fe4c6e3a284dc43fbf261c2a476049d79c53"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-05-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 134769,
+     "digest": "7d12827f5193c73c350c91b7e8c8d6c6a64d7c100d98258baae26e894af312e8",
+     "context": "e27610d2912fd9fcdce48d1357cce36b01e9e0d19929d93f95966e27ccc6cd96",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-05-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147426,
+     "digest": "2f4792f7b5d6476c59f8e7fbb641712ad1fcbd2b3810452bf7873a931d9f21a6",
+     "context": "734472309043f3f62bd6f98be40988f16b7b9308e773f82064a773ecdb346365",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-05-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2"
+     ],
+     "measured": 78429,
+     "digest": "2b91977a6244a33fe14b93dc5638e078c9c4adf6d7ef945d6e2c50f48276eea8",
+     "context": "e03b9589cec8939438a5cade5135309e76f0a7ae7d2247d3171ab978239b894f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-05-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4"
+     ],
+     "measured": 81766,
+     "digest": "49ebb9e6ace0436f0574d32f15c16fa5aae64123d4786d1be98f4bf896b12cae",
+     "context": "6371c8c922ac54d9aa29492bfea4bb87d5c6e193290f02225451460ec7d0e366",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-06": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__1520_27360",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 4560,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7301,
+     "af00fed09ecceb95fcde448f6236adbc11b4b29650bda1fb8b4705227eb7b44d"
+    ],
+    "0.2.0": [
+     18730,
+     "54a76c69d055ebee3a59014b4c96580c14a27bf43b8507dffa450e48686ebfa2"
+    ],
+    "0.2.2": [
+     119614,
+     "9cc684c513d74ed51cd908e8361ce668b6e84f89575209be93a3afd04526ef1b"
+    ],
+    "0.2.3": [
+     264678,
+     "9d293a06f2b410ae8ec0832bc3e1fa035d11be134966e295d02460cc16f58dae"
+    ],
+    "0.2.4": [
+     108545,
+     "0d1facd64c166357984880b682e9723f87350beba709d0574b3cd3350c36d476"
+    ],
+    "0.3.0": [
+     1053144,
+     "d4f15379cd357b8913f61d09ea5e8ec1228b524f489889d0971bbf47fa36727d"
+    ],
+    "0.3.1": [
+     787862,
+     "6a45dcdae7a38336d019e4b7b55c1e0fe54feefe121d60c59cf46654becf8370"
+    ],
+    "0.3.2": [
+     1049187,
+     "11a8b9c38022cf0005f378c550117bc02e8ed4053ac4af21752071cf5b55d0d3"
+    ],
+    "0.4.0": [
+     1104414,
+     "e4120fc07f34c31e6a776c5ff11c5fd6bdd332ddad1bc26910df44d4872a7326"
+    ],
+    "0.4.1": [
+     1083263,
+     "00699dbcab0b7accd81297eb2fce664a03f0a10c766fd46a1d08b3a66975fdac"
+    ],
+    "0.4.2": [
+     1088289,
+     "db388eef9707e6c8e3b6e9ce70dbd89851c20b68b72d3ff01ab51392dce9d5f1"
+    ],
+    "0.3.3": [
+     1042658,
+     "1666d0a2c0598048d5553e15cf6e51cf8ab156eb8b43cc7bdc097b3119a8e14d"
+    ],
+    "0.3.4": [
+     1056986,
+     "427f331aba7196ef88a97c27a7ed3ae0cc11f1d873aa410bb2fbd16463a75ac9"
+    ],
+    "0.4.3": [
+     1062622,
+     "9f676c9e9fac42358bb01033f723f8b6137b0cfe3ec53abce35532c389106598"
+    ],
+    "0.4.4": [
+     1063134,
+     "c5c7fc04b060c04ce25908c76f60f1cf11d1a67c348edc38f709c414504c1438"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-06-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-06-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-06-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 100022,
+     "digest": "4fece7b54dcdf3c9611d25798cc9cf0a165acd2c7ffa0001f5d87d701796d761",
+     "context": "7654b872de2d9e529a7affa402ff83b3713b4625520e7bf185a7757e22f4ca3d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-06-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 141568,
+     "digest": "d55a9414cecbe02c50ae3a2e6a1643ca943b5e08bcb61ecbaa711a81df63efcf",
+     "context": "820465b973e54cea611d03f03dc9c4463353d2f613fc8643418d21f178d56978",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-07": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__0_13680",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     6333,
+     "002407f926e367386335419729a7da5ad407ff509de8a43449e07cf1de7bbf2c"
+    ],
+    "0.1.0": [
+     1150,
+     "921f44c690c8c4fa96b9506aeeedd9c2b6668e6dcc7061ab14c500c3f107cab3"
+    ],
+    "0.2.0": [
+     918036,
+     "b557d79892847a115e4854a82987d824e154631b43689ce0ebe28e39f65c0526"
+    ],
+    "0.2.1": [
+     463232,
+     "0ac63486d985a53f54014dbc067789cb2ca7675387b0551626d76383e6e6f052"
+    ],
+    "0.3.0": [
+     1119178,
+     "2f805a5ddb6fb8220601164c0eee4ff0caa9efe4317277546cfb1c8b15017621"
+    ],
+    "0.3.1": [
+     1004989,
+     "d7a68bbf939bdc181052f1a2f9c55ecd25bf16b08a925684d7dabd76bd6799b9"
+    ],
+    "0.3.2": [
+     189860,
+     "fcc9193e5658706cc66068a691daa41e899bf17c877ae9b570d42fef8239d264"
+    ],
+    "0.4.0": [
+     1100774,
+     "299bea39aac510a18b1e4dfaf8092bed4b627ea4fd11761a562f1ae4d078ab8f"
+    ],
+    "0.4.1": [
+     965427,
+     "f3d4b87c3b17167f6e63595b6dd15a28bf177f7e7ec699f703641649aec46019"
+    ],
+    "0.4.2": [
+     53140,
+     "1f2d5ec02fd8ca16a03f845c397cf678c17a62c7ad747c787761b78c56941159"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-07-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.2.0",
+      "0.2.1"
+     ],
+     "measured": 1238,
+     "digest": "305b8f8e1287f83337104b111679e8fe94395920c9b041f742e4031c28de32da",
+     "context": "b8c24d40efe988e55481ccf2b1f92de6d8273c67e038e4a11ab0a7f4cc7d868e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-07-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-07-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 133724,
+     "digest": "764d71070fde557e5b4b18adc82816053c5965db97352b547d1929e590c660c2",
+     "context": "b5c0d61faac0422654c27cbc1292dad7f7441734d8175c429d2d88e7cac84ddf",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-07-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.3.2",
+      "0.4.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-08": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__1520_25840",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 4560,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     8841,
+     "4ec5e5bf7d7087c043b710ec2dba82a5f2097be9d0850986a74a7f66a27ad937"
+    ],
+    "0.2.0": [
+     61967,
+     "e1d0e647b44de80fc07d47c4b9c383988fd445c221072c00646bb8955572ef7f"
+    ],
+    "0.2.1": [
+     483672,
+     "02f417b2c3deacc826d9a2b14576146984b6eaa5b9089b3374448ccc11721835"
+    ],
+    "0.2.2": [
+     833487,
+     "01c5f81ed12732290f0f702d9379b140de97e593acbe8ffb7df356052cbd630a"
+    ],
+    "0.2.3": [
+     397905,
+     "c14b55eb9d224d4a6a8bc8f1ecfc06f42a4a72cf4a6f772dc5e531cbc80c46c9"
+    ],
+    "0.2.4": [
+     45190,
+     "146c87418accf2d4347e2022fff83424c5da0bba108353f35f5e2f8ab31d8d37"
+    ],
+    "0.3.0": [
+     692568,
+     "4b48285dafe0c46e72afd300df243a949254d9a3143a3f74c5fdeba336799bc2"
+    ],
+    "0.3.1": [
+     1128072,
+     "ad30744e77c71e7c8773b76a9ae5ca1071c7b728d921d051b0b080b04b2d0366"
+    ],
+    "0.3.2": [
+     1126365,
+     "9848a52d5e0e75fdc59bd9b628b93cf1b5979aaacb7cbc5bacaf38994f5d227a"
+    ],
+    "0.4.0": [
+     1022740,
+     "16a2f9f28a2dd78407423a5a821d35b483e463d7c85058095fd806449bdee9b3"
+    ],
+    "0.4.1": [
+     1115750,
+     "257492b090b338e10dba5c0db8fcfac0f14afd1122a83073532d0c9653de3e08"
+    ],
+    "0.4.2": [
+     1117542,
+     "fbb2b3a4eb0205e07e7f3421704f4b5bb596ed8158086543ab13e09ee51d09ec"
+    ],
+    "0.3.3": [
+     1093034,
+     "e011f684ddba6c7abe80daaf112937f0bb8999570f1148eb0f332c2ba9b0b493"
+    ],
+    "0.3.4": [
+     1053144,
+     "6a37d3a919552f46c6fc65d443c7039421752b1ad520dae42575f7bfc417f73d"
+    ],
+    "0.4.3": [
+     1109827,
+     "63b24c21d0fb28aab11d87e5efea986da8d5126b370f96f978338419d528ac40"
+    ],
+    "0.4.4": [
+     1115824,
+     "5446ea1b7697ced1df3d5c2eb4b44e8144219695347846992ecd521e86b501db"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-08-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "5620e349c3570b97f74ee92dcb6104ea6bb00d4d57b48b92eb89ca7ba61a7b1f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-08-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 230,
+     "digest": "59accd7acfc0c5f0b4ad132583ce610d5f0a1f5073ac2d15ebd905db25ec6b87",
+     "context": "fa6d828d5fec9492b26f70788ccd47145cfff8ec245ab97797fe88a6c093c942",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-08-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 146652,
+     "digest": "5ecdab3f0d24022241de8448a2c8f49671b3b7c3264f9bb8a74520b8a69cc15e",
+     "context": "3462fd1ef13f034a69dc98963451876dad9709f363889b974a3337e1ff4e5d22",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-08-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 140020,
+     "digest": "31ba2fd99c93067d104d7e0e65ceb87924a157d8d9ff89a7769300ad91053d32",
+     "context": "b47b592c2444beace2abcafe7a347f09a645358e683226d43b42830d07c211ab",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-09": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__0_16720",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     7242,
+     "42130b13ed767d6991cc5ed4f6a5459a68dd0bc3558783f9bf400603b6b3ae44"
+    ],
+    "0.1.1": [
+     4106,
+     "60ed8774b97f52cd3d87ad35422d11f2985e4b897ba03c54668f322f68c6557f"
+    ],
+    "0.2.0": [
+     827410,
+     "b25fbd80c74c59d6534b0dd5a0cea06003c631f8742eb1b772b9a99192be597d"
+    ],
+    "0.2.1": [
+     999512,
+     "9fd2f34b8d0f98023aa18b3c546ccb380a2bc6a30677febeacf55e8e00b59cfa"
+    ],
+    "0.2.2": [
+     1041400,
+     "c777c832ad3ef4ae56590a8cfb977fe734a480f2317fe093ab11336bd1298f25"
+    ],
+    "0.1.3": [
+     27975,
+     "e2447a2cbf1fb741d8e785a66846f5ed93998c651f67ebe67ce37635aa0fcbca"
+    ],
+    "0.1.4": [
+     42136,
+     "ec5b9e5a6eda294e9952c1a84696f6ed949bd46630d16d73aa31df8b91f16014"
+    ],
+    "0.2.3": [
+     1121288,
+     "2e69c2588aa23a405fa4659e103716841a78508b91b4a6e192e7a10e5f78c856"
+    ],
+    "0.2.4": [
+     1079309,
+     "791072d1cd98202414aeab62b6674f69b5920bc800dde890a54cf00d34082dc7"
+    ],
+    "0.3.0": [
+     1082871,
+     "2138df6b71ee7e1f7f90b08a1e6300bc170784b99cc41339c4bb1986977c4696"
+    ],
+    "0.3.1": [
+     1058067,
+     "f39f4effd1bf277e10c3d601422de5a12e78bfc92ceb7735ac1dd9e0a4448770"
+    ],
+    "0.3.2": [
+     1098747,
+     "b8ca7bac9bec4ac1d108e0a62a01c7d088915e026065348b894eff00f0837623"
+    ],
+    "0.4.0": [
+     1072995,
+     "79ea86ec089c6d2ebbd7e82c854e8e47929fe41ea6bd425b0c1757dcecbca35d"
+    ],
+    "0.4.1": [
+     1027376,
+     "46d5078e617676b3c5978f33be0c52c4be8aa5e8c90a65baccc9a1bd9f8d1ea1"
+    ],
+    "0.4.2": [
+     1090882,
+     "4ff3f5a308d615ce8d8a8ddd49c4089d4b7065fcbaf3788554a59d2d6ee16645"
+    ],
+    "0.3.3": [
+     1124673,
+     "eb80f07e685968a235f6a0e6cd6a49bb85e5a082ba0cde76ac4fcdb7c8f27707"
+    ],
+    "0.3.4": [
+     1103598,
+     "7dde5f9707e04b07b3534880eb6243b7a469e07ec8ca0729d7774757f7005815"
+    ],
+    "0.4.3": [
+     1097720,
+     "af5e5bc9cf3ff34c468b8c19a3e12a3bc85ab37d9170c284be24c1ec86c5d73d"
+    ],
+    "0.4.4": [
+     1085418,
+     "324b2447255977f29d5817fb44fa0cb2495bec55a69617ed2da49bad382743a6"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-09-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 16819,
+     "digest": "1a23690832e22a6dbffe8ae0b0b5b8b4f0efad18dd1a21566f1efa4d9d9acfda",
+     "context": "b2a99269d17e9972028c93db22aee2ec489dfe306b8cc83d3f39ebea09a31da8",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-09-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 25821,
+     "digest": "046538f623f3728936ce0a81a46c3b4b502656953f484d49ad148118cf2701df",
+     "context": "9d322c3e912e27bb1505773afb83e1d4b08bdf4aa88998d4a9b1534a1faa07db",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-09-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "e8b7dd6be8e967c8667f8c08ee7d17a54c0ba7a6ce0aa2d5c64ea8f6575968e6",
+     "context": "30b49338476c8f46cbe1669313fc69f4da01afd230736e3bf7d9748d218d3b1d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-09-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "7caba0985fba7ff765b24807d0dee01aba5aabe0dd12c1209aaa862664fdf18c",
+     "context": "f52f31a0201916278a73cd30d3e17fc8b47324d0f4a1aa563611ebf0cdd42928",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-10": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__1520_22800",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     10068,
+     "5915cb5b7387bc9174d9d1926c46cd9cd09865dab0329308c6c2901023e31b9d"
+    ],
+    "0.0.0": [
+     1111706,
+     "d706fa28919e350d42b8bce80cf5756ac27eeeff77c254185c526ec6df886d30"
+    ],
+    "0.0.1": [
+     1099546,
+     "10993e704378472ca3ec1e7120562ed93debaed1f17e94bf1ebc476f20956410"
+    ],
+    "0.0.2": [
+     1119430,
+     "ff6968e0c161b7a37f7fe298c173b038e97a38c04e3e2f53363bed8678442742"
+    ],
+    "0.1.0": [
+     1106637,
+     "91c6f054fe00164fb5ef6f0af563c1530345d7c4e8e047156fb2072f5ba5a663"
+    ],
+    "0.1.1": [
+     1094777,
+     "987c1fe4444ee4fdc6351979132623af15024f007a86b8150ca71cb1d0874203"
+    ],
+    "0.1.2": [
+     1109595,
+     "e33c3ee9b6066c066c0da1c1da0d26f9291e62d2a394b4e6c0daf043f36d9efb"
+    ],
+    "0.2.0": [
+     904229,
+     "496e3aa4597c47dd43f930a111128ce428f7a81ed6747d885a9d83dfcbae81a1"
+    ],
+    "0.2.1": [
+     978133,
+     "66e8bd2304eb89d6c29f331448e86b9a9250601b04a898d868b098c2d9db4531"
+    ],
+    "0.2.2": [
+     812997,
+     "8c0214e9d7994799f43343a349c9eb1f16c7e71b3ee6964e68c35eba732b17f7"
+    ],
+    "0.0.3": [
+     1089777,
+     "3536c19ac8ab1ad8dc0107843527cbd46d99de05b3461884d157015d9d986284"
+    ],
+    "0.0.4": [
+     1040598,
+     "db1b167b743f1738e3bdf626285a1326fe21fcb0a7fc480da39565de9819de55"
+    ],
+    "0.1.3": [
+     1074721,
+     "0307a7c32a8199ca9fba207503d079b79f985c3057a2c0aa82b043894ce1de7e"
+    ],
+    "0.1.4": [
+     1016268,
+     "3b99d38c4cd8c5eec32ee00b401d3291fc6eb88380ac9585386c3d8550df6297"
+    ],
+    "0.2.3": [
+     583573,
+     "efa77ff1c223733a6b918bbb6d7f312bd3f208d6ddd80f1615a5c0e93d5bb6a7"
+    ],
+    "0.2.4": [
+     346734,
+     "0b7f01f6cc7a1e12a4ba07b11d090d30fc2909e880a3411123d71def27e436c1"
+    ],
+    "0.3.0": [
+     725542,
+     "a9b77d642c802c0eda3755df9d8ece8bbeca6383147df702dd77689d60d8463d"
+    ],
+    "0.4.0": [
+     782146,
+     "3d6c5dd4e2b34cb95db8686e1082b6c2260e23212b6e1b2a6b318551c9e2ddc0"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-10-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "15752360ed6c2dc5839143f6934287cbdcdec5dde45a6c11f23dd674794c700c",
+     "context": "46f0cbec78b82f6bb544c8b1ad3ef218e98e22a5ead69e3ea7e0d0f4a4e052bd",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-10-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "153e74aabe6a602d1ae6170cb27d5871e361a8564166d740e392d8be1b121756",
+     "context": "73e87117f33e5495a3fda102320b903ad0c91efb2a75535b52d78696ad855448",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-10-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.4.0"
+     ],
+     "measured": 9209,
+     "digest": "e3fe43eaa55d75316e25d591a48c2ae51077dfafd244139656e565ae1c73da0b",
+     "context": "de304f8e646265cd97210582be82738269da9c133be95d6fcfe86c9171ca3848",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-10-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "6dcda9a479314ff8b71b269e418bf11739b962397237908d213472e87e25cc53",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Paris4-11": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHercParis4_Scroll1/20231022170901/gp_Paris4_20231022170901__0_19760",
+   "group": "Paris4-manual",
+   "kind": "traced",
+   "stamp": "20231022170901",
+   "source_gap": 3040,
+   "family": "grand_prize_2023",
+   "assets": {
+    "origin_label.png": [
+     9149,
+     "55ad8b0e691581f102524fcf4cab341a8721308a16d32b728a4d728c95a08746"
+    ],
+    "0.1.0": [
+     38458,
+     "b622ce81677d7a88f8e7fb30363dd89290c8ec670e34de4d804fbaf04dd7e2fa"
+    ],
+    "0.1.1": [
+     220709,
+     "7a82f40015a9c66913e1e683f3eb9496b44dc4f1c7d0df2213701ba39ef0f547"
+    ],
+    "0.1.2": [
+     441855,
+     "767655f3eaba064cfb93acc07602a54ec29db2d6ef5aff22d4db57981b57cbd5"
+    ],
+    "0.2.0": [
+     1060666,
+     "539ee7b11293d2d9094988b99b788f80c2036a03016faab26178eb8e9775b4cb"
+    ],
+    "0.2.1": [
+     1130510,
+     "1419e78a432bb537f023588b2edcdf9d0071ec3d132e6a2fbe33d3e4a128c3ce"
+    ],
+    "0.2.2": [
+     1110176,
+     "fc0ccde82aabb28c50af95f2caca39f9256acd4269473fc34d57c82c25a83827"
+    ],
+    "0.1.3": [
+     455374,
+     "34699563af9962b2bd19f4cd4ac45287e588f30d15cfe0ba24bee60c5e4324e0"
+    ],
+    "0.1.4": [
+     407434,
+     "cad0585e92157dbe98c6a2c2fbe4c2e07e8d7dee881ae506384c763600202875"
+    ],
+    "0.2.3": [
+     1103659,
+     "808a764397d75feb17558fd47fff040f15c7a188fa8b49407b07cedff459caba"
+    ],
+    "0.2.4": [
+     1083872,
+     "50ac31d7ddbacf58d6a6f35b0b5e1412971c0011e86e62a40a97cbd5ada24e5c"
+    ],
+    "0.3.0": [
+     1106080,
+     "549e0f07a346ca4c5fcf704cff688eed7957f7bc63dc242aeb5579de2be9b51e"
+    ],
+    "0.3.1": [
+     1106570,
+     "fa0bda91a64734dd2d0198b1b90223a9026792d8291dcd44fad40dd470ee90cb"
+    ],
+    "0.3.2": [
+     1095764,
+     "5c3aaa661dc76a7e57fd0df96d08e8ae9af8cd447346e43e068f38361ad98023"
+    ],
+    "0.4.0": [
+     1076705,
+     "5aaef09070b363632d62ad2e9d8db4e6f2df1af1cd3e6d43d089aadcaa5ad3d2"
+    ],
+    "0.4.1": [
+     1094707,
+     "04494d916bc69c8ea01490097f35fecfb532d6679d3ef5b24a3fb591a4d0842a"
+    ],
+    "0.4.2": [
+     1109394,
+     "334539eb753562e8f90cb7ace234c836407c3e4333089aeff962ab12120c90d2"
+    ],
+    "0.3.3": [
+     1107547,
+     "a96dbb168ee175de4d07852843774c1bdefead3c92f0c9198205a08a3df2bb5a"
+    ],
+    "0.3.4": [
+     1109264,
+     "40a68216a9c5cf0bf66ded563a77f2557e735a4cc46bbb63b61729e082fadc4c"
+    ],
+    "0.4.3": [
+     1119255,
+     "d26103c772f11863d5ca13a88931ffd7ca1a7a4aebc77b9ea1c1074663b442e3"
+    ],
+    "0.4.4": [
+     1101660,
+     "589bb76909ba69674e06f99abc153bdbc5bef06625f0334ba20e13d9356eeef7"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Paris4-11-00",
+     "yx": [
+      194,
+      194
+     ],
+     "outer": [
+      130,
+      130
+     ],
+     "tiles": [
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 45357,
+     "digest": "f502783a495c241374153df235f4713ca8a78918ce74a65324017868ea881dc8",
+     "context": "7da7f0750b93c8df50cce3e8c5f9f0e7682abcff134b59fe05277e92bdaefa6d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-11-01",
+     "yx": [
+      194,
+      706
+     ],
+     "outer": [
+      130,
+      642
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 59399,
+     "digest": "6b90a37853edb63338bbb39c86f13cac2858dcbb4c902c4c70535d67ec810707",
+     "context": "deb00fb888d35e5fa97bd9369f11c5565e2c2684945ad0a6da514346dfcd9f95",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-11-02",
+     "yx": [
+      706,
+      194
+     ],
+     "outer": [
+      642,
+      130
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "45ff95c5a5156d3a182408dd02cb116f039e0bc5297fcfde09f211920e203e13",
+     "context": "e431ef8bdba8ce3ec612595db49af58a6d8871f2abc19bff650db17da347cf41",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "Paris4-11-03",
+     "yx": [
+      706,
+      706
+     ],
+     "outer": [
+      642,
+      642
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "13599377e100449ffb366d808f6dd0f046e85a0701a71a18a51d764c2308b6c5",
+     "context": "23d68adb0dca8ede8090738c4e159a53b5a1067b727329a4e806dc3ba9351d62",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-00": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20251208130119-w028_20251208130119156_flatboi/1667_20251208130119_2048_5120",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20251208130119",
+   "source_gap": 4096,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     5062,
+     "acd10542410c30129a8bbb914300eb57c791c43c69407b06bc46583c4dce4be7"
+    ],
+    "0.0.0": [
+     1146255,
+     "69164c512c429f07130859c75f2ee5fcae5cf0af172c20b478aadc57771fd686"
+    ],
+    "0.0.1": [
+     1148843,
+     "13382545dcafc2f5371515b1fc9677802c7b4431d353fd6eb8225fbf3811d64e"
+    ],
+    "0.0.2": [
+     1178942,
+     "19f72aea8268a6ec4260bcd43a7e431e26515caacfd7c4a8e1d4aff45bb9bd09"
+    ],
+    "0.1.0": [
+     1177040,
+     "10a415899b10b956bbb51a0c72ec7251a359f7174f4108128fd9f93dec5d8c72"
+    ],
+    "0.1.1": [
+     1165774,
+     "72c99a28fc7f368df0d1a13c6eaa4b90ec82c98bcb54e6777ff019294da8d12d"
+    ],
+    "0.1.2": [
+     1161575,
+     "cd6fa17a2ec049739ef824bd622709ef54bd41718609c231ef92c895a3a9e43d"
+    ],
+    "0.2.0": [
+     1153249,
+     "950c76b417b5026086073eaabfd4f496df965cb53af811be678a19818d4f37d6"
+    ],
+    "0.2.1": [
+     1157350,
+     "71198ffa6de9647a472cccc9af43ffe2217ec963a36c9d531e29b9582640fd45"
+    ],
+    "0.2.2": [
+     1151191,
+     "02bc1d9a786102b9f0615c547ef8a74fe4f1d5410f22ad16bc3a4c26d479fc75"
+    ],
+    "0.0.3": [
+     1176180,
+     "2b143e9f2fffacd6d5caa7d0ce087681cca38a864b4ad268e5d2e17733ff189f"
+    ],
+    "0.0.4": [
+     137267,
+     "058c7edb58bc16272c5be205261542c696cd52ac90c4de1450c4936cdba5d9cd"
+    ],
+    "0.1.3": [
+     1142119,
+     "bfd4e4cd98bc0b12fb9d21e2a6a8bf22c842835a790a64cfc5ff94de5ff16f1f"
+    ],
+    "0.1.4": [
+     134217,
+     "2fef21eb0a6b14e4a6a15f4b1fd7ad77667802b16258206ed513bfb6eb309086"
+    ],
+    "0.2.3": [
+     1155491,
+     "3dd08cf79632ff188dc91490e812e33fe2d5590a65b66814955f4ba2e53fde0a"
+    ],
+    "0.2.4": [
+     133990,
+     "755ee5f42f0ee7e9f91e4c368fbc3f408c18c11f42d1dac3aa7afa7aed579f30"
+    ],
+    "0.3.0": [
+     1153297,
+     "9ecdb065cb680b685ae1587a8d2d2649bb5c8e221db2a047321c5467741333e5"
+    ],
+    "0.3.1": [
+     1159542,
+     "99deed68ac1b10f50d1c7d7572caca7c72293f1cbc8f634596d6f2c1ba403f60"
+    ],
+    "0.3.2": [
+     1161537,
+     "427be866bd85f719939c37ebe7a744accf9f9de5ae3646c270d2051407253d08"
+    ],
+    "0.4.0": [
+     123911,
+     "5c2363e2b530117e1e191c5908453617e3e3a2027c0ec52b6740e949d4a77de7"
+    ],
+    "0.4.1": [
+     123277,
+     "97b3f712c8c83789a2af6da8f07246e5af4cc1107b4b9af4c2295ec890451779"
+    ],
+    "0.4.2": [
+     123173,
+     "0810da9404e9db8df84011fd4f9c089ebd300eb391ccea484d9600371cfcbf81"
+    ],
+    "0.3.3": [
+     1164947,
+     "e18c125c569f8ffc1f7b90c0bce67b5ecc8017549f24262e5e1ca5db91ba3f29"
+    ],
+    "0.3.4": [
+     129636,
+     "f90a108815c63b55da4b1d46e212adfa115afdfc9c8e16b2a83f848b92f7fba2"
+    ],
+    "0.4.3": [
+     118213,
+     "7ff7ae8c0168ca9d2ddd03a87f39f3f42ccd7f8f6d4ae6d8b741727fc90fc0dc"
+    ],
+    "0.4.4": [
+     14876,
+     "4ec075072415f5c6a524a7e4960e573ecbe928289edfc02d22a1361f49580cbe"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-00-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "f936b22c7fe31037fd9d5f0443ee27d2b42aa74d50655a0a1f494cbd024e63d4",
+     "context": "027ad9503765c8324d57caf5e9208dc89764f7b1e92fedc48aca9d5bb03924bc",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-00-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "7b14498b07c0310b7d0d0f951ecce4be00f640e3f1d1727c6427407ea2cfefd6",
+     "context": "4361274eefbd97771d077d3fa08a7b15d2a9a769616ba6b8e4a97c7f283236b6",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-00-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "3f6ec3c671a1698a6cb95abccd5e8723e328e1f12a60e63e3dc4512a80fc2c6e",
+     "context": "d245def139ce9f017edbfcf6088b189fb6fb1583e9c1a6a7addbcdc040dbd81e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-00-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "35d0bbda2e2ce2bc9c9d4bd8620f30af329aba0f48e8c0cf075077c7620eae66",
+     "context": "2212d7e612804c1bef41458fca1e8d636e76eb1ec88885d50fda26941532589f",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-01": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304141531-w013_20240304141531_flatboi/1667_20240304141531_7168_4096",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304141531",
+   "source_gap": 3072,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     3835,
+     "9a3df5ac7deb3240a8dd7e0c8e04dd5b5bade9d80b9d6b8f271f00802bbd6b31"
+    ],
+    "0.0.0": [
+     1167654,
+     "80686470eb29a970980c994fdddfa91c6325fdc1a9f44345d7473152f5e6d27e"
+    ],
+    "0.0.1": [
+     1148360,
+     "46f2110015e4d34535d830dab3a0c10326829456b39eb68c07893b4fa313d478"
+    ],
+    "0.0.2": [
+     1162759,
+     "108eeeaee14e05f372a2a482d482be3e8cd5405ecab9dbab805796ab854875d2"
+    ],
+    "0.1.0": [
+     1179854,
+     "82a6fe7fa50effae0d6a010f550b378970c364d86e00c642ce94062ae84a0d0e"
+    ],
+    "0.1.1": [
+     1161588,
+     "21c2e1ea02ff7d546bd84e3b29fd25c12338bfc5f624a013db888a6567c8e43c"
+    ],
+    "0.1.2": [
+     1165392,
+     "2b730df0d1e36ce24f68238741800d89a4b30f350a907db244b4a649be9a286e"
+    ],
+    "0.2.0": [
+     1175870,
+     "09e949972610bcfb59e05f95c3363b6d1ff5da400c1dda099275b26c1efb5035"
+    ],
+    "0.2.1": [
+     1150700,
+     "281882b2904ba07fd9425e63f9f74ebd0cd11d4c2bc08105f5eb2ac5e9976b4a"
+    ],
+    "0.2.2": [
+     1144521,
+     "080d4bd24770c7db03dc724f74a7b6bea93794e4d72ddd574776e342541c26d7"
+    ],
+    "0.0.3": [
+     1199308,
+     "66cb86ecb265bc662a3944acb362384656b3009b8b09a7ce4b4fa2610039ffaf"
+    ],
+    "0.0.4": [
+     138597,
+     "e35c9e54e3cd613fb0f519fa864ea1d4544bbe9a84ebf5374f3c9a0d6e78cbf6"
+    ],
+    "0.1.3": [
+     1190279,
+     "f102f15ed1768a2b3bb501f5227d01f2bd958a5452279454f89717a08fe9dac1"
+    ],
+    "0.1.4": [
+     139494,
+     "228200f0a212297d9ba66855c6e91b942a9839e07afe8bd24053207ec8a55c4a"
+    ],
+    "0.2.3": [
+     1159076,
+     "e52ad0621a12cb824fb28cd35c928f2be12b83753deec365420b6e0a37702d89"
+    ],
+    "0.2.4": [
+     138131,
+     "9a8d2f288235977c78ff02daab3211d016b5a2403ceba8b66bc2dcdb2934ae00"
+    ],
+    "0.3.0": [
+     1171109,
+     "0a62d2ad77441570edb2538c74097ef713e01117795af892d64fdbf699c08a9e"
+    ],
+    "0.3.1": [
+     1171013,
+     "06ff0dc83b7cf43a6ee2dd52f37af1c7bf8c492cbdf82f6050902497c72e141e"
+    ],
+    "0.3.2": [
+     1148364,
+     "41938c52ec57e77667ef6a536e371d61e3702497137dc1adc92ce36b722cce9c"
+    ],
+    "0.4.0": [
+     116449,
+     "d9d8064e9ede4badc255d5adc8013934ae0fb9ea7744995077cf2e88211af059"
+    ],
+    "0.4.1": [
+     115275,
+     "6ff292579ce7dfb1e66ecad5545a55934a20c608a92bec0e714356175135873f"
+    ],
+    "0.4.2": [
+     116393,
+     "a8206d7551dd08dde09f28ee030a9dd27f14ff1ca03c4cb4c46e70cd3c9c1e65"
+    ],
+    "0.3.3": [
+     1137560,
+     "83abe4cdd25754627eb68e7a5403b67f4fba360c4c1cf21ca41f81fc33b23319"
+    ],
+    "0.3.4": [
+     134118,
+     "89de961e68246234385c4838120dc16406b18401da3fa9f4c0980a6e25268d7d"
+    ],
+    "0.4.3": [
+     115669,
+     "cc6015311fa8b7ce18e1661068e07a45be1c0529a34e814aa61c9a76bae5c9de"
+    ],
+    "0.4.4": [
+     14521,
+     "1e06dcb564350cc3610a4af887bdcb6f3f1dc22f483bf0e0c7de1d644749386d"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-01-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "8a8be3603e8f66b7d51031f4bfbc610578f4084930c4126d09bc5194e9a4a8c7",
+     "context": "bbd26864343ef38397b16d7f6c8396d0e367e48d3a9d732ade75aa23f1d7b11c",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "7da665f0e4c6d07e0a21df551442d94e8fbb6792ac01f4dae76610b34611bddd",
+     "context": "b9e3ac2c0cd61eff7254915bfc67de7123d37f7597b26ef3d5e6a077a3f5686e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "85fe2f498a8c0a226624486fc44c869dbf3465154d14351deb79769b27873b07",
+     "context": "75f52544dd307ba6f4e08a89f3aef0903e1f5c278c3bad4ed519d30ff7f1f3d0",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-01-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "24489cf93085973e090607d1d3a62ae2bc00300f2284750f017dfb90bcb4e314",
+     "context": "9ea25143ce0379effa06b6061ac6c2d2a2ce643e63c5e92977ed1cd844e376be",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-02": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_1024_5120",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304161941",
+   "source_gap": 19456,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     4597,
+     "2388f9697f36efa0a9022118e58161690b944855ac1f58416679d7093e2af713"
+    ],
+    "0.0.0": [
+     1076866,
+     "29e7d8aaa61551665dfab09ea1ff4affb702768580f92d3fddab8d320bf523c1"
+    ],
+    "0.0.1": [
+     1136894,
+     "2d086a84853f1a6f9abbc2e1afd41e42bae92b5ad1de42716e64cc392c4bff34"
+    ],
+    "0.0.2": [
+     1149636,
+     "1c23ad5660c0fd1d972cb8d9bfffda15396801a8aec65bf33e1dc12bbcbef1d5"
+    ],
+    "0.1.0": [
+     1153536,
+     "d8b88b6732c9e6948bfaf4957536af347ad8beec93bf728d5838d7c08cabfc3d"
+    ],
+    "0.1.1": [
+     1145165,
+     "978483e26696bef92afd5b8ec650511a3d24728531f9fa79322c80cf96f1f77c"
+    ],
+    "0.1.2": [
+     1116822,
+     "b5901703f34cc8b54239978728c1dd1b89d10d58c5d2c3a57646a174fd929f0c"
+    ],
+    "0.2.0": [
+     1105751,
+     "e8df7adac7937de73427c14675a1e2d16b569b25fc0e2e5c6eb317c5a31daa70"
+    ],
+    "0.2.1": [
+     1126296,
+     "c1101d7552f4b68d4333f57fc4075e5a879bb3338c6eb27ee93ad4e5e969060b"
+    ],
+    "0.2.2": [
+     1144128,
+     "6b8ce3fd5a14a28672a1bf6fa42b8261d406328bba1a3b5cc3c1747b441085be"
+    ],
+    "0.0.3": [
+     1141279,
+     "85fd583376a407fb9561a17ad2881292937acc61e5ee70d84bd277a24aebc2ed"
+    ],
+    "0.0.4": [
+     135358,
+     "7b0e474b3b73f031a6670135e952239e6c6876b84384cc3ffd01bcedd6a3fda9"
+    ],
+    "0.1.3": [
+     1111022,
+     "5863dc40466895e594ef1883954a17d8e7924c2369ffa5fca721f96196de10cf"
+    ],
+    "0.1.4": [
+     128823,
+     "401b52fd1abac161415efa0620c83c545c4dbaa1a58004f9ecf5b4374838361f"
+    ],
+    "0.2.3": [
+     1131857,
+     "cb8d7fa5558bb3efafe0016b4580140f6a7dfa794ebced4cf6a33f76bf7c0b42"
+    ],
+    "0.2.4": [
+     135026,
+     "42e5fbe4e36d533d1ab44f812848014602dbab518e192515940b463e25520aae"
+    ],
+    "0.3.0": [
+     1105910,
+     "42f7a2d5552f4c3c17c5faef79bfc6c09d5d2ec1a81e77a40328d87d35f78161"
+    ],
+    "0.3.1": [
+     1145680,
+     "315176ef82f2c205ec7d630477b8da990047e8a65e99bd29401d148585a87301"
+    ],
+    "0.3.2": [
+     1129946,
+     "e7e436515ee236af7ca0d29c995196136994e9a281deebe68f79219541a95dae"
+    ],
+    "0.4.0": [
+     114575,
+     "bd14d3033c08872fa0172c5902e7f19c62f1bcca188b953a65f9475843f3bdb8"
+    ],
+    "0.4.1": [
+     116291,
+     "cd80598df1df89c2dd395dcd00dc78994c543fc12d98e9a063e227462a8e6887"
+    ],
+    "0.4.2": [
+     117008,
+     "14c634c0a78d27eb9c0a0584e7a7078b718cdebba989e736c29b3db4701cd9ca"
+    ],
+    "0.3.3": [
+     1149308,
+     "f2104b43a87e0eaa340508da7d56c08455cbf2155bdf72eac549271feded8058"
+    ],
+    "0.3.4": [
+     133768,
+     "981a7a0412dfff6337e0a68867f3c1864cb7472d24f35a438a1084c7ffcdd658"
+    ],
+    "0.4.3": [
+     118219,
+     "7ad5f70c0bafc3698f8e386d30ba216a159743caf743ff217a75bc6cb4ca5277"
+    ],
+    "0.4.4": [
+     15480,
+     "7b3634d72a940b922f0256803661ba0212895dfd850347357ef6681122055fc8"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-02-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "36c0f32f51fa2cb8b0efa5224169bf66fdd5b8f3aecb10b4c1bd4c5f90a10f2d",
+     "context": "38f4faedae906dcb205af280cbb5df07d4ef25c14ccd07aa8959b30008dda57f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "57f70ec3e0909bf0c5839c043e23c0f1313d5c024fc182d3b88b8939a88a97fb",
+     "context": "e32f8c6861758534ebf570d7034d623c369894579406900fe0bd8adb1c17564e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "61bd5f4afa9ec67bcba5522814ca473c22a6130bf59e4c5cd300493e074e2a88",
+     "context": "dc49d1b6480d6152b0f79388d7c6ed23822a6ef9c6b2557196f082346755c581",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-02-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "d45eb1d213e1a060cadd5a6c4803098fba9023362556f1eafe224a795c5a6d83",
+     "context": "a72a75b4687365b7d7e01230ae4f91df5d23bd7801a447233d825c0ae06e1228",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-03": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304141531-w013_20240304141531_flatboi/1667_20240304141531_3072_1024",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304141531",
+   "source_gap": 2048,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     3469,
+     "617e9ce966f0b9799d38c4d089cbb7d3f81b4e5fe614f466d2debbc3c68cf2f4"
+    ],
+    "0.0.0": [
+     1118291,
+     "ea6047a954272ea08a4ac0552b6b596a20ac0f7da333b0b4f569aede9e03a7bf"
+    ],
+    "0.0.1": [
+     1140821,
+     "acef88856aaa22b3064bb5dfc489243437cb61e9e8f34c90f98ef81861529577"
+    ],
+    "0.0.2": [
+     1138914,
+     "7097c5863d58ec3626a403ab0a9dea67a9b8d80419b321cc51e3acb9a812ad7f"
+    ],
+    "0.1.0": [
+     1099913,
+     "d1b5f0409bdbe24d154abb9a0ed89e1e688671703b56ea6a9dae2b358ac6d540"
+    ],
+    "0.1.1": [
+     1124893,
+     "657b38ca87202d148396e25d932fdf7a6c19d59e5fca56f14aa782e9a9644075"
+    ],
+    "0.1.2": [
+     1123847,
+     "c0c527e5481c74df4f33318c1611866dd5862dea2a812a1a7c869863094b4709"
+    ],
+    "0.2.0": [
+     1121525,
+     "e4943fe28255c63f5818551b581c5f2b337f92842d53ef2ab0b2853488242139"
+    ],
+    "0.2.1": [
+     1131070,
+     "f3fa5bf3f1e3716c9440e5aebe4b8b22ed86a7554f1fcd80cb8f58e122e39681"
+    ],
+    "0.2.2": [
+     1128046,
+     "fa7513a85b8ca40d0ea70d1877d6ad1b3be9cd89cf9c6e58f89a8a0ddee1522a"
+    ],
+    "0.0.3": [
+     1153470,
+     "cd7dffa653d856c32887eb99a9f4557f4a81c2ff2c0f6ec2dce1c41ec37958a9"
+    ],
+    "0.0.4": [
+     136030,
+     "8198e9ec1f81093b4c1647892920470c53c625ac0aca5fe2b59b97a1c2404495"
+    ],
+    "0.1.3": [
+     1145594,
+     "28ecebee42c0463524ef48c4ffdd68c6f7f2286c31d8dd6acaf389a7727593c5"
+    ],
+    "0.1.4": [
+     136669,
+     "3126ce3183225efdb676d220bdd242a5160c0a08c9e777e75581a4b31efb8738"
+    ],
+    "0.2.3": [
+     1142343,
+     "d2526eb0938b725b9ddcaaf82fe94c283f6b35c8be0df1cb3179ffe93b6ad4d2"
+    ],
+    "0.2.4": [
+     134709,
+     "884a88e41296757754f8b0b7b6975c4c5adfc8ccfcefd01df525b15cbff5258e"
+    ],
+    "0.3.0": [
+     1139018,
+     "da12b52165a663723181ee8ba7a92283348b5940dbd422a69be6c4c62fe0cb35"
+    ],
+    "0.3.1": [
+     1148273,
+     "3387bbcc1c3e4c4a6ddfccf360ad603296cb9050e153a7721f7a88894ce145a0"
+    ],
+    "0.3.2": [
+     1136280,
+     "ee9c665fdd7e04cca71c36b2f9684c8cc0e813aa4488767a3e3bc1fcec608cc6"
+    ],
+    "0.4.0": [
+     115815,
+     "6b0682dd23e3ca9cba3800a232561177fb5a2b1b57364163b67c594c5770ac48"
+    ],
+    "0.4.1": [
+     116757,
+     "7d0c2de888eb7361c41e60f9ae1957f68e46b5efafc87ac398eefc67135a6fb3"
+    ],
+    "0.4.2": [
+     121837,
+     "89fab8903f428be8bf81ecc11e6eb26b94519cadd08e7f672b5d2f7aca384d43"
+    ],
+    "0.3.3": [
+     1149628,
+     "d11e9618856a8d67e290a3dc023b8e62558d86c0eab659aad003406261da4c54"
+    ],
+    "0.3.4": [
+     136119,
+     "e766fa0500f9ecdf43b132d2131bb4dbcb956d723b2a496451870fd1ad1957d7"
+    ],
+    "0.4.3": [
+     120943,
+     "9c6fe430344d01378757300d4bf3a1d435e51cf1b668442c291514f06dc8299f"
+    ],
+    "0.4.4": [
+     15285,
+     "9803327e768abda057c9383b4c5e3a67e38a52767727adea4db17c54a98b1b86"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-03-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "e123b9ca121bec041a94266f206fc4d624a6a4bddb7ef3532dd496c32459e7cc",
+     "context": "544c12098d17a0865843214db9a24328288d24c7a94a8c5e1b2f340a4d954b22",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-03-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "47eb4c9a94b6f83e652c74195aa82f5f91ba5b63af7e027ae146a7241e57507b",
+     "context": "521e0784cffd8953d421ed802eaa6e5e53df3aa968ae9cb4ac6ed6a8e14591d5",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-03-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "6d1f29730cdec74453e1e8f1d13979e544d12e7ed76a3a8171f42f0a490b3cf4",
+     "context": "dd90532067cfb237eef51455357314e161dc1983fade5bf186c976efb78b5646",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-03-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "18ff6427710c0e7aa2fb50ef278b18e42f452f78b0d2ed3d68ac3b48fbef29ea",
+     "context": "5f2445e84d9a4cdfb61416d2529ffce99e7edbac914348824d2b91d38f6b8939",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-04": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_6144_1024",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304161941",
+   "source_gap": 23552,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     4897,
+     "e7e3c5f4ff222759bb7027be7d9433dc37bd3caade74d8adc62ef5596860d2c8"
+    ],
+    "0.0.0": [
+     1186170,
+     "9a4cb10bfd1e5d5eaada8ad733ec3e66ae122925a724d3cd4a8d4dd5b9d01988"
+    ],
+    "0.0.1": [
+     1179405,
+     "72c2a0b66ccc0350784643995bed506046ad9d1ffc2f321b4fca7924e3cd7149"
+    ],
+    "0.0.2": [
+     1179035,
+     "b68ebbdeecb417461de7fd429ace636e7c3b6010a76ab451fc47b6468ed6990e"
+    ],
+    "0.1.0": [
+     1179620,
+     "48b6dfd7f1703c187a8e74dd8de1307956514c82785b8dbf6b9f42dc9cda1d81"
+    ],
+    "0.1.1": [
+     1175449,
+     "d3c8de307b547e24326d4aa00ddb738f4a5a8560556bde35c00bf358ccddf229"
+    ],
+    "0.1.2": [
+     1160189,
+     "79a05eec205dccace9eb9ae8087867524d67a3d081476f66a4161100a7c3a53b"
+    ],
+    "0.2.0": [
+     1189088,
+     "1f67afe365c45f47057edf909d62099f9fbe73d29e78d7263a4963d020cf05fe"
+    ],
+    "0.2.1": [
+     1184281,
+     "e1b4ba68dbb2838a17f2311e8799e432c53ad097398cefd1a7743f1b1e131e79"
+    ],
+    "0.2.2": [
+     1149394,
+     "80c9a23abbac2d26f82e81dc62d197c8297aa9ab00e01efcba0185cad4571780"
+    ],
+    "0.0.3": [
+     1199427,
+     "c54ce74ff858ecb27065d712585e759b9c4d67458847ee89ce0cfff117a41029"
+    ],
+    "0.0.4": [
+     138154,
+     "17ff08dc73d2000e582cb309113ab980633bf124ca293b59f3934038ce51048c"
+    ],
+    "0.1.3": [
+     1160181,
+     "63fa2ed27d891bce42547495f3d48f8ffd79ce73d3afbc57d331ba89257d8caa"
+    ],
+    "0.1.4": [
+     132413,
+     "663fc0f3dafb261388eeeab6961823d09285662ddf189b186034935ea1c42944"
+    ],
+    "0.2.3": [
+     1163089,
+     "3219ccdbec0427adee79e127633dd3d8c0f2dde2e85a73ed42a52038f5009851"
+    ],
+    "0.2.4": [
+     139552,
+     "baa9f7175c879bdd960b0b5f063e56e2ec4b169244f85795c9a9c6d20e628f2c"
+    ],
+    "0.3.0": [
+     1177660,
+     "f94b61f17252f0893bb4b958c6e37bd0e233807e38f803c0aeb4c2386fa72ced"
+    ],
+    "0.3.1": [
+     1165136,
+     "d039c09484727b3570972afb1acefc9ac589e1c0fb16f6e02ecf9232a02dff5e"
+    ],
+    "0.3.2": [
+     1146741,
+     "392e96fc352d21bcfd7f69dfb9ac0fd0fc9447713ceb72b43c73b638e2ef7794"
+    ],
+    "0.4.0": [
+     116225,
+     "a19cd7cbe4ef1abc6c55dfdc9a6ca944268ed9586ca9c3c18e524dc4d483ba02"
+    ],
+    "0.4.1": [
+     117180,
+     "51ebb1d6d5ef5af541430377e02968d93ce543c2e173c3ddd953a85501f4ef87"
+    ],
+    "0.4.2": [
+     114369,
+     "d792de35d45b1b0900ab8d55831c5204247c031f5df5cd374b7e872d8e49f2f7"
+    ],
+    "0.3.3": [
+     1147691,
+     "0c286b8809325a39e4aa29d88960c02e772ae878b45b0281d5c71c8c43ca05a4"
+    ],
+    "0.3.4": [
+     138927,
+     "5bb97d5340732618838cfa51a7eb3d9f94534c3be40823f8435451552e483c90"
+    ],
+    "0.4.3": [
+     120855,
+     "4872545213a4b598266ad61513245316e95d626a16752195e5083468feff3a9b"
+    ],
+    "0.4.4": [
+     16221,
+     "f33ec1112b67e2f52ddceefa74d28848d585bcc0696afd775b535c6fc5c0b97b"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-04-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "3a850d92821d747295fd0089f4fbebd4d1c299425dd18891a1fbe499007de2e4",
+     "context": "3c47b57e9bcf01431e34ea6807e598cf743aea4a90b1423323dff0dbb20c4a52",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "b34c1e9fd94628412a0919bd0b5c316f0bdf5f4aaf96d7cfc6d70c55eb376d23",
+     "context": "6396cb78131d3e178e9f8402211879956f8e520a154e98c67031e3fe15c82915",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "ef2e764f8de719d770b3034a4ca48870aa6eb79adf92fdfbb37788ec727fc102",
+     "context": "6ed1cb2b6af67a2ebf861d7d3e1981fa6bfff1da401adcfaabf533b480c0f6c4",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-04-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "a869a1846e11d4c05c91920965342e9c8cdbae9b05716901b818bce203a1fd77",
+     "context": "a31087cfdc3d00370e5c53853c6d328a03eebd1db701c7e968da5009e7f09e23",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-05": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20251208130119-w028_20251208130119156_flatboi/1667_20251208130119_6144_2048",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20251208130119",
+   "source_gap": 2048,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     4848,
+     "d542f15cbdd10a7b8adbf6ec66d266a0a60ead126a1b4932c30fc13ee8814b0f"
+    ],
+    "0.0.0": [
+     1182482,
+     "d84682f856df4247e04afeeb856b81ad9135a64232ce5c7bbc487898e7fa9c4c"
+    ],
+    "0.0.1": [
+     1170714,
+     "2ae7aa35b966a4a9a9f0c8c17d998b2ae01a4b536280a911a43bcf88100dc7d7"
+    ],
+    "0.0.2": [
+     1156322,
+     "b5f320f7876624eaa2ae11c10225e9317122f968b71328aed4289bf5e9d813f5"
+    ],
+    "0.1.0": [
+     1169389,
+     "2d880c9124ec9808c249beacb456f17e831eedc074e6af59583b039f9f221844"
+    ],
+    "0.1.1": [
+     1180020,
+     "66982d9e26f07a994f02deb502ff08fc4e688e26205b686c6426dafd14a05e59"
+    ],
+    "0.1.2": [
+     1185469,
+     "ef8198ab387dab85bc8b1201baff58d7f7055a87d786b4503fcf3ee01e526d9a"
+    ],
+    "0.2.0": [
+     1184010,
+     "40460fd6aae0f777bc41a2d2b55dbcfe1f3860b20575d6be0366003a32a28ed5"
+    ],
+    "0.2.1": [
+     1174886,
+     "3139d3fa5c09127b65c283b3c8938f5a549d61e9f30b82a9b7a5302ae9f52680"
+    ],
+    "0.2.2": [
+     1171253,
+     "48b88f49d09b510529045319e53bbdbd1a57b0b1e4e638a76dfa6a9820c0b23f"
+    ],
+    "0.0.3": [
+     1127264,
+     "365e7f2ee63ea7665bccafa25b5fe4b5ca17f5344c0733a5b2c3849cbf9fa8a4"
+    ],
+    "0.0.4": [
+     137159,
+     "219d450f6dcddf7f7119b243824a9a7ac501d83c8714d8caa252ea5317295117"
+    ],
+    "0.1.3": [
+     1170393,
+     "2fb6dfd6f7fead7d35048ec4a995d8f725e1cf451b234ba210b3b4ecbd474082"
+    ],
+    "0.1.4": [
+     141502,
+     "131b8762954a012e419a73e21aac91f673498ee6535adacd46fc9e4541d276c6"
+    ],
+    "0.2.3": [
+     1168314,
+     "4bc4f93b3ee9e3966fda9dd82d4a7d2df2f6e31c6c932e0c31597e26b88ac301"
+    ],
+    "0.2.4": [
+     141332,
+     "37e4da059bdcb3b0ebc10673a49c9cb0ea9a94d7c7cc538a368ba5331b5dd5f2"
+    ],
+    "0.3.0": [
+     1219408,
+     "07478d68a6a2525f37a5acf3de6c060518494295bb23512c2f01b8e76ba9fc47"
+    ],
+    "0.3.1": [
+     1213806,
+     "679cc3803e8964790e2fca27fb8bf0437242f607ddf3c4d44ae50925eca556fb"
+    ],
+    "0.3.2": [
+     1212967,
+     "258f8370e26c5419ed46fd1207c6f81f35bb662770351ecef6c486e288c28e45"
+    ],
+    "0.4.0": [
+     120971,
+     "c9b0eb6f63853165f20105bec05109eb68106f0bbe0af8cb0efca7b2c164767f"
+    ],
+    "0.4.1": [
+     122682,
+     "ea3ca2f24c793fad157a0f84d21c3b98e0e8a3161695f6c90e81e2d77cfc3208"
+    ],
+    "0.4.2": [
+     124822,
+     "911a1d7165127a7ba1105fd0e94f9f27eba6b6ebd672e5b83d70c8328ae03dce"
+    ],
+    "0.3.3": [
+     1203766,
+     "868e9c30f58d897e49cd9624c54674c64d0f909effbedcae0b4b1b6bccdf291d"
+    ],
+    "0.3.4": [
+     138638,
+     "8e0f8bf2f97db3b820973a4381e033e327856f8a978104e445434f34aa96c0a4"
+    ],
+    "0.4.3": [
+     125319,
+     "c06973b4c92fd6bbb1a126bffa0af06a19bf3a87b03fc3f42b4bb23aea4a7678"
+    ],
+    "0.4.4": [
+     16165,
+     "de93a58707df02cad341f3a82eb62b3b71bcb008674a7aafa41e8886103d3306"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-05-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "f2923cf6490951e3ff03c09917d8875f4e533e8e6c1a794dc1b3e2f13d607e4a",
+     "context": "7821180431bfe8b1f14dd45b8b2563df4524ee846329dfa2c091b1d254ecdf24",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "9702bb8410a3092339a875d29ea33e8bee1ef210c262a79a124239c34f11b62c",
+     "context": "891875fb70e0830ea2e90e66e41d083384b71f67ebcf7c62ee768bdf6cfe67f8",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "6248745d3bd6fbf3a92656b0a204ca4f2610ffdd949a6ab52ba0154342995bfd",
+     "context": "9e9c295a698be3da1fc6fea853a888d00efa8e6ebe06b7b5c0172ca15199fdab",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-05-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "ba5e96d38e9810fda4a13f10932cff90af3773cfaac8702216ceafcb1626a46f",
+     "context": "867bbbe3b233582b89e38f9ad14c71386c23473e913497013df7bb4f259ebc57",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-06": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_7168_10240",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304161941",
+   "source_gap": 14336,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     3304,
+     "85dd2b883d03f0e4dab9e683dbc8259988abf9944b991e63cc8538d505023916"
+    ],
+    "0.0.0": [
+     1174864,
+     "e400b9fccbc3148dfdd7b6919a06d21266c2a23c2d8cd767ceb9d2404d722e71"
+    ],
+    "0.0.1": [
+     1183261,
+     "9f6d727ec35b933d9e0052fa327086bda649c37e104c9033cf090412bd02c143"
+    ],
+    "0.0.2": [
+     1141233,
+     "388ae2c78f2b3387047dfb4ca8fb3a70385f902036e39d957d49c985a0c20866"
+    ],
+    "0.1.0": [
+     1180297,
+     "c8dace37c123a5ad95c70e82de5641cefabccd770e8fc3764060c753ebdcf074"
+    ],
+    "0.1.1": [
+     1150807,
+     "5360af6abcd95f47b6c991d75fc2013582e31508561a14e6637370fb83d52dfa"
+    ],
+    "0.1.2": [
+     1190480,
+     "cb49c6cdf744d030338a17a0f42513206224c41f61df75913e7abb7d0806bd7c"
+    ],
+    "0.2.0": [
+     1194987,
+     "0eb03fd2bf60d440ba9bbdb06d1b6114333b223d329903dd0431a349ff3a2012"
+    ],
+    "0.2.1": [
+     1183489,
+     "9ce3f71ef1799a8995cfc5402e0ed9532eccd0604bceb4fbb09de7230f5fea59"
+    ],
+    "0.2.2": [
+     1172277,
+     "1f13640d8a55c2178addc4df55a03ae9f4a6ab0d49f85f4b17b735421174bda3"
+    ],
+    "0.0.3": [
+     1118417,
+     "d22cb81dd36bd6805f78cb7b5a83388ed615e99e5ac25d17ee090527dfc6d4a0"
+    ],
+    "0.0.4": [
+     137394,
+     "006fa935b0a7f170d73657ef05af3b5f9a454b1219a958d81c2d98e37db4a52e"
+    ],
+    "0.1.3": [
+     1189077,
+     "052c556a54b4c4320c1c9c832794d349a345f3055e462f374ff04a6d926dc187"
+    ],
+    "0.1.4": [
+     142585,
+     "47a182ea780a9fcf24c4076d5f6e16418f04b47fbbe5d2108759886b1597f266"
+    ],
+    "0.2.3": [
+     1159668,
+     "a5efd9693d2edb4373310e2a71b205d49a76e6c80007cb6101fa04079f76ace1"
+    ],
+    "0.2.4": [
+     133415,
+     "9033d133e75e50a3b6a6a23237525b20d9c4609495e5db4d481829f5b2367574"
+    ],
+    "0.3.0": [
+     1205433,
+     "296f70fbb7f64004dca13e91ecbbb5af5906ef2f1dedac700e64af128089e296"
+    ],
+    "0.3.1": [
+     1201002,
+     "deb80f0c186cd5fc5a75ec26716cd01fcf40eae7eecfd368071503b90bdf1347"
+    ],
+    "0.3.2": [
+     1167410,
+     "8524f0adff01754449681fed7aefb687e036292faf1cc65fc600771ff2227673"
+    ],
+    "0.4.0": [
+     123412,
+     "c192a6c985a027b9f6d262ac7f5b2a21af75307179c6712bb3955c7046ce3a37"
+    ],
+    "0.4.1": [
+     122688,
+     "982de51ddb825b7d3370a8728f1d794d8783d72f0ec200173c7963629165823b"
+    ],
+    "0.4.2": [
+     116683,
+     "bf2d01dd4e61375d5c1ab1f339f036dfc49ab6e24e54fb4b63663ac05360c227"
+    ],
+    "0.3.3": [
+     1166012,
+     "9309529bf3aa0d9056c1038853df845c8caca8cae00e773e4c74b2b17dcff071"
+    ],
+    "0.3.4": [
+     126039,
+     "937bd6b3288779578b0972098381ea98a098b3e0007c96fe62d345b695628a6e"
+    ],
+    "0.4.3": [
+     117779,
+     "e13e80e7d06bc307ce68c437b88e85849b8cb5259d820dadacbf36e7fe2ddf73"
+    ],
+    "0.4.4": [
+     15346,
+     "e6a7a15982f99b4ea9840d0ecf7fc8652bd672f3cbe5bb8623b4aea44e1422cf"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-06-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "5c5bbfb5d1bd5f1f537b5d22adbdebb8ca8f2a0020e483b0c327042001c9e929",
+     "context": "0c7b2b76053289b0a5658333f7e615844f90579aa8391ebe351f95bad1ea8e4d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "4e3306925f5120d63c5263c7ed646998499603c3a623b64ab1e94dcbacef6112",
+     "context": "426605af38eca6f9eef408d2b825d6b3cb70263d1a4d202381367e767558870f",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "70b00fedea9507d2e96f1296b86c874697cb0fb26e5f7057953138fe71c9e513",
+     "context": "f4143e7d7ca632f2524dd98a8cabb6dc7ca41a727434dd55d1085722e6113525",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-06-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "26a9392b0152c45608d2ad191a9170e08db3d8a9b8e0ffea8f2e3f23c9111b8c",
+     "context": "9121a51d069cc90bc7d89ef5c63dbe477011d00b762e6d59ec25cf5dfa1e5ad8",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-07": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304141531-w013_20240304141531_flatboi/1667_20240304141531_6144_0",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304141531",
+   "source_gap": 3072,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     6889,
+     "74a666b66096d3636c1dcc5a6f2ed719527a273f8156871d8be99cbc24afa428"
+    ],
+    "0.0.0": [
+     300326,
+     "08094ddab8afb0b6dafc038a8b3a49afe81652f3c7b6e7cbdeaed8198d7e6e40"
+    ],
+    "0.0.1": [
+     1145727,
+     "e0d23fea9d6ad45d1f06238707602ee5977341e9368e6ac5a7b076134f853a2f"
+    ],
+    "0.0.2": [
+     1157231,
+     "a2775bca3307b0f96fb7d83c0d029dc67836da5ef52d3e4de6d859317de51d19"
+    ],
+    "0.1.0": [
+     118939,
+     "a2432d5d11a52cdf50cbcc594ddad7e7b7c3874e85ad4efbc7bf126df53b4cf2"
+    ],
+    "0.1.1": [
+     1136689,
+     "1e01a02438446758d16d0f7e126398bd30e70d87617e403b6a377d3eabbffd4f"
+    ],
+    "0.1.2": [
+     1162190,
+     "a8de4cf6617f10cf1db2501525d44a75e67c7364bb67595dcc92d839075308ac"
+    ],
+    "0.2.1": [
+     1073299,
+     "ffbc41f9f6fa5fdf223c3b0aa201e98d2ea4a491f578fe505dc37094c1e3c341"
+    ],
+    "0.2.2": [
+     1155655,
+     "47f08c8e5545b38724b4bfabaa6703fc85e80276893a28b59d7c406a8bb0107a"
+    ],
+    "0.0.3": [
+     1116538,
+     "7356b93abaf31b87473d5040dd697855a0703e9ec1a9b0b470bb5f45f5d3f91f"
+    ],
+    "0.0.4": [
+     136568,
+     "8f87f7e8abe16d3e4e2c8a57c4342abc80a2da5e0a8742084741895d7e7e64a3"
+    ],
+    "0.1.3": [
+     1112681,
+     "513023a2b16efc96eb46e21ec981000cebdad63f0919997f64fe9b2dc210ee70"
+    ],
+    "0.1.4": [
+     131802,
+     "ebb928baf7263fa6d1cfd0b1a3619d269eb67111eb6876c1e463fb50e47d515c"
+    ],
+    "0.2.3": [
+     1119141,
+     "04a019427f0d6b0850863c95a4cfd5904f869861698654f6cfc085e6b9709401"
+    ],
+    "0.2.4": [
+     132298,
+     "47d7bc5f1718de557bc7f6821c1f44210dff47f1f8999d78fab6a40dd8d54d54"
+    ],
+    "0.3.0": [
+     45270,
+     "69e748f5b7a2a01f76db7326f9b7942e2172958085c0ebb9d1fc4f7068e51728"
+    ],
+    "0.3.1": [
+     1116181,
+     "0757816f30ff3fb8ec95b7f2cf758d5d060c467689cca7d5b776447f77a4c76d"
+    ],
+    "0.3.2": [
+     1163409,
+     "5760fff32df7396a6e7de178801111bb71ed5c36abc25db5b99e65d752deba73"
+    ],
+    "0.4.0": [
+     13314,
+     "98210c8af235b888ea0ef3712f8a7fb2deb140463a73920910f72dfdb5706ef7"
+    ],
+    "0.4.1": [
+     112808,
+     "feeac2e77379677d5e4ca878336efb700253418d422af844554e8ddee43567eb"
+    ],
+    "0.4.2": [
+     118656,
+     "64e9ec5869725931073eee2371d7b6ab1cadbf07524b6ba8f4f826e8ed62f39e"
+    ],
+    "0.3.3": [
+     1143079,
+     "8e99241a3bf41e81d08285ed96058f14f4dff96db5c3660da2a68217f86ae623"
+    ],
+    "0.3.4": [
+     136305,
+     "be4498ec54abc59f4ff9a9fcb202cbb26a663e38e94b54170622128dda987af1"
+    ],
+    "0.4.3": [
+     120936,
+     "a9ce1c65b2f5f24ba88eaa3207874570f5bba6c6e4c7f4721b99c70b5d0d6c31"
+    ],
+    "0.4.4": [
+     15181,
+     "12c4a50bd59edbd7a0a7beac1317cfc48fb51c46647d05e9ec56d5a55be7cdac"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-07-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 92038,
+     "digest": "797ae4ac87d97a9aa16287b019f2f53a32c6579dae0320d0eacfdf6d811993db",
+     "context": "3200c6211ba0a7a3a811cacd62ad61cce64c0d98beb37c599463d146ce326bba",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "e8dd684248dae7c191c979bc5695b354a045e79e22396668e2d7f7e9c788a295",
+     "context": "8f82edee3fb351d038b2543c6a8c9dd69d984c09a2b3b458df53753ad5b860b0",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 69921,
+     "digest": "bf3ca7165183f3213e7d27694f98c42f6a0b0f317f7a3965308ce323927eb6eb",
+     "context": "6ee98fd1025263b70c0940c71263031edeec1465a82f56644118943fb116b94d",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-07-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "587665bb175290e439459c8b1dfa94f11c7bf1b847116c386808a94d322d4432",
+     "context": "0c00541e30157746f98008ecfa534188140ff4afaf92ec19543c75b3f6dc3b74",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-08": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_6144_23552",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304161941",
+   "source_gap": 3072,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     5807,
+     "0936a099e66e39edf7178ac886e31cf99d92a05c416b76fa3402655cf08d06b3"
+    ],
+    "0.0.0": [
+     1174182,
+     "1427f5f6bdd3a7f69e715330590f064d868e6901cfc06f477a0355efa310b382"
+    ],
+    "0.0.1": [
+     1144123,
+     "60936af149a4e498e5d7cd6cfee3a27a0f0ffcc9fd1b944f242a555e1b797966"
+    ],
+    "0.0.2": [
+     1155225,
+     "c9b21fef75ee38674e4a98b9741a56e3553a053497859cc7cb36aa6dbf911774"
+    ],
+    "0.1.0": [
+     1175604,
+     "3d12e97ecc4fbf507e5d990d18d0cd5235b4ce76cc41969c31d0fa6b48d9e48a"
+    ],
+    "0.1.1": [
+     1180030,
+     "e0bcef15ba809f82766e2f373680cd222db642156eccc3095acad06ae202247e"
+    ],
+    "0.1.2": [
+     1125839,
+     "d521f4479980872e54ce1cb85913a856f4a3bb119b1678433ee1e1779aaac19a"
+    ],
+    "0.2.0": [
+     1184212,
+     "501932068390dd26e1e728a36c7fa2efbac51d1817b2927c57ea096af1ebbf70"
+    ],
+    "0.2.1": [
+     1172475,
+     "5fa4c019fd17735f5c24457eef8a075c77d69f89ad43118ac1efe8715ee4d468"
+    ],
+    "0.2.2": [
+     1132511,
+     "e9bce06bd49174c276c252377b28c6aa16f6427c8083da6b484e5cd93e879455"
+    ],
+    "0.0.3": [
+     1143340,
+     "be12dc711ad23a379b392a3ff99bf2a02003829ece3ff05ff9fa97e0ecc0d237"
+    ],
+    "0.0.4": [
+     134470,
+     "59d060393b7870f7f86a9ecf4d6a2460dd8b97b19914e41a7e57a0dc333913a9"
+    ],
+    "0.1.3": [
+     1104872,
+     "ffe740db99612fe80d48a136c6bf5bfe7c39df7aea4a34c4cddac60897487f03"
+    ],
+    "0.1.4": [
+     133880,
+     "83ee1eb6c99d45ec60a080ac5e4fda6afb1715e4098de52af7aaffac5902d2cf"
+    ],
+    "0.2.3": [
+     1134256,
+     "794e402769f046b147335c9f5e627c7736e97b73d8e8747d8ee224c8f389e0d6"
+    ],
+    "0.2.4": [
+     134903,
+     "51e3905f250cd9a28882c73bdaf973deb0508d8a8f9ff6e983e23f2b3389ae17"
+    ],
+    "0.3.0": [
+     1167008,
+     "097ccb1c1ec0dc9c3f29f207371cef46e1a643ec67cc72beddb596f62585f9e8"
+    ],
+    "0.3.1": [
+     1136786,
+     "2525cde986f53719ca62e5073d66015133891bc22fa56af03b605718b821c885"
+    ],
+    "0.3.2": [
+     1153882,
+     "2327001025261303f9037d34a1f78eb1202718ed7085ced38f271dd730ef1921"
+    ],
+    "0.4.0": [
+     117086,
+     "8c2dcea0fc2eff41ac110f55763cdce1e2f7921e1d33a4fb49a9221bf524e6eb"
+    ],
+    "0.4.1": [
+     117993,
+     "333d86f577117d6f965522a80c21b8501676626e1454ade80906a928da85a754"
+    ],
+    "0.4.2": [
+     114922,
+     "a5ae87e7f5119f0626f59978653e25e8b9a65f30de530fc542fd4f6ee9e490f9"
+    ],
+    "0.3.3": [
+     1148757,
+     "1cbd147d7bf282c5be4930cf2b413efeab3cb4c8e1794c62e5cda1dc8eaee59f"
+    ],
+    "0.3.4": [
+     135816,
+     "ff2a3643d7eb3f4e12abb28f4f7bd58e3107f0669c49f8e18bd503100fc42cd0"
+    ],
+    "0.4.3": [
+     113782,
+     "5e6ad5f5a5aa2268dcaed8bf2d79face3819d41ac2b916ac9a7f290672b8eb13"
+    ],
+    "0.4.4": [
+     14855,
+     "ece9dac69cafb85c9ecae894cc569804d1ef6076b117ae4c1f03dd899fd52970"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-08-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "78b0be4d2b2970de574d584ff49450f9bc656755d56e0721dd280ef33cecfdaf",
+     "context": "b79a6a105cc9f8a0c66904de9e0e9f7e7dc2c0f1aa1d6c428f6b1d5f11af78ae",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "d6b50150d4d4d7b80503d3aead70f63f5c8e2257db6b2df187cdd9d2a81e63f4",
+     "context": "1d5d08227b8be1d50a608881afb56ca7984123e03348a2ea5d9aedceec5f7ff7",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "e2896509af7f5644a8b620c1f72478f03b99c579c26682ce3637a298ca124766",
+     "context": "3a749540d9863bca92ac6b71103b6de3c50636b70331a1076efffdc199e8cefd",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-08-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "756285607bea096bbaa68d4d015ffdf05dd9c08cbe51c579ac18fafd144fbc04",
+     "context": "c6fa144ac705df328b781c0ddece855f05a671cb9c0567a3d4e684b8b722d2bc",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-09": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304141531-w013_20240304141531_flatboi/1667_20240304141531_6144_2048",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304141531",
+   "source_gap": 2048,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     4701,
+     "246f7e075f4c2558f79bac12c64379e64fa83433884fbbbc57f2263e273a559c"
+    ],
+    "0.0.0": [
+     1146939,
+     "5d885630f8f3ace9d82909b91745649d2adf8101bb6d3eb476319cebf224218f"
+    ],
+    "0.0.1": [
+     1149839,
+     "2dc15b5eaa84083b5b94f3175ca056d160d1370598f0886b208b4b8b9747deeb"
+    ],
+    "0.0.2": [
+     1144209,
+     "94d8f09d4d4fcec4d11c0c153f7b9d39ffbadac4d596d72806055b142a9ee159"
+    ],
+    "0.1.0": [
+     1152794,
+     "120ace3f447c2420547e25baacd6e702e2f8c1963743a936690324232880f17a"
+    ],
+    "0.1.1": [
+     1164167,
+     "49c7429fb7563b682f6843120ad3e4fc872b8808890e7305063c662a09bccb9b"
+    ],
+    "0.1.2": [
+     1158159,
+     "8bbbf6e884cbf066affae78e661652cd57f632c5b5052a277f6b5c39aad37dea"
+    ],
+    "0.2.0": [
+     1161989,
+     "0a4c58e54ce133c439867245687c092d340e19d4c1246509b20d814e6818dd52"
+    ],
+    "0.2.1": [
+     1144986,
+     "81cadda7e26426b38d4b585876924333dd23b1fdd7b93664880fc6a642187d4c"
+    ],
+    "0.2.2": [
+     1155793,
+     "f3085da33d7ca4b3213e4fd7848372ee34a44436326824303f1a8c145561d26d"
+    ],
+    "0.0.3": [
+     1155586,
+     "5c1a6c0d1e7986365f9ba2ebee13e0c5aefec5a0a1764419843483c0634b96ec"
+    ],
+    "0.0.4": [
+     135784,
+     "fa88e2f880cdb256b0dd63de1520b81139bbdc73947e5709e2f774d9e80e7939"
+    ],
+    "0.1.3": [
+     1142277,
+     "72f2761bfc9d243023d9edc995b4cff5684aa12408df1e973f51e7110b05de20"
+    ],
+    "0.1.4": [
+     137683,
+     "7df8cfe5835e817ab0907349929a3cde5c94c33906f0f6bfc2e045f772a34783"
+    ],
+    "0.2.3": [
+     1149779,
+     "5b915b88d4207d1fe7c0f135556d57ac74b3b66197ee0ea89d49838daadf1827"
+    ],
+    "0.2.4": [
+     138692,
+     "1655bbfb50099d8690215d6f302640a8e5ebd2f198a3daa537b96d21ff1bd4f5"
+    ],
+    "0.3.0": [
+     1175443,
+     "75f141257c01378861ec11baee43886e9f930de2cf326a0aacfc775449ea2424"
+    ],
+    "0.3.1": [
+     1178797,
+     "8061437dfe3d211d2e2e1fae04f8118c847c343bd8ff62470933c807883b5647"
+    ],
+    "0.3.2": [
+     1160000,
+     "81a9478e87c9f0a8ac9b53ec9a4a39f51574161757eb22f7a6da325ba1bf0a70"
+    ],
+    "0.4.0": [
+     121266,
+     "58b1ac1f6091a652e75633f41a57774bdfb84ca1f2426f243c912714ce7a94c6"
+    ],
+    "0.4.1": [
+     121673,
+     "e7ed4f8ea02e6d8e2515f3efb9deb7c938ee07dae2cdcbe8ea9a13bad8a45f51"
+    ],
+    "0.4.2": [
+     118405,
+     "d0084f784bdd38e6e71f0aa0323022aac70b2ede4f06645d46e03af5b5e0d78c"
+    ],
+    "0.3.3": [
+     1122284,
+     "e6a2bf660e06de4d4bb7a3346d2418f958dd2e87f47ad0352ecfea510b51b673"
+    ],
+    "0.3.4": [
+     133298,
+     "1f52b72f0264c108bf3913582bfb68a70f9cf8ca1e286bf628a98db3c8b31a09"
+    ],
+    "0.4.3": [
+     115159,
+     "c05d6f3f9db3a15cc9798774d4f50ea59c1ba65da9c9cfaa31e1a57a6ab8bb84"
+    ],
+    "0.4.4": [
+     13865,
+     "19e9ff9de9f44bf7e534d75a19b54ae1aaca874366f92c31282ce25806e1026b"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-09-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "8fb4c6785d9c1725813661a1ec88deb1252292b2305dcf48d9630a0048478ae6",
+     "context": "ceacbfb629b2ebcc2ea6fdd2bdccb8f8d078a0fc24762575e44097f6c2d2cfce",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "666de325128adc8fbb3f85b035f5f06860a4497bb235ccfe172aa6807e0fae1d",
+     "context": "a82e83b22a6c0e508f0f7af50325b62dde06d056b8ed02eed8c4acb0da1ef3de",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "9d0ae40b8a570c9cb518769936f3ebcde1615f518dae641c041654af23605c29",
+     "context": "44fb0c49271141db37621c787484b532f48209496fa989421f0e33db3eff88d1",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-09-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "1953931908a699340ed197f08763e28a594b9c2c74876b659957927ed9195234",
+     "context": "3f873eb333b443c8af3361f95e3935934424eff462cf1be4253e5d2496f1d69b",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-10": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304141531-w013_20240304141531_flatboi/1667_20240304141531_2048_1024",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304141531",
+   "source_gap": 2048,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     3596,
+     "1b48d1e19a58d0b18f86a975793b5bb5250cb9889c4041bf7206dd2df9ad7299"
+    ],
+    "0.0.0": [
+     1139234,
+     "faea43682d4f8cb4591c2e9a73c66e27b53c4154193a3c3b4046cc9d43d92010"
+    ],
+    "0.0.1": [
+     1125742,
+     "a71187519fb8ef3b47a2508a80f8dd521cee1ab74737720718743c51fc9dafb1"
+    ],
+    "0.0.2": [
+     1172994,
+     "5d2790fdb7a3810db4a0706d40e6b10a6dd47da61c49fa152f28a52aff664cbd"
+    ],
+    "0.1.0": [
+     1114062,
+     "e6ae5b022c054c229d76cff92e50d17871d9aab13f79b80be1c5d2bf15798910"
+    ],
+    "0.1.1": [
+     1127268,
+     "9c81894eb2ce9744286a4e5a7dc0dbfd4b0b856af44b91634d003819db6d391b"
+    ],
+    "0.1.2": [
+     1119739,
+     "6da7e63b7ba48cc9085d7fd105a8ee5d527916472ba35f56b1cae245fb0bcee6"
+    ],
+    "0.2.0": [
+     1135252,
+     "4c9925c1df7d945164fe25ccc7922766c7ee3eb8bbf7af8ad443d900c4701966"
+    ],
+    "0.2.1": [
+     1143153,
+     "d066b03b4248b8269f5c03e05c85cd64468ec00b30a726306e37c598aa1d55bf"
+    ],
+    "0.2.2": [
+     1157675,
+     "28a2d8fa4a5cdee34b68ac93611cdcc37fa3f0ebbd58b23c2375dade2674374f"
+    ],
+    "0.0.3": [
+     1192908,
+     "b4fda7f3e7259854afe1680e5fd5b071047b1984a385e78b08fce56f671f1da0"
+    ],
+    "0.0.4": [
+     136856,
+     "0af3c8be630b577e190f7c6e94fcadf7f2cd72821229f06f03b3d50bb570876a"
+    ],
+    "0.1.3": [
+     1147083,
+     "6c3253cd6b0b1b7b6543d6055425ed6abb7a5df356beaa86bfda11f2020784e1"
+    ],
+    "0.1.4": [
+     132323,
+     "bec27e308f3e6c6655c9cbe9f2fb24a039d581e2b11cde386145aece3b4d831f"
+    ],
+    "0.2.3": [
+     1158836,
+     "ddf85aaf5e6a427deaa4bb9ac7d31f7b162ff630ec823ad88fc7c84184d8dedd"
+    ],
+    "0.2.4": [
+     133764,
+     "0ee804c2663688e9ebab88e53be91f3c56e0668e991dddd62e44a54ed751a07c"
+    ],
+    "0.3.0": [
+     1095969,
+     "5ca53e5b27210a68d6ccf5d02a093236f3172a05de08424dd848d52e51df13f9"
+    ],
+    "0.3.1": [
+     1139809,
+     "517854735900d16b20b108be866f856c4dbc2d4e1e0e9d0ce86bc007826bf02d"
+    ],
+    "0.3.2": [
+     1138554,
+     "58020b8abe427e7c72be8aae9ed499ab04796a9a69d770966f5dae7d8e269309"
+    ],
+    "0.4.0": [
+     111218,
+     "2060b1d58c154a4f4e31f06581de484a20f006794a7455103e5ac53e85db4858"
+    ],
+    "0.4.1": [
+     117214,
+     "ac9832d97f673fa00c8858d1d5a738025b32a84329d48823429be90ebc9a096b"
+    ],
+    "0.4.2": [
+     115400,
+     "f1d5ce27c95bec6b12c9738b7fd66dad6583ad0f806267c81af8ffe63cf3d1f0"
+    ],
+    "0.3.3": [
+     1139599,
+     "1591b4a998f91a5348e7774cf216a92b7b6c7c76da65d88b7bb7608cc500d6bd"
+    ],
+    "0.3.4": [
+     133039,
+     "248e45e77131a11541148dee89a27f99bb911c6f0a0d354da097cedf45fc9ad1"
+    ],
+    "0.4.3": [
+     117817,
+     "93ffbf9dfc929e720b901559aa705ff1e18f028df5d97e93aa140b111a642442"
+    ],
+    "0.4.4": [
+     15132,
+     "0de1a04ed365bdc14a1562d802e5e6591ac9a97e015c6064b9725cba784e0596"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-10-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "d9291fd821a14d341ec75882fb6ed10130e0bd4fa56d8f552b38cd72632820da",
+     "context": "a5418bab9f07c7f955d581be34b6e83aa133729be2fa7c0b325199556076af9e",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-10-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "49a8fc79ddb138ea83b30c5b7c06a473a5f062d4d12def14bec5e2a2d8968ff8",
+     "context": "c7eaa8ea20a5cf5d08f99ef08e4836b1b29a58f34026561092e31d98a38a6ec0",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-10-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "a13cf8a2da49eebf4e2e6ee4bc62865101474f2871ae0e486ee4b9f60e3de076",
+     "context": "ca496ce205c2dc205b9e120bf77282757b4f3b25d37d469affb21349a2620734",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-10-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "d47100eb662d5d58275265ba4ade602706651280f44d551f11dc48873bd9fcbe",
+     "context": "3bb989f33700866c54090cca5d9912417f58bbdc86b98d48df93390c5c494146",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "1667-11": {
+   "size": [
+    1050,
+    1050
+   ],
+   "source": "PHerc1667/20240304161941-w023_20240304161941_flatboi/1667_20240304161941_6144_5120",
+   "group": "1667-manual",
+   "kind": "traced",
+   "stamp": "20240304161941",
+   "source_gap": 19456,
+   "family": "hum24net",
+   "assets": {
+    "origin_label.png": [
+     5177,
+     "5a490ea72078ec9d4c23bfc48caf172ba5e83a4a5991e2c4d00daf5fda51c3e0"
+    ],
+    "0.0.0": [
+     1144366,
+     "d244d949751e23346d5af80bd8bd6eda42005cfad6d039829f32c5d86c9611c9"
+    ],
+    "0.0.1": [
+     1140903,
+     "f6f6c508d3d69dcbc536557b62e49cab59aa918be9eacb52ff8bc60c7eebfd36"
+    ],
+    "0.0.2": [
+     1144632,
+     "7ba3d0825528f4583cbed435a15938a5c9f25cacf7baea4d68f0125037a4fcba"
+    ],
+    "0.1.0": [
+     1130903,
+     "608114836001f4e710cae8737ae5439d97a9d03f2818bdb7f85c093ce8631d05"
+    ],
+    "0.1.1": [
+     1147407,
+     "70729e11e0f607411595bc0181db0b1951444f1f4c1e13082f350161b86192a6"
+    ],
+    "0.1.2": [
+     1144858,
+     "43d42517ad70d27ebbd3655f6db4dd2964c48cd1a981b8aeffc6298a4b10c0a9"
+    ],
+    "0.2.0": [
+     1115439,
+     "43b2b136d3d22702e6e7e3db1328766b9ecb5b13765bcd5b3f28880b575986b1"
+    ],
+    "0.2.1": [
+     1138497,
+     "f92db5519539bbcc7b6e2d927bb70f70fa37ab5d43d218d3b07a0bff7d45ac61"
+    ],
+    "0.2.2": [
+     1148438,
+     "2c0dee81ee6ac0b5a79bbb7c84bb26d085667faf908696768af8614099c96820"
+    ],
+    "0.0.3": [
+     1138680,
+     "9f6debbb377611ebd077aa2e44eb0bdae2b80a4257d990fe8e4dd68040042ac1"
+    ],
+    "0.0.4": [
+     134473,
+     "68a55927603ae0159f8acdd264db4756b53744077ba773b0c0f9f4688819e08d"
+    ],
+    "0.1.3": [
+     1125516,
+     "f8a581ea1af794f7bb4cbeff4f2061ebc195a5adbef8ca9b05ef1a742068c32d"
+    ],
+    "0.1.4": [
+     133723,
+     "7554ac0d2d079cebaceace92da521103806f7d42116b794555bda327de6a9455"
+    ],
+    "0.2.3": [
+     1162418,
+     "e4d452f30b8c3df8256ba713f0b723e465789e503a092eea550b53260c798b5b"
+    ],
+    "0.2.4": [
+     138222,
+     "167b3a6eac06d33c614978900c1632832f4a5f19d5ba7b46597d025780659c22"
+    ],
+    "0.3.0": [
+     1168325,
+     "351fae4768c1ec5b583d903cff6cf0431055bc2e8ea56cb5b0d75b3dc8b8a957"
+    ],
+    "0.3.1": [
+     1174850,
+     "a9800636dbeece6af60c4cb0cfe452c9158aa361bb53cc3eeda02fc500cf0292"
+    ],
+    "0.3.2": [
+     1138152,
+     "8dd52ed1f66a89d1c51fecbac4b94c2614064ad97d4906a0773f5a6723d4936e"
+    ],
+    "0.4.0": [
+     117491,
+     "5e71e28f09d2eceed3cef81366e831f282191933dd99778891dbdb9a4b9d7273"
+    ],
+    "0.4.1": [
+     119632,
+     "4dd8ecb596853200666c3e86f29f4b5a5ba6c53d53e178bc65404fdabeecb9b8"
+    ],
+    "0.4.2": [
+     117923,
+     "65d776dee6464e6668e3d3fb8dab00b357da7378add2578fe84284b43db515c0"
+    ],
+    "0.3.3": [
+     1136635,
+     "bc842f684bc3efc704e555f8e62a1a9ebfabc75ff9567e352adda9930ed831b6"
+    ],
+    "0.3.4": [
+     134305,
+     "ead6c0785d9cb50eb0f27e9dcb4799bb1098c4a209fb36b4d73b40a2240e9565"
+    ],
+    "0.4.3": [
+     115867,
+     "0cbeee58518f374195cac007f1382559af02041fc4e9ff3416ea2e4e804281b3"
+    ],
+    "0.4.4": [
+     14954,
+     "1fab891707b7595cb54bbe9ca3bd5b18fdc379501c5d8911c1f682c462a52280"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "1667-11-00",
+     "yx": [
+      77,
+      77
+     ],
+     "outer": [
+      13,
+      13
+     ],
+     "tiles": [
+      "0.0.0",
+      "0.0.1",
+      "0.0.2",
+      "0.1.0",
+      "0.1.1",
+      "0.1.2",
+      "0.2.0",
+      "0.2.1",
+      "0.2.2"
+     ],
+     "measured": 147456,
+     "digest": "92b2af8a53f75ec2ae34f446971b27ae9f97b9ba8d88f572bef1680615feeeac",
+     "context": "ebe06ba44cbc1a47b618cf09d2009b2fd568f63057e67a0c44c617f30a076af2",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-11-01",
+     "yx": [
+      77,
+      589
+     ],
+     "outer": [
+      13,
+      525
+     ],
+     "tiles": [
+      "0.0.2",
+      "0.0.3",
+      "0.0.4",
+      "0.1.2",
+      "0.1.3",
+      "0.1.4",
+      "0.2.2",
+      "0.2.3",
+      "0.2.4"
+     ],
+     "measured": 147456,
+     "digest": "0de5b4c57082db6c63bc38a9fce22bacc154811be6944a93c6dc6bea8b56bedf",
+     "context": "93ce9eaa576d860b1236ca50512329ddad4133f9350cbe1c54031e362695baf3",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-11-02",
+     "yx": [
+      589,
+      77
+     ],
+     "outer": [
+      525,
+      13
+     ],
+     "tiles": [
+      "0.2.0",
+      "0.2.1",
+      "0.2.2",
+      "0.3.0",
+      "0.3.1",
+      "0.3.2",
+      "0.4.0",
+      "0.4.1",
+      "0.4.2"
+     ],
+     "measured": 147456,
+     "digest": "a270fe6c609726754cc44c56e4a0f242beb2d13f5e87bc1f6aded0eb61bacc5d",
+     "context": "c28f2ef5ce9118592e8a69a2730210ab89e91e535c861cf8e8b5e287b78ec512",
+     "overlap": false,
+     "context_overlap": false
+    },
+    {
+     "uid": "1667-11-03",
+     "yx": [
+      589,
+      589
+     ],
+     "outer": [
+      525,
+      525
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.2.4",
+      "0.3.2",
+      "0.3.3",
+      "0.3.4",
+      "0.4.2",
+      "0.4.3",
+      "0.4.4"
+     ],
+     "measured": 147456,
+     "digest": "88f7438c35aecef53217ad95aef7bd9108443feab896dfa97bd3f8942ae45541",
+     "context": "2fc389b92d7b1210b33a6b00306f3ba8e2f0421a6b2e3fae097532ea0a4ccb84",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-00": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241030152031__6080_9120/yn_Scroll5_20241030152031__6080_9120",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241030152031",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     9729,
+     "2e73374595243ef8712f6fb323a81f86b49379515ebc28df2097b83897efbb52"
+    ],
+    "0.1.1": [
+     1067723,
+     "f102e5744247537a79e21d59e305e23c48bf5a18acfb6e2bd42f56facf81ce50"
+    ],
+    "0.1.2": [
+     1026475,
+     "db61a15d149dad6d0a9d00b427f821e208822cf3013a30bed2c9f2c1a407165f"
+    ],
+    "0.1.3": [
+     1036149,
+     "fbd25174c1e6008e8930f6262a5b7599c635e4feef10144c944e905cce2fe3ff"
+    ],
+    "0.2.1": [
+     1069197,
+     "a2c1de6f3cc673cbea71ebc52a68b44b25a805a1b5a6c104f94c0f029919f25b"
+    ],
+    "0.2.2": [
+     1023437,
+     "30a1c3c8ab0108eaa562960b84e2f3e7a6c8ece2efe956b3c9e6e1291cbc1b11"
+    ],
+    "0.2.3": [
+     1014042,
+     "1038c4a75e710abf53723efa7bfc26c45b65af9a16fbc80e8022586d217a0600"
+    ],
+    "0.3.1": [
+     1078362,
+     "ee502dded1e1e44277d22c3f96a1624c8add96d9eda1bb9e2af14e4294fb418f"
+    ],
+    "0.3.2": [
+     1074484,
+     "0f72ec2c71dc6731edf36d12808457edc2f004db236b483d2ced96bcbf98ad68"
+    ],
+    "0.3.3": [
+     1045763,
+     "ebc650e20c794bda1af172f6c0659a52e6e5d3754f86023d746f646df1621ab0"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-00-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 141866,
+     "digest": "c36bfd232cb1d08e4ff1b38005d62561da5c2845304b7fc5caa7b4d3bd8eb8c4",
+     "context": "ca0712864028ee77c09108ded3bd1bfa3af98e9a2e5a25a2f4c90e22f3e08ae8",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-01": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108111522__1520_1520/yn_Scroll5_20241108111522__1520_1520",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108111522",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     8214,
+     "bbb315a96e835feebdd43c28da6ceb59c684ec3dd06f16946a4d6f64315da3ef"
+    ],
+    "0.1.1": [
+     1123199,
+     "617cfca8f4760895aed9339468ea2fe4aa0b6c1459216016a0a117b12f404387"
+    ],
+    "0.1.2": [
+     1133530,
+     "766daa954fe607c5d67684a7a0e981dd1988a4bb1c9712db7b61d3d46099ea85"
+    ],
+    "0.1.3": [
+     1101215,
+     "8fb8de99678b8428afb2e791cf155c337e785b9a8c5f5f8913645fa4f3b9bc8d"
+    ],
+    "0.2.1": [
+     803108,
+     "9eee5fe65b3b92e36155cd486f1b768c323f100f5561cbd1b3dad0e82e45f94d"
+    ],
+    "0.2.2": [
+     1121300,
+     "b813a56cc189ade50ab4be09d0fe05570c8678ab1c4a3f853fa18c26fb7ac68c"
+    ],
+    "0.2.3": [
+     1128729,
+     "096f5e91294d2cf237f807ce48035e40a29ea52b6c03fc443bcf8081242821e4"
+    ],
+    "0.3.1": [
+     560295,
+     "37e23f44c96d0ee84633e3095c515333b1310f7c02aef743ec688d009ef32fab"
+    ],
+    "0.3.2": [
+     1134421,
+     "293e15652c943aca68c3b1f3aed6427ab2d736f90d06dd5885c8f5f0cda76558"
+    ],
+    "0.3.3": [
+     1109548,
+     "c0fb6ec495211e0d58202b348f4c0e2f19adc94bfd9b7e0c32463a532c2e7503"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-01-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "4cebb9bf9f78bec4bab7d773352343947ca568e37b423f0ba24a0fb1e6bd6265",
+     "context": "10a216ddc9d22beefb81351e302242a62e63282e7f0001530037cc2e829ea698",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-02": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108115232__4560_1520/yn_Scroll5_20241108115232__4560_1520",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108115232",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     8162,
+     "8233f572f5b30e74961decb506a3fc98eab6793d6d6c4eb7610bb6837a2905a8"
+    ],
+    "0.1.1": [
+     1123797,
+     "a82b508c64d59ec6903aee19b71de151d7621ac4c07747386602c15898d368e6"
+    ],
+    "0.1.2": [
+     1105695,
+     "87357410781778b3869ecf3f1c015683c1303ee71da83372019fc36853f0ed68"
+    ],
+    "0.1.3": [
+     133806,
+     "97e9414c42fb16ebf5ee8929cb0bf356431526b0581f97e344aae83808bbdfed"
+    ],
+    "0.2.1": [
+     1150897,
+     "0d288a105c160122c6154d8f6a3f23c8c46913e6a5d663df627411700db162eb"
+    ],
+    "0.2.2": [
+     1029344,
+     "a99e1ef262a72327d58d8bda976859c008e861870ec66915a09bf797ea983ecc"
+    ],
+    "0.2.3": [
+     778154,
+     "014bfa61869503d85df999c656840effe5cc43f7a39adee6edf74667779f082e"
+    ],
+    "0.3.1": [
+     1152777,
+     "753a9b6ae07c55f47c9a5a547d6853a4b7a592e9ef67ba2e04d43e0a91602584"
+    ],
+    "0.3.2": [
+     1134458,
+     "e2962d4017bc51b319fb42baa9b301a1b58703040c60fc6950e10b79691cbb7f"
+    ],
+    "0.3.3": [
+     1117515,
+     "e60bb23cacb8eb163a33a7e9c90c13c4e82ffa2f5035f0cd8657f0929da7d728"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-02-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 131022,
+     "digest": "8713b00ca7f966b5e6535d5d50059ff733ffeee54bd4a0546159bf5002ce7147",
+     "context": "729bae1a6a3013636d5cfc2888088dc9e9d901039f925933bdce6ef0462376da",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-03": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108120732__4560_3040/yn_Scroll5_20241108120732__4560_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108120732",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     4257,
+     "269da43afc3c1d4dde57f1bd542ce63b9815184e893e4808fba9163a5bf851b4"
+    ],
+    "0.3.1": [
+     363854,
+     "ea7474d9eeedbd4d0eb327e5f916a6facd1e424adc74fa01ae4ac48280856e99"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-03-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.3.1"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-04": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113080880__0_0/yn_Scroll5_20241113080880__0_0",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113080880",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     5067,
+     "67e70daeade036599a2abf2b8289f791fc86525418b3f8df9848b6132f06ff70"
+    ],
+    "0.2.2": [
+     131672,
+     "c0ad037f4dbafcd6352b5e9cb3f3cbf180b0cc56797c7fea6297f6af5acae917"
+    ],
+    "0.2.3": [
+     527162,
+     "3cb69b508cc4e23c3a526d8e430e63fa7dcd4ea980c0b51fa2af3f24b28f74b2"
+    ],
+    "0.3.2": [
+     438566,
+     "738ad59dffdba102599c866e05f5ec36348a191bc01f6179096535408e8e88ad"
+    ],
+    "0.3.3": [
+     1159805,
+     "00fca206bf6be050287006ec037ff8b50b9f2d713103c2c17a449eb74eb85a7c"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-04-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.2.2",
+      "0.2.3",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 25200,
+     "digest": "ad81ee1149c79ca4e9d6a35db50def37092e2a7c08e18a919b8723687cb66349",
+     "context": "30769ce21cae5b6e6663c7925b6364b70737e719514eb0ae6f4227af35ae9f95",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-05": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113090990__0_9120/yn_Scroll5_20241113090990__0_9120",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113090990",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     10800,
+     "226b570a78805e79becfcfa60d79308e13cbc82fbd43596fd5b2a65312e0facb"
+    ],
+    "0.1.1": [
+     1116180,
+     "b08041cac6453201963964b3e7293e8955ff8b138ad66cce7f1e38abd04e791f"
+    ],
+    "0.1.2": [
+     1122958,
+     "4eae7bff0d2c835c57fcb54236d7e4f3e44f37d09a73a2ab7fefde4e5b0905f8"
+    ],
+    "0.1.3": [
+     1139873,
+     "216540af17bdff18b367159aee234539bc68980ddc94404e215ddf6117e9ccba"
+    ],
+    "0.2.1": [
+     1109872,
+     "8f0407bbd667fc87c2c04f9fd29d103c5c2a657dc1fa1a41b64171350b9a1d83"
+    ],
+    "0.2.2": [
+     1128737,
+     "1c694a8bc475dac8e6cd2b5be3537b4d56b4699fbb9ceca193fae6d79da7a6d5"
+    ],
+    "0.2.3": [
+     1142446,
+     "07e3a8854f150da6461f4589bc021753c6e0a40a2c1333e91153015b819104a6"
+    ],
+    "0.3.1": [
+     1115789,
+     "d1ebaa66e669111d8a2253af47cd532082d026edcaa99b77305e7e171f82376a"
+    ],
+    "0.3.2": [
+     1120162,
+     "9c8ee537ff93a72dfa637fbbbfb5b73cd4b0c2f00235a108af8f9d06a19653dd"
+    ],
+    "0.3.3": [
+     1120822,
+     "6d720c23d9d841824642d9a012311864e88d5e76eb6142205a2fc9bfc246480c"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-05-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "689055a91ffc32637bc7a49ce8e324a6ef7a613f420fa5af7cf2ccfc2d8afae2",
+     "context": "0b80b797e91c71efc66683e239e336079ffd2547759029b471a214e2fb8ec2a0",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-06": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241030152031__1520_12160/yn_Scroll5_20241030152031__1520_12160",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241030152031",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     7023,
+     "aa2ca22bbcc32634b4872d8d6f9249baa3c26dfcf4b6b74304bf71c86aadb9a8"
+    ],
+    "0.1.1": [
+     1083956,
+     "b24c235e5c75079fb53c02c0a394c899960133b4aa636c1d595dd48b2a5fc77e"
+    ],
+    "0.1.2": [
+     842139,
+     "02de8b47db54c4d9331a8cd95917fb52bf22c931cf957a330dd55146b75bbbe3"
+    ],
+    "0.1.3": [
+     759131,
+     "197de8e448c8f9a11cabbce9d10837452e6faea320f5d056fc9cbd9ffe496844"
+    ],
+    "0.2.1": [
+     1082337,
+     "c192d583e098c986d1af6eb33118941e8d93e18c1d4f73873a52f20ee0111951"
+    ],
+    "0.2.2": [
+     201256,
+     "61fb2c6be6fd99c7f82a458be8ea410a8373de1b1d171087751249d3d560967e"
+    ],
+    "0.2.3": [
+     672059,
+     "be9633321cf056f814c3b7c7c6939628116c32d2d7cdf733c5e16c048cb97ea6"
+    ],
+    "0.3.1": [
+     337703,
+     "09494241c4765389ec105dfd4676813c890589f6b42c418e58bcc0f4b3e390cc"
+    ],
+    "0.3.2": [
+     1039,
+     "2034ac6b56242b5a50c33eafc8f492bc0b3ffb92925b8a2ecc83bffff9ccc5b8"
+    ],
+    "0.3.3": [
+     346799,
+     "226e96fdee8899bc7ef349f8c78fe775eb60b18564e6afff5f47b5e148b831f4"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-06-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 35502,
+     "digest": "d4ecbe9bf89b89225666269f6bc73d4958f2b0d24b747243320ea7c401c7c83a",
+     "context": "3155b2d4f4dd422b28b82130795081dc74704137efc3fb75918e5b2b19d1a008",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-07": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108111522__4560_0/yn_Scroll5_20241108111522__4560_0",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108111522",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     5631,
+     "56ac07fd4729ad5ecc4c882f817db96f3f4b5fb73cc80ed8fb85e10caa046690"
+    ],
+    "0.3.1": [
+     808340,
+     "d5da9fa4bd0c76dc095b164d4bd67f1687f287f7f0e0898ba97be4281aca83bd"
+    ],
+    "0.3.2": [
+     891830,
+     "d3445b126fc484729b42445afc307093e576e321fe85caf516cb0d74323e823c"
+    ],
+    "0.3.3": [
+     1047200,
+     "4c809fdc385c0d935c82a7c2e0db5b3be4d6c1e8f6e6cd775d3b43e282bb8377"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-07-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 6675,
+     "digest": "d0435ccfc5de8a39b7e3cc188dfd63f228d24d7ca5cd18b205434ec89f06eee6",
+     "context": "4c52b03715195dbd84dd3d632d71623b879df58a43273dfb4fca6e7ff01b67c0",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-08": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108115232__6080_0/yn_Scroll5_20241108115232__6080_0",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108115232",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     6680,
+     "cc4e0096ff1056e0cc2d5c92b786ff56fb160a7017e4a6503bb425c349ff8990"
+    ],
+    "0.1.1": [
+     1134842,
+     "9e4b2d6105be5394dc0e94f3653437a01aa086bc97f798da311a1450453518bf"
+    ],
+    "0.1.2": [
+     1110402,
+     "7c5935954c33eac285ac6f57092bcb4531959f3e33118a7fc4f2c9450c91cd4c"
+    ],
+    "0.1.3": [
+     1109014,
+     "b23c38aa6f725176f3c4a0009c2f0bdad0972fb04e0663c5d6dde0c9ee617b45"
+    ],
+    "0.2.1": [
+     1103682,
+     "4889ac51c2f6eb580e246ff3ab53046d7e341e0411787400eb285c057bec83e2"
+    ],
+    "0.2.2": [
+     1112884,
+     "968608452e6af8dde4821fb33bcbb17d8c041ccb5c991f9768c884db6f5a5ad5"
+    ],
+    "0.2.3": [
+     1092103,
+     "9c6e6cc9e96b769310556d7c8f8aa0c612528b2104b657b90f6099c8d6f548bd"
+    ],
+    "0.3.1": [
+     214066,
+     "4ce99bc40e120c843335c6f6507333081fb386df7d0696c1ec508d20f4a931d1"
+    ],
+    "0.3.2": [
+     254668,
+     "e314f71a6ba61f0fc01c5ebdd032f61db47ed7b668fa5212c5314ea6037839fa"
+    ],
+    "0.3.3": [
+     144858,
+     "8ec6c82b0af589f8af36c7d53dfcffd5763255f1549ab5147adb46c39851d4f4"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-08-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 142992,
+     "digest": "14afd5a1c628098152fed83dd051cdc7ba9e60d245620e4ca4c1634ed238ab6e",
+     "context": "25eb768a08c23c34a77e43585a2aa87f2214630145a2517f542eb72e11c75e77",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-09": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108120732__6080_1520/yn_Scroll5_20241108120732__6080_1520",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108120732",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     5970,
+     "78715058f70aa6561d407ec411dc894e3e4e4c115f1ab2f3f6b669e36b9131fe"
+    ],
+    "0.1.1": [
+     16803,
+     "74081c0ae569e18883e68bed96c7fdb66a931ee8081660f1f3b5802f82828fa1"
+    ],
+    "0.1.2": [
+     953380,
+     "7368d2c364fe45df6ae0eba8a1cfa78e70892b22c9e0ee2c6d23a46e6fd866ae"
+    ],
+    "0.1.3": [
+     1115008,
+     "cad479a8a63bd789c244c1ccd4380ba0dbc346870334e303b3d6680a104aab97"
+    ],
+    "0.2.2": [
+     946171,
+     "2f4ac8f532ea451aa94fd892b1869385e7d88f1740ab017981adab3ab9a25cdd"
+    ],
+    "0.2.3": [
+     1114827,
+     "7fb0ec24f1726786fc3a559595eba53f29d3d05bba5ede9f2c1e3823eec7d9a8"
+    ],
+    "0.3.2": [
+     353686,
+     "57ec126cff537da77371dcafe14119b65e743747267518c9aefd63810332195f"
+    ],
+    "0.3.3": [
+     440767,
+     "feb9e14749d64c1c761ed11244525834bc5ad7358eedfae10e9d114a054c0922"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-09-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.2",
+      "0.2.3",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 105549,
+     "digest": "ca4ac69b375e8d7c6d33b5e9089dd468c2832bf49a1baffd916f2ee7c97f293f",
+     "context": "fb4cb486f21b8f51dde0b9d699b0c9705cb9b232d90a1e6cc69a9e49c4a09220",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-10": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113080880__0_7600/yn_Scroll5_20241113080880__0_7600",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113080880",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     11410,
+     "4133caf18404924df46ada749520132457a2749025072e2139104bf306e3dc35"
+    ],
+    "0.1.1": [
+     1109166,
+     "78e9872ef7c98d9c6ff702adf995012fe76d6c39f8b2f919084d2b438d132be2"
+    ],
+    "0.1.2": [
+     1103271,
+     "a34b7e2e03a23318ac290cf5c48149d943e320b4a028652642e047147b23496b"
+    ],
+    "0.1.3": [
+     1109251,
+     "665582178594aa36d149fc6d82ba3c89efeeeaca1b97876a828824ba06abf33a"
+    ],
+    "0.2.1": [
+     1109958,
+     "5163fb350c584548898c7339de76cbfc48904844ecd5584cdc46306e26b79ebe"
+    ],
+    "0.2.2": [
+     1122345,
+     "55c45eba5ad291a4b1388cb6938f3db01da35497c2738b82d7b51565dfe1a31e"
+    ],
+    "0.2.3": [
+     1122520,
+     "76decf0a11fdabcafc2a0919fb079218668aa114613f257b2ea225c6240fa03f"
+    ],
+    "0.3.1": [
+     1118111,
+     "e7cc4b45fafba9860b3b6390ddf5cc147b6d6a32e24f5b80b8380092efedf49f"
+    ],
+    "0.3.2": [
+     1123657,
+     "3ef9b65b580736628a082a2c10ced64f64cd03c616d5eb40604da797447cd36e"
+    ],
+    "0.3.3": [
+     1117539,
+     "5a82031dec79cd7751aafe5897978250c398a9dcfee611fa8b55b8d4694b969c"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-10-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "6ea1557f6508657be0ab617413ec2da882999524e73a1da392a39be4fd7e7627",
+     "context": "277ecc6a3e1dab9f96eb595084b5d691d283dfb90379f178dfc03b7a2ce0146f",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-11": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113090990__0_1520/yn_Scroll5_20241113090990__0_1520",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113090990",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     6611,
+     "348208cd1fac6d34cbb4c0ee8495deecd5830ed8a13026507b307eb4ea4049c2"
+    ],
+    "0.1.1": [
+     1104398,
+     "71441bf2f68636cecbf5ead1c257c4c9c4c551e8b3981c576ac4c590cf391fe1"
+    ],
+    "0.1.2": [
+     1112862,
+     "02e9696db7d96fb880d3f75da549c5088977828e1e0fdd4cecda7000a830ad6c"
+    ],
+    "0.1.3": [
+     1108086,
+     "db3341c1f509e3170359d820d4e742ea0242eb8b98d10ad56c8731ef8219ad9e"
+    ],
+    "0.2.1": [
+     1131064,
+     "1e0224202a59397ea3d92a61f800e15894f33e73c8cc9cf9d89fa370faba8058"
+    ],
+    "0.2.2": [
+     1122256,
+     "b8abbf34ef384c5987f0f027a73a31c6dcf2c92cb340018247acadbae7ace042"
+    ],
+    "0.2.3": [
+     1123380,
+     "155189fb22a6f270a996836c5648c5b338678b46c02f589b60cfca6e9dbc1a9e"
+    ],
+    "0.3.1": [
+     774381,
+     "a3e2aaee28e5ee9740c9a381f227f8f876191a5009dcc65439c8031c6715b759"
+    ],
+    "0.3.2": [
+     707248,
+     "070828ae19a204a11c5d0a927e36dc4f8befd8433baf0f461f8684b61f01397b"
+    ],
+    "0.3.3": [
+     785377,
+     "ac3948c5fdd7ba59c77b59e0008f3de183f73c715f5330895264a9117d21e966"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-11-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "d08f699bbd5e3d1ee69b24590bcd1f9e3589d79615ce791b150cbb05f512f8e8",
+     "context": "0f8bf7348f8ee4f60a570e79c4614c50827324c7eb71247663bc9ad896968c01",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-12": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241030152031__0_12160/yn_Scroll5_20241030152031__0_12160",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241030152031",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     6598,
+     "4602ea6140ec18046e70b0b256a218d66eb6b9720f0b11580492ac91ddd3f6de"
+    ],
+    "0.1.1": [
+     192122,
+     "ea7a86004d5282dc225e9e7733e436455cd0cf25e5b4afbf76150007215d448e"
+    ],
+    "0.2.1": [
+     900526,
+     "8f9dee0fbb0b66dd2016b66b3baec76521b3987221186fc9dec4811370fd2b35"
+    ],
+    "0.3.1": [
+     1029923,
+     "83072440145e7318cbfa3eb17f7cdb556be8da11806c2180bf61169bd4dc27ce"
+    ],
+    "0.3.2": [
+     742272,
+     "e5a71de5c2092c1bf0207f7c0767a2f1dfb4a477f9523151127bc1446bfcbb72"
+    ],
+    "0.3.3": [
+     765499,
+     "8338a3ccddc0bd8b2ff1667c1397461a6d93934aa59045c0bd0e5d9892ad39bf"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-12-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.2.1",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 9321,
+     "digest": "b87df59a59f1424fcd46bc3d9fe7f0c1de2e15e29620198c8b77859d56012173",
+     "context": "53f931f5e3faee48bd9b0f7b05e53dd8fe3c8a1d8fcca3799a29e3af0f211417",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-13": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108111522__6080_3040/yn_Scroll5_20241108111522__6080_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108111522",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     9838,
+     "f8c8f5e4bc6641e712d6724d69ab4547a9f9766d4df8c73c49187d3aa19001ac"
+    ],
+    "0.1.1": [
+     1111037,
+     "040169c51b3d47a6a234c9ec907b349b9c29883085d79f15ad902f980c6f575f"
+    ],
+    "0.1.2": [
+     1112810,
+     "5d7072d2dd5ac820a1b958d5035620429ac3429efd93030e9121ce8fc24fd275"
+    ],
+    "0.1.3": [
+     1115419,
+     "8114aac7ee084dabf0413448dc053b3379fd034733f6174692e099e2d2d8db27"
+    ],
+    "0.2.1": [
+     1112058,
+     "e25a6fc93c640846e76895cbad45e92b5b28aa602116d5ac0511967289a7df61"
+    ],
+    "0.2.2": [
+     1103954,
+     "e452119802bf5fa5b7e365219df06481c06da8e68cc19a71e60369725e60cc80"
+    ],
+    "0.2.3": [
+     1113124,
+     "7f855925cffdb6294d88f5796ebb16e80736e362d7df6634e7216c69c8d630e2"
+    ],
+    "0.3.1": [
+     1013991,
+     "46f343e9c32c2b147d6b8ca202c99d6d5ead527a9e849cf1842283982793c3db"
+    ],
+    "0.3.2": [
+     1065269,
+     "b8b48ef709223b46251a6a67f4610257d62ccc4dfe547a33782b93dc8312c2ab"
+    ],
+    "0.3.3": [
+     921822,
+     "c52cb2db022d3c88f70ac9fd804a62e3c09435f7fc519f4088e0db890da33974"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-13-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "6750aa752662792656ae14d5dce912518ba9fb516ae1f88a48d701ce4dd1daee",
+     "context": "02f84c2fe8bcda3638f98088eb29b65b0020667a11fabbcb460929531db42e22",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-14": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108115232__4560_3040/yn_Scroll5_20241108115232__4560_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108115232",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     4165,
+     "014b11844aadb34536937c60ca9189941969c75b558926a1af9228ee88d12645"
+    ],
+    "0.3.1": [
+     180588,
+     "a0fe5e18601b728c96edd7fc22c48b7273ab71fa4b78a31fd35da1a703288be7"
+    ],
+    "0.3.2": [
+     269662,
+     "fe05a403e4f8d22493aff9a6f8f93c60549d1e1bfc8b24e99e9155f666dccc03"
+    ],
+    "0.3.3": [
+     20025,
+     "b80d1f5b13744d2acd7bc2fa6d35a94795c3154ddc817cc098c8bdb0d4afac62"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-14-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 0,
+     "digest": "1a369749896092de102c4ea4057760418c0ebe333400e3da4df59167c5acfeff",
+     "context": "cdfb2aeb922d6161ea0a2c4ed34e9aef508b3944bb5272738b38dc72cbb4856c",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-15": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108120732__1520_0/yn_Scroll5_20241108120732__1520_0",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108120732",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     7767,
+     "69ce9c4fae6222c1ca715f8b544eee8b6ba17dea2a54d2e12cc47485812476d9"
+    ],
+    "0.1.1": [
+     1105711,
+     "311deee391bc590506adfcbb8a624d82ce8f6ff3b21d5bc2e9f0b8d8e39bcb1c"
+    ],
+    "0.1.2": [
+     1108710,
+     "6ad2cff0ed94d903118026a2e9085819a50d3c3f394f1a92bca427f9be3c8631"
+    ],
+    "0.1.3": [
+     1113799,
+     "77d08fcd7056501db0b3826e5c08bc3a009fbd1f022d74b6664980b7f753018f"
+    ],
+    "0.2.1": [
+     1126769,
+     "c551835a28189940b9b922a203c21753231eea3508b7d8ef6536f570ae7e209e"
+    ],
+    "0.2.2": [
+     1110671,
+     "4a299c7d0d9f6cbba230b91700b983212ef6e69949a282e0c8d52152c7afb31a"
+    ],
+    "0.2.3": [
+     1115711,
+     "fa2c7fa7969dace9ca1d2c6cb7ce4a8699e905c742b3e5442ad01e9003eb4bef"
+    ],
+    "0.3.1": [
+     1113848,
+     "f3dd84385a9f6ca21a1888a12c08efc1455b182e9a53b0a5b0e756b6ad34a2d7"
+    ],
+    "0.3.2": [
+     1118061,
+     "1d4904503b04d675e46997b892afb351704b9e539adcafb510a87a7f96918092"
+    ],
+    "0.3.3": [
+     1112144,
+     "69b7e3d78a21216177d50b28af55a33db6096db18f906b066b303a30a9f4200f"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-15-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 146078,
+     "digest": "e4b2a5aa4cc3274b95a1ea0873fb814d99c6cd72478a1ad3189034050181680b",
+     "context": "fe8fd0485077775dd29ed4f6f1a65a837b895002c0d7ca7a5d5df1645b0cb210",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-16": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113080880__0_3040/yn_Scroll5_20241113080880__0_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113080880",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     10090,
+     "41b3521d37dc9b96855f0d345e5b8e397e78b5abdb89ffda7bea8daaef8756b8"
+    ],
+    "0.1.1": [
+     1102952,
+     "d648ed2d5c6877a5b2d7bdc1dad4910d60abde71e2987bf90e46954c2e4e70b2"
+    ],
+    "0.1.2": [
+     1088264,
+     "399621a60d1eb712685e8f7fe43d907f990e2d18a3dfc78eac700053c29a0208"
+    ],
+    "0.1.3": [
+     1083769,
+     "b9da474fc1d6d5f1361312d7b2087ae3a95a4307999ffe1892c98307e6ba5bb1"
+    ],
+    "0.2.1": [
+     1094955,
+     "b6496957da478c8b5235548f903199a1be1b817cdb19b621c87c91227cd164a0"
+    ],
+    "0.2.2": [
+     1093005,
+     "217f22b24a5e50e59603a88bb5cb273138ba7e1dd2747f7a18a87163a14c1260"
+    ],
+    "0.2.3": [
+     1087666,
+     "3e46d19e3d034dd5ed2c36799d692f72f567c75f42790713aac580b543d45332"
+    ],
+    "0.3.1": [
+     1103199,
+     "1e9f07be37631d2d0347a984bbd80c6babbb325a70c51999e82a456e7809a678"
+    ],
+    "0.3.2": [
+     1100898,
+     "78828ffaf7336149ce3fd97919d1ab348682b49bf0a8b0292771b4cff46ab815"
+    ],
+    "0.3.3": [
+     1100141,
+     "1d3bf7b3abd75619bcb2c2cd19d3ab0575e465a9f03b3d8103c18610f73f3a50"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-16-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "242cdcfec08150d22385b18f2ec74e541137dccce6b8e567100e1f4dd7db2fae",
+     "context": "0fa0080febcb25f561ead07111d4e1e6a8a61fc8a7408505412783a938b2a0fc",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-17": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113090990__0_4560/yn_Scroll5_20241113090990__0_4560",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113090990",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     7081,
+     "e97b08f3ca43f9cbb66a3d150caf16dfc6c133e975bbffbc990e94a4d90d987f"
+    ],
+    "0.1.1": [
+     445490,
+     "9d82f93b9348929b8f083499dd7a623ef09ed2601ad7d2616057578a318e7230"
+    ],
+    "0.1.2": [
+     433215,
+     "402791a077af8256699a7b95b48825410cd2267ced602e2ce06dbc74673f6c40"
+    ],
+    "0.1.3": [
+     433897,
+     "5a939b4c565b85886c0910505aa2e2da129798c73f0b6aed945c4af924297911"
+    ],
+    "0.2.1": [
+     1099413,
+     "7f4a438a1f48966b3751142621d96cfcacc8aa2b1bc237da018a5b23307ebe4e"
+    ],
+    "0.2.2": [
+     1112308,
+     "93ee742246b536efc3c27edc606bec8122fad06d1d8c1e6324a5a3472e6a1061"
+    ],
+    "0.2.3": [
+     1077964,
+     "0435fffcdb050038ee39c48c9b121eabd8b7b94660c211c11416e45faebe40a1"
+    ],
+    "0.3.1": [
+     1086293,
+     "a6c70d3f075d0d04fcaaa80f764e3f748b970b52ccaec0e07729ac04312eb1ed"
+    ],
+    "0.3.2": [
+     1089432,
+     "b7d57819001bf5cda75b05c1e5b21535f14f68f0fa5e7c09b71e5fd35a6d87b2"
+    ],
+    "0.3.3": [
+     1078266,
+     "c08e47e736d661a6cbf66f8c4ce5a2954b30d06057899063c13d92e781b283fb"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-17-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "815d6e017f4810f094c38a3252b8577f4eaae5285700341a48f830965d62532b",
+     "context": "da389fbbe3c16f416ca79b7abde2b4d9bf8595aa70d7fc8ff7c39eb1f94e9de4",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-18": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241030152031__3040_7600/yn_Scroll5_20241030152031__3040_7600",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241030152031",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     6437,
+     "0cb82117cfb7673e9d8a24f79b9fe6e22919572f5220febbb7495b2dd882f809"
+    ],
+    "0.1.1": [
+     647418,
+     "6c8fef858d3c9f242fbd3e41d7bf2edcf50e3c164d53cc15192b4ddd93bb34f0"
+    ],
+    "0.1.2": [
+     1081655,
+     "5229c50f6698b619ef96832c4679d44d7a391ecb5a64e50866038514dfed57d3"
+    ],
+    "0.1.3": [
+     1109915,
+     "ebc15971febe06ac26e525884ca0d251847a8e2168e4918761491fe728d2df3b"
+    ],
+    "0.2.1": [
+     376215,
+     "71efa6dd0bf79c7568a4a49392593929e58ad2c95daf3bd1d8dfdb8381d10448"
+    ],
+    "0.2.2": [
+     1090828,
+     "9649a9624b785e0faf8567f2bb626915d49f6bfaea0cd3e3bbc64d2eda292167"
+    ],
+    "0.2.3": [
+     1105149,
+     "f7177d746a8d9f455f00f6afa17351704c8745b995cf44b52bef9442af7a0871"
+    ],
+    "0.3.1": [
+     755660,
+     "11b7cc312d9f4b72f37f25e7f2210ccfc67969ea66d52a0bcf3220cec46d7d33"
+    ],
+    "0.3.2": [
+     1091144,
+     "b57682737768fff1ea22a42fc6aa1b18b7f917b65518f49d6710867c262f226c"
+    ],
+    "0.3.3": [
+     1121553,
+     "27d0fea2cde2793a77f438f7f7357ff4275c22030f567327450dc2acb7b83db5"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-18-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "cb0a2f605cbcc04d5f51101bd19c7f01023007fc80265021faff15f228fabf6d",
+     "context": "4d8a3501bcaf3e585e5f591776ead9007ffb523e5d6254f5570a24adc8f2d5b4",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-19": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108111522__3040_3040/yn_Scroll5_20241108111522__3040_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108111522",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     5851,
+     "abdd888dd1bed96f26e8ddb241d44ba2b1932840696175e893a18231405e57ad"
+    ],
+    "0.1.1": [
+     1104452,
+     "231a9e25406d4c654e3d74ca26ed9dc47d571abf48f3663f1467801cebeafb04"
+    ],
+    "0.1.2": [
+     1093056,
+     "c98b75197aea984e77a8295f3a5b5902f3e9ba0db386bfdcf892944f3c7a0e76"
+    ],
+    "0.1.3": [
+     801160,
+     "71fa1bc6918cc7c105b8288ee0cb079dc6806a03c66894378ee80d22616e8dd1"
+    ],
+    "0.2.1": [
+     71201,
+     "cd706a6f7e0c9ab36a6e1a5e44737bf4479f9f42e715376f6a5464e3eae43b7b"
+    ],
+    "0.2.2": [
+     7944,
+     "859248017279cfdb63cbd8b2ebde5dc997e949120c1fa912f4115169eb9e4ec2"
+    ],
+    "0.2.3": [
+     2591,
+     "372a4c4d4215ff832195ccd9a502beb9c40335f193617458c71972c28bc269dd"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-19-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3"
+     ],
+     "measured": 19635,
+     "digest": "52569d4f6dfdda902eaec3878e9136232a1c75866c45ee6372383f656d5265a9",
+     "context": "96763d51cc99a30396301551987fd5200f8a90cc2ad301ee4e80de52c3fe3892",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-20": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108115232__6080_3040/yn_Scroll5_20241108115232__6080_3040",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108115232",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     7288,
+     "064a57b5ea0db22ea8ddee97f9904cd4b6730158591bab55c3f0339ce5362117"
+    ],
+    "0.1.1": [
+     1135672,
+     "d665eddcdd08c2274382c143042c90ebff876a2470eca5be29ea9ea5404ba712"
+    ],
+    "0.1.2": [
+     1106744,
+     "de0ce28be8951dfe4074a7fbab348ba3fb72fadcdb0758159ed8a62b30414c8a"
+    ],
+    "0.1.3": [
+     377198,
+     "7acb025a6560d86dd22009588b537f88748e06c7dbb9de5ff632d819718f573a"
+    ],
+    "0.2.1": [
+     1112118,
+     "75133539e502d91d54aacad53befac3a0be390369c1893049c3ee2b6b2738c53"
+    ],
+    "0.2.2": [
+     1118203,
+     "e0402a77ffe2a7ab1588ef09b03a72839566b81ae15fca75b903db109aafa3ee"
+    ],
+    "0.2.3": [
+     184652,
+     "eefb99ce55a3b2fa9043e8e1b64ab26dd2fce97c85c424d296c28965cfaa0c4f"
+    ],
+    "0.3.1": [
+     1032220,
+     "20f96eaa310f77a71cbeddb1175c994e72b2f3fad9e330ee6075fa06f83844ec"
+    ],
+    "0.3.2": [
+     803193,
+     "28aa868222368abcbeb06af9488317c776ee14cba3b3726c4a172fbfeee202fc"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-20-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2"
+     ],
+     "measured": 132387,
+     "digest": "f7ba7730af9e6897b1363d803561e378f7fbb87eec98e4a8173ab9778ae0f2be",
+     "context": "abd0fbe29b6bdbce2d0ba25bc3ed563244af10d53e09222992c1710a26716bc3",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-21": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241108120732__4560_0/yn_Scroll5_20241108120732__4560_0",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241108120732",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     6489,
+     "72719cf5ae5e1e103b9035f39a213600e3144879609ce5a38cc51026f555f63c"
+    ],
+    "0.1.1": [
+     465729,
+     "b86e3c0f00f990b8e737dcd467629519c22929e6bd243ba572b8b1f4b97ca82f"
+    ],
+    "0.1.2": [
+     627757,
+     "39faba9e76f61a565680555b4c19d72f1c90440b17a48c31d2909d284c13f3f2"
+    ],
+    "0.1.3": [
+     1042485,
+     "a56f9cb83e4a497438c94b4ccbc9f500dcffb4dd3cf8e5e61332d3b951329e0b"
+    ],
+    "0.3.1": [
+     151581,
+     "36457b3c1e0824522cb5c1093639c3dc5115eeb6e101820103c2726990bc6405"
+    ],
+    "0.3.2": [
+     362815,
+     "6c9f19b5b8450856b267d338b4115a49380701756a0441f81010763328a0da9e"
+    ],
+    "0.3.3": [
+     422625,
+     "bcb4266e6f32b84f304a64136c1da3664dc773903bfcbdbba9e6dd53bc99a30d"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-21-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 3897,
+     "digest": "a6e4bb100375a07d4230175850e781f016b343ce571f9239e1857719917f7344",
+     "context": "76a99f64eb92d44e1212e1e3cf9a39fb4d30656b4f1e9618d8f3778d1e85b1d5",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-22": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113080880__0_6080/yn_Scroll5_20241113080880__0_6080",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113080880",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     9453,
+     "305c3eb11124f6fde5c34b8723dc6444e03430743f00687ab7bd9a3aaabc04eb"
+    ],
+    "0.1.1": [
+     837949,
+     "4d41921b17eb9ae836dc5da831c98ff30f2df24da66847783a2a3095d9e42b44"
+    ],
+    "0.1.2": [
+     1111154,
+     "717cffe017c2b7601f9cdc9267bf977b8cbf93c5cb51f9884ea2cc7ec0e8bf65"
+    ],
+    "0.1.3": [
+     1109344,
+     "c613fe50069f0e5325c7eef49e2c2117853758dbbe760977bb24234adbe09176"
+    ],
+    "0.2.1": [
+     807920,
+     "7f144d2253aa00abcfd4080077011de02bd23a0b712c6ed16a48d4abe23266d7"
+    ],
+    "0.2.2": [
+     1116246,
+     "6257f063c67eef04648042c2ecc574dd56490b9f1418f72a2e13a09742a95de1"
+    ],
+    "0.2.3": [
+     1108265,
+     "1e3a7b933dd39db894a295bf39b9018e8b25bd5da038aa94e36e8b1c64f50ee2"
+    ],
+    "0.3.1": [
+     993042,
+     "a7ed135044408df6cca9a7f0d3f3ac91c54b0bf4d9df2ce12c37802d0559cd25"
+    ],
+    "0.3.2": [
+     1123692,
+     "a191ebc933a0d767c812305dbd1094b49f4fd8b3ad4157aee33a3266f0fc9fb8"
+    ],
+    "0.3.3": [
+     1110975,
+     "f87800c3ad1864f0d4de14de162fea5263028d1de38b62a4e5e154f905142fb2"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-22-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.1",
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 147456,
+     "digest": "293a4f0fce2a76b952471bf15d0e32705a4d2be07e3f7337075b91d1e1e7c4d2",
+     "context": "c72ff3157ee0f769fa6d0b2c62636512d46a809697588873259aacf3229ac9d9",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  },
+  "Scroll5-23": {
+   "size": [
+    1284,
+    1284
+   ],
+   "source": "PHerc0172_Scroll5/yn_Scroll5_20241113090990__0_6080/yn_Scroll5_20241113090990__0_6080",
+   "group": "Scroll5-manual",
+   "kind": "traced",
+   "stamp": "20241113090990",
+   "source_gap": 1520,
+   "family": "yn_s5_1667",
+   "assets": {
+    "origin_label.png": [
+     7180,
+     "32a755adc4d97929cf8b1e20647f02f35748a7367a3dad9fae63af86bb4c8132"
+    ],
+    "0.1.2": [
+     64195,
+     "73318ba4549a3b8db1bd028d6cfa57ded48e5e3ad0e4922413c095670e75ad3b"
+    ],
+    "0.1.3": [
+     1108670,
+     "e8bfcf2a8af01a981c1f6bfe046f7c2cc85d0b827b036b6e94b6cb436de6d929"
+    ],
+    "0.2.1": [
+     191802,
+     "c1ce17bcaf60e42d3c9298e0f3e170a7ce8c68e709148f2306c843cb22476d9f"
+    ],
+    "0.2.2": [
+     185845,
+     "b4a75807031c0a606f0b248fe33d7d2e3bc058d224a8b31d004415a5ffa7c53a"
+    ],
+    "0.2.3": [
+     1094170,
+     "9b7d4e85236b460a3f0f3f45e4dec23641aa0dd554ca0d693f6e8204d8e1e9bb"
+    ],
+    "0.3.1": [
+     160832,
+     "fd6cb61d98edfb37804f7a1e2ee178f3a60081c9441d73766239a332d4e8483a"
+    ],
+    "0.3.2": [
+     895004,
+     "3fb183780e72675362741d501b9b49471263722ca0890b5e7b6cca8c3919eb20"
+    ],
+    "0.3.3": [
+     1102069,
+     "dbb693b48067ff0cbe95c5025f15ac24de87c5d6a1a8d77ef7e81180d2974e26"
+    ]
+   },
+   "old_label": false,
+   "reference": true,
+   "rows": [
+    {
+     "uid": "Scroll5-23-00",
+     "yx": [
+      450,
+      450
+     ],
+     "outer": [
+      386,
+      386
+     ],
+     "tiles": [
+      "0.1.2",
+      "0.1.3",
+      "0.2.1",
+      "0.2.2",
+      "0.2.3",
+      "0.3.1",
+      "0.3.2",
+      "0.3.3"
+     ],
+     "measured": 44775,
+     "digest": "7d7ba2b8c8ab0ff9f8dabcd4898cc87404f0945d5c0f5d1a57389200d1f18b14",
+     "context": "0e3335cb7230afff950df2f53063b4949c782fbf6fe672e6f1e60afd2b637435",
+     "overlap": false,
+     "context_overlap": false
+    }
+   ]
+  }
+ },
+ "url": "https://huggingface.co/datasets/vincentl065/herculaneum-ink-labels/resolve/e5db4e3708dcc9d2377953e48ec13173981775a6/",
+ "plan": "66982bc738e02564263bb09d02941259b0384271f1134974a4cb03ac9d1f8018",
+ "context": "79a17b96ad60241ce7948dc89f8bd920162886d8f21dfcd4cfd80734bb761dc1",
+ "protocol": "8642a525c6cadb17212840f4a9ae1fca6b4dd5baa1c18e1ccffab32416492082"
+}

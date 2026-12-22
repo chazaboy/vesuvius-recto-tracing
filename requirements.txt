@@ -1,0 +1,17 @@
+# Baseline environment used on Windows with Python 3.13.14.
+# Install the appropriate CPU or CUDA build of PyTorch for your platform.
+numpy==2.5.3
+scipy==1.18.1
+Pillow==12.3.0
+torch==2.14.0
+# Optional comparison inputs, verified downloads and external benchmark loaders.
+requests==2.34.2
+imagecodecs==2026.11.11
+opencv-python-headless==4.13.0.92
+tifffile
+# Fused sampling, axis experiments and accelerated timing only
+numba
+# Only for the published-location control, which reads pinned Parquet tables.
+duckdb
+# Only the separate legacy fiber training helper uses this architecture package.
+# dynamic-network-architectures
